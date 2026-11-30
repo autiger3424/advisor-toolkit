@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-23",
-  "priceDate": "2026-11-20",
+  "asOf": "2026-11-30",
+  "priceDate": "2026-11-27",
   "inceptionDate": "2026-11-04",
   "generatedBy": "scripts/score-portfolio.mjs (FMP fundamentals and prices; Zacks Rank and durability by hand)",
   "rules": {
@@ -31,9 +31,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 1552.14,
-      "price": 1266.22,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -18.4,
+      "price": 1325.82,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -14.6,
       "why": "EUV monopoly; export-control exposure",
       "aiCapex": true,
       "nextEarnings": "2027-01-27",
@@ -66,6 +66,13 @@
           "eps": 41.23,
           "score": 25,
           "price": 1266.22
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 41.19,
+          "score": 25,
+          "price": 1325.82
         }
       ],
       "growthTrail3y": 20.5,
@@ -79,14 +86,14 @@
       "opMargin": 38.6,
       "netDebtEbitda": -0.4,
       "fcfToNi": 93.6,
-      "pe": 33.4,
-      "ps": 11.4,
-      "peg": 0.64,
+      "pe": 34.2,
+      "ps": 11.7,
+      "peg": 0.66,
       "fwdEpsGrowth": 51.8,
-      "fwdRevGrowth": 32.6,
-      "epsFy1": 41.23,
+      "fwdRevGrowth": 32.5,
+      "epsFy1": 41.19,
       "fy1": "2026",
-      "revision": null
+      "revision": 0
     },
     {
       "ticker": "GOOG",
@@ -95,10 +102,10 @@
       "tier": "B",
       "weight": 6,
       "sleeve": "core",
-      "score": 19.7,
+      "score": 18.6,
       "factors": {
         "quality": 3,
-        "valuation": 5,
+        "valuation": 4,
         "estimates": 3,
         "durability": 4,
         "growth": 4
@@ -106,9 +113,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 278.27,
-      "price": 264,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -5.1,
+      "price": 272.44,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -2.1,
       "why": "Search, YouTube, cloud; antitrust overhang",
       "aiCapex": false,
       "nextEarnings": "2027-02-03",
@@ -141,12 +148,19 @@
           "eps": 19.62,
           "score": 19.7,
           "price": 264
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 19.62,
+          "score": 18.6,
+          "price": 272.44
         }
       ],
       "growthTrail3y": 33.3,
       "growthFwd2y": 17.7,
       "scoreRubric": "core",
-      "altScore": 19,
+      "altScore": 18,
       "altScoreRubric": "growth",
       "zacksGate": false,
       "roic": 14.8,
@@ -154,14 +168,14 @@
       "opMargin": 33.3,
       "netDebtEbitda": 0.3,
       "fcfToNi": 70.4,
-      "pe": 13.7,
-      "ps": 6.9,
-      "peg": 0.77,
+      "pe": 14.2,
+      "ps": 7.1,
+      "peg": 0.8,
       "fwdEpsGrowth": 17.7,
       "fwdRevGrowth": 25.7,
       "epsFy1": 19.62,
       "fy1": "2026",
-      "revision": null
+      "revision": -0.4
     },
     {
       "ticker": "BKNG",
@@ -181,9 +195,9 @@
       "zacksRank": 4,
       "entryDate": "2026-11-04",
       "entryPrice": 155.67,
-      "price": 144.91,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -6.9,
+      "price": 150.39,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -3.4,
       "why": "Global OTA scale; Google dependency. Zacks Rank 4 gate cleared Nov 4 on the firm Strong Buy.",
       "aiCapex": false,
       "nextEarnings": "2027-02-17",
@@ -218,6 +232,13 @@
           "eps": 10.47,
           "score": 23.6,
           "price": 144.91
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 10.47,
+          "score": 23.6,
+          "price": 150.39
         }
       ],
       "growthTrail3y": 29.4,
@@ -233,14 +254,14 @@
       "opMargin": 32.8,
       "netDebtEbitda": 0.4,
       "fcfToNi": 154,
-      "pe": 15.6,
-      "ps": 3.8,
-      "peg": 0.43,
+      "pe": 16.2,
+      "ps": 4,
+      "peg": 0.45,
       "fwdEpsGrowth": 36,
       "fwdRevGrowth": 8.2,
       "epsFy1": 10.47,
       "fy1": "2026",
-      "revision": null
+      "revision": 0
     },
     {
       "ticker": "TSM",
@@ -260,9 +281,9 @@
       "zacksRank": 1,
       "entryDate": "2026-11-04",
       "entryPrice": 404.8,
-      "price": 318.71,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -21.3,
+      "price": 353.34,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -12.7,
       "why": "Foundry monopoly; Taiwan risk",
       "aiCapex": true,
       "nextEarnings": "2027-01-21",
@@ -295,6 +316,13 @@
           "eps": 544.52,
           "score": 22.2,
           "price": 318.71
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 544.62,
+          "score": 22.2,
+          "price": 353.34
         }
       ],
       "growthTrail3y": 18.6,
@@ -308,14 +336,14 @@
       "opMargin": 57.9,
       "netDebtEbitda": -0.7,
       "fcfToNi": 57.6,
-      "pe": 20.8,
-      "ps": 10.7,
-      "peg": 0.43,
+      "pe": 23.2,
+      "ps": 12,
+      "peg": 0.48,
       "fwdEpsGrowth": 48.8,
       "fwdRevGrowth": 41.1,
-      "epsFy1": 544.52,
+      "epsFy1": 544.62,
       "fy1": "2026",
-      "revision": null
+      "revision": -0.2
     },
     {
       "ticker": "APH",
@@ -335,9 +363,9 @@
       "zacksRank": 1,
       "entryDate": "2026-11-04",
       "entryPrice": 84.19,
-      "price": 69.72,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -17.2,
+      "price": 75.14,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -10.7,
       "why": "Diversified connectors, 100+ end markets",
       "aiCapex": true,
       "nextEarnings": "2027-01-27",
@@ -370,6 +398,13 @@
           "eps": 2.82,
           "score": 22.2,
           "price": 69.72
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 2.82,
+          "score": 22.2,
+          "price": 75.14
         }
       ],
       "growthTrail3y": 29.7,
@@ -383,14 +418,14 @@
       "opMargin": 27.9,
       "netDebtEbitda": 1.3,
       "fcfToNi": 100.5,
-      "pe": 28.9,
-      "ps": 5.2,
-      "peg": 0.61,
+      "pe": 31.2,
+      "ps": 5.6,
+      "peg": 0.66,
       "fwdEpsGrowth": 47.6,
       "fwdRevGrowth": 40.7,
       "epsFy1": 2.82,
       "fy1": "2026",
-      "revision": null
+      "revision": 0
     },
     {
       "ticker": "SCHW",
@@ -410,9 +445,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 89.28,
-      "price": 90.16,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": 1,
+      "price": 94.06,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": 5.4,
       "why": "Scale broker, EPS +23%, PEG 0.5",
       "aiCapex": false,
       "nextEarnings": "2027-01-20",
@@ -445,10 +480,17 @@
           "eps": 6.45,
           "score": 21.4,
           "price": 90.16
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 6.45,
+          "score": 21.4,
+          "price": 94.06
         }
       ],
       "growthTrail3y": 10,
-      "growthFwd2y": 29.9,
+      "growthFwd2y": 29.8,
       "scoreRubric": "core",
       "altScore": 21,
       "altScoreRubric": "growth",
@@ -458,14 +500,14 @@
       "opMargin": 44.3,
       "netDebtEbitda": 0.2,
       "fcfToNi": 149.5,
-      "pe": 15.3,
-      "ps": 5,
-      "peg": 0.51,
-      "fwdEpsGrowth": 29.9,
+      "pe": 16,
+      "ps": 5.2,
+      "peg": 0.54,
+      "fwdEpsGrowth": 29.8,
       "fwdRevGrowth": 7.4,
       "epsFy1": 6.45,
       "fy1": "2026",
-      "revision": null
+      "revision": -0.1
     },
     {
       "ticker": "MSFT",
@@ -485,9 +527,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 520.99,
-      "price": 484.52,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -7,
+      "price": 492.85,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -5.4,
       "why": "Enterprise lock-in, Azure, Copilot",
       "aiCapex": false,
       "nextEarnings": "2027-01-27",
@@ -520,12 +562,19 @@
           "eps": 20.08,
           "score": 20.6,
           "price": 484.52
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2027",
+          "eps": 20.08,
+          "score": 20.6,
+          "price": 492.85
         }
       ],
       "growthTrail3y": 22.9,
       "growthFwd2y": 15.9,
       "scoreRubric": "core",
-      "altScore": 20,
+      "altScore": 19,
       "altScoreRubric": "growth",
       "zacksGate": false,
       "roic": 20.4,
@@ -533,14 +582,14 @@
       "opMargin": 47.1,
       "netDebtEbitda": 0.5,
       "fcfToNi": 65.7,
-      "pe": 25.2,
-      "ps": 10.4,
-      "peg": 1.59,
+      "pe": 25.7,
+      "ps": 10.6,
+      "peg": 1.62,
       "fwdEpsGrowth": 15.9,
       "fwdRevGrowth": 20,
       "epsFy1": 20.08,
       "fy1": "2027",
-      "revision": null
+      "revision": 0.2
     },
     {
       "ticker": "META",
@@ -560,9 +609,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 621.03,
-      "price": 560.84,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -9.7,
+      "price": 628.96,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": 1.3,
       "why": "Ad duopoly; regulatory overhang",
       "aiCapex": false,
       "nextEarnings": "2027-01-27",
@@ -595,10 +644,17 @@
           "eps": 29.09,
           "score": 19.7,
           "price": 560.84
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 29.03,
+          "score": 19.7,
+          "price": 628.96
         }
       ],
       "growthTrail3y": 39.8,
-      "growthFwd2y": 20.6,
+      "growthFwd2y": 20.3,
       "scoreRubric": "core",
       "altScore": 19,
       "altScoreRubric": "growth",
@@ -608,14 +664,14 @@
       "opMargin": 32.9,
       "netDebtEbitda": 0.9,
       "fcfToNi": 89,
-      "pe": 18.9,
-      "ps": 5.9,
-      "peg": 0.92,
-      "fwdEpsGrowth": 20.6,
+      "pe": 21.2,
+      "ps": 6.7,
+      "peg": 1.04,
+      "fwdEpsGrowth": 20.3,
       "fwdRevGrowth": 24.8,
-      "epsFy1": 29.09,
+      "epsFy1": 29.03,
       "fy1": "2026",
-      "revision": null
+      "revision": -0.3
     },
     {
       "ticker": "LRCX",
@@ -635,9 +691,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 230.72,
-      "price": 183.27,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -20.6,
+      "price": 192.69,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -16.5,
       "why": "Etch/deposition leader; sized down, WFE cap",
       "aiCapex": true,
       "nextEarnings": "2027-01-27",
@@ -670,10 +726,17 @@
           "eps": 9.66,
           "score": 23.6,
           "price": 183.27
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2027",
+          "eps": 9.66,
+          "score": 23.6,
+          "price": 192.69
         }
       ],
       "growthTrail3y": 20.2,
-      "growthFwd2y": 45.1,
+      "growthFwd2y": 45,
       "scoreRubric": "core",
       "altScore": 22,
       "altScoreRubric": "growth",
@@ -683,14 +746,14 @@
       "opMargin": 37,
       "netDebtEbitda": -0.4,
       "fcfToNi": 88.5,
-      "pe": 27.2,
-      "ps": 8.8,
-      "peg": 0.6,
-      "fwdEpsGrowth": 45.1,
-      "fwdRevGrowth": 35.2,
+      "pe": 28.5,
+      "ps": 9.2,
+      "peg": 0.63,
+      "fwdEpsGrowth": 45,
+      "fwdRevGrowth": 35.1,
       "epsFy1": 9.66,
       "fy1": "2027",
-      "revision": null
+      "revision": 0
     },
     {
       "ticker": "IBKR",
@@ -710,9 +773,9 @@
       "zacksRank": 2,
       "entryDate": "2026-11-04",
       "entryPrice": 77.46,
-      "price": 71.19,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -8.1,
+      "price": 78.23,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": 1,
       "why": "Low-cost broker; rate-sensitive",
       "aiCapex": false,
       "nextEarnings": "2027-01-19",
@@ -745,10 +808,17 @@
           "eps": 2.7,
           "score": 20.3,
           "price": 71.19
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 2.7,
+          "score": 20.3,
+          "price": 78.23
         }
       ],
       "growthTrail3y": 33.3,
-      "growthFwd2y": 22,
+      "growthFwd2y": 22.1,
       "scoreRubric": "core",
       "altScore": 19,
       "altScoreRubric": "growth",
@@ -758,14 +828,14 @@
       "opMargin": 87,
       "netDebtEbitda": 2.9,
       "fcfToNi": 273.4,
-      "pe": 27.1,
-      "ps": 10.8,
-      "peg": 1.23,
-      "fwdEpsGrowth": 22,
+      "pe": 29.7,
+      "ps": 11.9,
+      "peg": 1.35,
+      "fwdEpsGrowth": 22.1,
       "fwdRevGrowth": -6.7,
       "epsFy1": 2.7,
       "fy1": "2026",
-      "revision": null
+      "revision": 0.1
     },
     {
       "ticker": "V",
@@ -774,10 +844,10 @@
       "tier": "B",
       "weight": 5,
       "sleeve": "core",
-      "score": 19.4,
+      "score": 18.3,
       "factors": {
         "quality": 5,
-        "valuation": 2,
+        "valuation": 1,
         "estimates": 3,
         "durability": 5,
         "growth": 3
@@ -785,9 +855,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 420.42,
-      "price": 401.87,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -4.4,
+      "price": 429.56,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": 2.2,
       "why": "Payments duopoly",
       "aiCapex": false,
       "nextEarnings": "2027-02-04",
@@ -820,12 +890,19 @@
           "eps": 15.04,
           "score": 19.4,
           "price": 401.87
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2027",
+          "eps": 15.04,
+          "score": 18.3,
+          "price": 429.56
         }
       ],
       "growthTrail3y": 13.9,
       "growthFwd2y": 18.5,
       "scoreRubric": "core",
-      "altScore": 18,
+      "altScore": 17,
       "altScoreRubric": "growth",
       "zacksGate": false,
       "roic": 35.9,
@@ -833,14 +910,14 @@
       "opMargin": 61.2,
       "netDebtEbitda": 0.3,
       "fcfToNi": 98.5,
-      "pe": 32.6,
-      "ps": 16.3,
-      "peg": 1.76,
+      "pe": 34.8,
+      "ps": 17.5,
+      "peg": 1.89,
       "fwdEpsGrowth": 18.5,
       "fwdRevGrowth": 11.2,
       "epsFy1": 15.04,
       "fy1": "2027",
-      "revision": null
+      "revision": 0
     },
     {
       "ticker": "NVDA",
@@ -853,16 +930,16 @@
       "factors": {
         "quality": 5,
         "valuation": 5,
-        "estimates": 4,
+        "estimates": 5,
         "durability": 4,
         "growth": 5
       },
       "zacksRank": 2,
       "entryDate": "2026-11-04",
       "entryPrice": 206.69,
-      "price": 125.53,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -39.3,
+      "price": 150.49,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -27.2,
       "why": "Dominant AI silicon; trimmed for factor weight",
       "aiCapex": true,
       "nextEarnings": "2026-11-17",
@@ -895,12 +972,19 @@
           "eps": 9.62,
           "score": 23.6,
           "price": 125.53
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2027",
+          "eps": 9.63,
+          "score": 23.6,
+          "price": 150.49
         }
       ],
       "growthTrail3y": 206.6,
       "growthFwd2y": 84,
       "scoreRubric": "core",
-      "altScore": 23,
+      "altScore": 24,
       "altScoreRubric": "growth",
       "zacksGate": false,
       "roic": 62.8,
@@ -908,14 +992,14 @@
       "opMargin": 66.1,
       "netDebtEbitda": 0,
       "fcfToNi": 82.9,
-      "pe": 13.4,
-      "ps": 8.4,
-      "peg": 0.16,
+      "pe": 16.1,
+      "ps": 10,
+      "peg": 0.19,
       "fwdEpsGrowth": 84,
-      "fwdRevGrowth": 83.4,
-      "epsFy1": 9.62,
+      "fwdRevGrowth": 83.5,
+      "epsFy1": 9.63,
       "fy1": "2027",
-      "revision": null
+      "revision": 3.6
     },
     {
       "ticker": "NFLX",
@@ -935,9 +1019,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 66.08,
-      "price": 56.73,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -14.1,
+      "price": 60.93,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -7.8,
       "why": "Global subscription video; 27% ROIC, net cash, EPS +19% at ~18x forward after a 40% drawdown; firm Buy",
       "aiCapex": false,
       "nextEarnings": "2027-01-19",
@@ -970,6 +1054,13 @@
           "eps": 3.58,
           "score": 21.1,
           "price": 56.73
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 3.58,
+          "score": 21.1,
+          "price": 60.93
         }
       ],
       "growthTrail3y": 36.3,
@@ -983,14 +1074,14 @@
       "opMargin": 31.3,
       "netDebtEbitda": 0.2,
       "fcfToNi": 92.9,
-      "pe": 16.1,
-      "ps": 4.7,
-      "peg": 0.74,
+      "pe": 17.3,
+      "ps": 5,
+      "peg": 0.79,
       "fwdEpsGrowth": 21.9,
       "fwdRevGrowth": 11.9,
       "epsFy1": 3.58,
       "fy1": "2026",
-      "revision": null
+      "revision": 0.1
     },
     {
       "ticker": "LLY",
@@ -999,10 +1090,10 @@
       "tier": "B",
       "weight": 4,
       "sleeve": "core",
-      "score": 21.1,
+      "score": 20,
       "factors": {
         "quality": 4,
-        "valuation": 4,
+        "valuation": 3,
         "estimates": 3,
         "durability": 4,
         "growth": 5
@@ -1010,9 +1101,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 1409.38,
-      "price": 1347.11,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -4.4,
+      "price": 1392.38,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -1.2,
       "why": "GLP-1 lead; pricing/IRA risk",
       "aiCapex": false,
       "nextEarnings": "2027-02-03",
@@ -1045,12 +1136,19 @@
           "eps": 35.46,
           "score": 21.1,
           "price": 1347.11
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 35.42,
+          "score": 20,
+          "price": 1392.38
         }
       ],
       "growthTrail3y": 49.3,
-      "growthFwd2y": 48.6,
+      "growthFwd2y": 48.9,
       "scoreRubric": "core",
-      "altScore": 20,
+      "altScore": 19,
       "altScoreRubric": "growth",
       "zacksGate": false,
       "roic": 30.5,
@@ -1058,14 +1156,14 @@
       "opMargin": 46.1,
       "netDebtEbitda": 1,
       "fcfToNi": 37.1,
-      "pe": 43.6,
-      "ps": 14.7,
-      "peg": 0.9,
-      "fwdEpsGrowth": 48.6,
-      "fwdRevGrowth": 28.2,
-      "epsFy1": 35.46,
+      "pe": 45.1,
+      "ps": 15.1,
+      "peg": 0.92,
+      "fwdEpsGrowth": 48.9,
+      "fwdRevGrowth": 28.3,
+      "epsFy1": 35.42,
       "fy1": "2026",
-      "revision": null
+      "revision": 0.3
     },
     {
       "ticker": "ISRG",
@@ -1085,9 +1183,9 @@
       "zacksRank": 2,
       "entryDate": "2026-11-04",
       "entryPrice": 440.75,
-      "price": 399.05,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -9.5,
+      "price": 430.18,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -2.4,
       "why": "Surgical-robotics near-monopoly",
       "aiCapex": false,
       "nextEarnings": "2027-01-28",
@@ -1122,6 +1220,13 @@
           "eps": 11.26,
           "score": 17.8,
           "price": 399.05
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 11.26,
+          "score": 17.8,
+          "price": 430.18
         }
       ],
       "growthTrail3y": 29.2,
@@ -1135,14 +1240,14 @@
       "opMargin": 28.4,
       "netDebtEbitda": -0.7,
       "fcfToNi": 64.6,
-      "pe": 47.7,
-      "ps": 11.9,
-      "peg": 1.84,
+      "pe": 51.5,
+      "ps": 12.9,
+      "peg": 1.98,
       "fwdEpsGrowth": 26,
       "fwdRevGrowth": 15.2,
       "epsFy1": 11.26,
       "fy1": "2026",
-      "revision": null
+      "revision": 0.1
     },
     {
       "ticker": "FIX",
@@ -1162,9 +1267,9 @@
       "zacksRank": 1,
       "entryDate": "2026-11-04",
       "entryPrice": 1285.13,
-      "price": 1042.47,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -18.9,
+      "price": 1128.64,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -12.2,
       "why": "42% ROIC, net cash, data-center HVAC backlog",
       "aiCapex": true,
       "nextEarnings": "2027-02-18",
@@ -1192,6 +1297,13 @@
           "eps": 50.99,
           "score": 23,
           "price": 1042.47
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 50.99,
+          "score": 23,
+          "price": 1128.64
         }
       ],
       "scoreRubric": "growth",
@@ -1205,14 +1317,14 @@
       "opMargin": 16.7,
       "netDebtEbitda": -0.8,
       "fcfToNi": 123.9,
-      "pe": 22.5,
-      "ps": 2.9,
-      "peg": 0.43,
+      "pe": 24.3,
+      "ps": 3.1,
+      "peg": 0.46,
       "fwdEpsGrowth": 52.4,
       "fwdRevGrowth": 38.4,
       "epsFy1": 50.99,
       "fy1": "2026",
-      "revision": null
+      "revision": 0.1
     },
     {
       "ticker": "VRT",
@@ -1232,9 +1344,9 @@
       "zacksRank": 2,
       "entryDate": "2026-11-04",
       "entryPrice": 235.97,
-      "price": 166.24,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -29.6,
+      "price": 178.71,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -24.3,
       "why": "Data-center thermal and power leader",
       "aiCapex": true,
       "nextEarnings": "2027-02-10",
@@ -1262,27 +1374,34 @@
           "eps": 7.17,
           "score": 21,
           "price": 166.24
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 7.19,
+          "score": 21,
+          "price": 178.71
         }
       ],
       "scoreRubric": "growth",
       "altScore": 19.7,
       "altScoreRubric": "core",
       "growthTrail3y": null,
-      "growthFwd2y": 70.3,
+      "growthFwd2y": 70.6,
       "zacksGate": false,
       "roic": 22.4,
       "roe": 45.5,
       "opMargin": 20.1,
       "netDebtEbitda": -0.1,
       "fcfToNi": 165.5,
-      "pe": 30.4,
-      "ps": 4.9,
-      "peg": 0.43,
-      "fwdEpsGrowth": 70.3,
-      "fwdRevGrowth": 38.2,
-      "epsFy1": 7.17,
+      "pe": 32.7,
+      "ps": 5.2,
+      "peg": 0.46,
+      "fwdEpsGrowth": 70.6,
+      "fwdRevGrowth": 38.4,
+      "epsFy1": 7.19,
       "fy1": "2026",
-      "revision": null
+      "revision": 0.4
     },
     {
       "ticker": "TER",
@@ -1302,9 +1421,9 @@
       "zacksRank": 1,
       "entryDate": "2026-11-04",
       "entryPrice": 269.35,
-      "price": 204.78,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -24,
+      "price": 222.96,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -17.2,
       "why": "Test leader; sized down, same cycle as ASML/KLAC",
       "aiCapex": true,
       "nextEarnings": "2027-02-01",
@@ -1332,27 +1451,34 @@
           "eps": 9.5,
           "score": 22,
           "price": 204.78
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 9.5,
+          "score": 22,
+          "price": 222.96
         }
       ],
       "scoreRubric": "growth",
       "altScore": 19.7,
       "altScoreRubric": "core",
       "growthTrail3y": -6.3,
-      "growthFwd2y": 88.8,
+      "growthFwd2y": 88.7,
       "zacksGate": false,
       "roic": 33.6,
       "roe": 42,
       "opMargin": 32.1,
       "netDebtEbitda": -0.2,
       "fcfToNi": 87.4,
-      "pe": 23.3,
-      "ps": 6.4,
-      "peg": 0.26,
-      "fwdEpsGrowth": 88.8,
+      "pe": 25.4,
+      "ps": 7,
+      "peg": 0.29,
+      "fwdEpsGrowth": 88.7,
       "fwdRevGrowth": 43,
       "epsFy1": 9.5,
       "fy1": "2026",
-      "revision": null
+      "revision": 0.1
     },
     {
       "ticker": "MU",
@@ -1372,9 +1498,9 @@
       "zacksRank": 1,
       "entryDate": "2026-11-04",
       "entryPrice": 855.1,
-      "price": 594.51,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -30.5,
+      "price": 646.95,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -24.3,
       "why": "Cyclical sleeve: DRAM upcycle",
       "aiCapex": true,
       "nextEarnings": "2026-12-16",
@@ -1402,27 +1528,34 @@
           "eps": 175.61,
           "score": 22,
           "price": 594.51
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2027",
+          "eps": 175.22,
+          "score": 22,
+          "price": 646.95
         }
       ],
       "scoreRubric": "growth",
       "altScore": 19.7,
       "altScoreRubric": "core",
       "growthTrail3y": null,
-      "growthFwd2y": 68.5,
+      "growthFwd2y": 67.2,
       "zacksGate": false,
       "roic": 50.1,
       "roe": 91.8,
       "opMargin": 74.6,
       "netDebtEbitda": -0.3,
       "fcfToNi": 64.4,
-      "pe": 7.9,
-      "ps": 5.1,
-      "peg": 0.12,
-      "fwdEpsGrowth": 68.5,
-      "fwdRevGrowth": 56.4,
-      "epsFy1": 175.61,
+      "pe": 8.6,
+      "ps": 5.5,
+      "peg": 0.13,
+      "fwdEpsGrowth": 67.2,
+      "fwdRevGrowth": 55.3,
+      "epsFy1": 175.22,
       "fy1": "2027",
-      "revision": null
+      "revision": -0.2
     },
     {
       "ticker": "GEV",
@@ -1442,9 +1575,9 @@
       "zacksRank": 2,
       "entryDate": "2026-11-04",
       "entryPrice": 918.2,
-      "price": 699.33,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -23.8,
+      "price": 735.31,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -19.9,
       "why": "Gas turbines, grid and electrification; AI-power demand without semi-equipment China exposure",
       "aiCapex": true,
       "nextEarnings": "2027-01-27",
@@ -1472,6 +1605,13 @@
           "eps": 31.66,
           "score": 19,
           "price": 699.33
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 31.66,
+          "score": 19,
+          "price": 735.31
         }
       ],
       "scoreRubric": "growth",
@@ -1485,14 +1625,14 @@
       "opMargin": 6.4,
       "netDebtEbitda": -1.3,
       "fcfToNi": 97.5,
-      "pe": 18.2,
-      "ps": 4.2,
-      "peg": 0.88,
+      "pe": 19.1,
+      "ps": 4.4,
+      "peg": 0.93,
       "fwdEpsGrowth": 20.6,
       "fwdRevGrowth": 18.7,
       "epsFy1": 31.66,
       "fy1": "2026",
-      "revision": null
+      "revision": 0.1
     },
     {
       "ticker": "CAT",
@@ -1512,9 +1652,9 @@
       "zacksRank": 3,
       "entryDate": "2026-11-04",
       "entryPrice": 623.94,
-      "price": 510.45,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -18.2,
+      "price": 561.74,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -10,
       "why": "Dealer moat; deeply cyclical",
       "aiCapex": false,
       "nextEarnings": "2027-02-04",
@@ -1542,6 +1682,13 @@
           "eps": 27.29,
           "score": 19,
           "price": 510.45
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 27.29,
+          "score": 19,
+          "price": 561.74
         }
       ],
       "scoreRubric": "growth",
@@ -1555,14 +1702,14 @@
       "opMargin": 18.3,
       "netDebtEbitda": 2,
       "fcfToNi": 86.9,
-      "pe": 19.9,
-      "ps": 3,
-      "peg": 0.65,
+      "pe": 21.9,
+      "ps": 3.3,
+      "peg": 0.71,
       "fwdEpsGrowth": 30.9,
       "fwdRevGrowth": 14.6,
       "epsFy1": 27.29,
       "fy1": "2026",
-      "revision": null
+      "revision": -0.1
     },
     {
       "ticker": "DELL",
@@ -1582,9 +1729,9 @@
       "zacksRank": 1,
       "entryDate": "2026-11-04",
       "entryPrice": 369.62,
-      "price": 278.17,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -24.7,
+      "price": 316.96,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -14.2,
       "why": "AI server backlog; PEG 0.41, 15.7x forward; thin assembly margins, customer concentration",
       "aiCapex": true,
       "nextEarnings": "2026-11-24",
@@ -1612,27 +1759,34 @@
           "eps": 26,
           "score": 21,
           "price": 278.17
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2027",
+          "eps": 29.29,
+          "score": 21,
+          "price": 316.96
         }
       ],
       "scoreRubric": "growth",
       "altScore": 19.4,
       "altScoreRubric": "core",
       "growthTrail3y": 38.9,
-      "growthFwd2y": 89.5,
+      "growthFwd2y": 99.4,
       "zacksGate": false,
-      "roic": 22.5,
-      "roe": -574.6,
-      "opMargin": 9.4,
-      "netDebtEbitda": 1.3,
+      "roic": 27.6,
+      "roe": -1077.2,
+      "opMargin": 10.9,
+      "netDebtEbitda": 1.1,
       "fcfToNi": 117.7,
-      "pe": 15.9,
-      "ps": 1.2,
-      "peg": 0.18,
-      "fwdEpsGrowth": 89.5,
-      "fwdRevGrowth": 44,
-      "epsFy1": 26,
+      "pe": 13.1,
+      "ps": 1.1,
+      "peg": 0.13,
+      "fwdEpsGrowth": 99.4,
+      "fwdRevGrowth": 46.8,
+      "epsFy1": 29.29,
       "fy1": "2027",
-      "revision": null
+      "revision": 13
     },
     {
       "ticker": "FCX",
@@ -1641,27 +1795,27 @@
       "tier": "G",
       "weight": 3,
       "sleeve": "growth",
-      "score": 17,
+      "score": 16,
       "factors": {
         "quality": 1,
         "valuation": 5,
-        "estimates": 4,
+        "estimates": 3,
         "durability": 2,
         "growth": 5
       },
       "zacksRank": 2,
       "entryDate": "2026-11-04",
       "entryPrice": 61.77,
-      "price": 45.99,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": -25.5,
+      "price": 50.77,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": -17.8,
       "why": "Cyclical sleeve: copper",
       "aiCapex": false,
       "nextEarnings": "2027-01-28",
       "thesis": "",
       "sellTrigger": "Copper below $4.00/lb for a sustained month, or Grasberg output disruption beyond one quarter; sleeve name, exit on the first trigger.",
       "flags": [
-        "score 17 under 18"
+        "score 16 under 18"
       ],
       "history": [
         {
@@ -1684,27 +1838,34 @@
           "eps": 3.13,
           "score": 17,
           "price": 45.99
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 3.11,
+          "score": 16,
+          "price": 50.77
         }
       ],
       "scoreRubric": "growth",
       "altScore": 13.1,
       "altScoreRubric": "core",
       "growthTrail3y": -14,
-      "growthFwd2y": 68.6,
+      "growthFwd2y": 66.2,
       "zacksGate": false,
       "roic": 9.4,
       "roe": 17.3,
       "opMargin": 27.6,
       "netDebtEbitda": 0.7,
       "fcfToNi": 37.7,
-      "pe": 19.3,
-      "ps": 2.5,
-      "peg": 0.28,
-      "fwdEpsGrowth": 68.6,
-      "fwdRevGrowth": 18.7,
-      "epsFy1": 3.13,
+      "pe": 21.3,
+      "ps": 2.8,
+      "peg": 0.32,
+      "fwdEpsGrowth": 66.2,
+      "fwdRevGrowth": 17.7,
+      "epsFy1": 3.11,
       "fy1": "2026",
-      "revision": null
+      "revision": -1.5
     },
     {
       "ticker": "EOG",
@@ -1713,20 +1874,20 @@
       "tier": "G",
       "weight": 3,
       "sleeve": "growth",
-      "score": 19,
+      "score": 20,
       "factors": {
         "quality": 3,
         "valuation": 5,
-        "estimates": 4,
+        "estimates": 5,
         "durability": 2,
         "growth": 5
       },
       "zacksRank": 2,
       "entryDate": "2026-11-04",
       "entryPrice": 147.99,
-      "price": 148.6,
-      "priceDate": "2026-11-20",
-      "returnSinceEntry": 0.4,
+      "price": 148.7,
+      "priceDate": "2026-11-27",
+      "returnSinceEntry": 0.5,
       "why": "Cyclical sleeve: lowest-leverage large E&P (net debt 0.2x), 8.8x forward, 2.6% yield; firm Strong Buy (in for OXY, firm Hold)",
       "aiCapex": false,
       "nextEarnings": "2026-11-05",
@@ -1754,13 +1915,20 @@
           "eps": 19.01,
           "score": 19,
           "price": 148.6
+        },
+        {
+          "date": "2026-11-30",
+          "fy": "2026",
+          "eps": 18.99,
+          "score": 20,
+          "price": 148.7
         }
       ],
       "scoreRubric": "growth",
       "altScore": 14.7,
       "altScoreRubric": "core",
       "growthTrail3y": -11.6,
-      "growthFwd2y": 37,
+      "growthFwd2y": 36.8,
       "zacksGate": false,
       "roic": 16.3,
       "roe": 26,
@@ -1770,11 +1938,11 @@
       "pe": 9.5,
       "ps": 2.6,
       "peg": 0.26,
-      "fwdEpsGrowth": 37,
-      "fwdRevGrowth": 10.6,
-      "epsFy1": 19.01,
+      "fwdEpsGrowth": 36.8,
+      "fwdRevGrowth": 10.4,
+      "epsFy1": 18.99,
       "fy1": "2026",
-      "revision": null
+      "revision": 5.9
     }
   ],
   "bench": [
@@ -2104,11 +2272,9 @@
       "growth": 1
     },
     "note": "One growth slot open for a non-tech name scoring 18+ on the growth rubric (tech already at the 9-name cap).",
-    "growthSleeveReturn": -21.6,
+    "growthSleeveReturn": -15.5,
     "growthSleeveHighWater": 0,
-    "growthSleeveDrawdown": -21.6
+    "growthSleeveDrawdown": -15.5
   },
-  "portfolioFlags": [
-    "Growth sleeve -21.6% off its high-water mark: trim toward 25% (sleeve trigger)"
-  ]
+  "portfolioFlags": []
 }
