@@ -3,6 +3,235 @@
   "briefs": [
     {
       "date": "2026-11-30",
+      "session": "afternoon",
+      "generatedAt": "2026-11-30T21:55:00Z",
+      "headline": "Stocks closed higher to end a brutal November, with an AI and chip rebound led by Anthropic, Alphabet and memory names lifting the Nasdaq while the Dow barely moved; gains faded from a strong open but held, and the S&P 500 still lost about 3% for its worst November since 2008.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,344.73",
+          "change": "+0.65%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,479.21",
+          "change": "+1.45%"
+        },
+        {
+          "label": "Dow",
+          "value": "50,823.73",
+          "change": "+0.10%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,756",
+          "change": "+0.2%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "4.93%",
+          "change": "-1 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "21.7",
+          "change": "-9%"
+        },
+        {
+          "label": "WTI",
+          "value": "$82.73",
+          "change": "-0.4%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,660",
+          "change": "-0.2%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$58,500",
+          "change": "-1.5%"
+        }
+      ],
+      "data": [
+        {
+          "name": "Chicago PMI (Nov)",
+          "actual": "57.4",
+          "consensus": "55.0",
+          "prior": "55.3",
+          "read": "firmer",
+          "reaction": "little; yields steady"
+        },
+        {
+          "name": "Dallas Fed manufacturing (Nov)",
+          "actual": "6.8",
+          "consensus": "10.2",
+          "prior": "13.4",
+          "read": "softer",
+          "reaction": "little; yields steady"
+        }
+      ],
+      "drivers": [
+        "AI trade reignited: Anthropic jumped about 15% after CEO Amodei published AI-legislation principles and said next-model pretraining is delayed to January; chips and memory names (MU, STX, WDC, AVGO) rallied and Alphabet rose 7% on AI search plans.",
+        "Software was the casualty: Amodei's remark about replacing outside tools with in-house ones hit Salesforce, ServiceNow, Adobe, Workday and Intuit; Box, Asana, Autodesk and DocuSign fell 4-6%.",
+        "Data was mixed and did not move rates: Chicago PMI 57.4 vs 55.0 expected beat, Dallas Fed manufacturing 6.8 vs 10.2 expected missed. Futures still price a 25 bp hike at the Dec 8-9 Fed meeting, so Friday's jobs report is the week's real test; the 10-year held near 4.92-4.93%.",
+        "Nvidia noise, not a driver: an expanded export-control compliance program and an Israel AI-factory buildout ahead of Jensen Huang's Capitol Hill appearances (House Tuesday, Senate Banking Thursday)."
+      ],
+      "sectors": {
+        "leaders": "Communication services, industrials, tech/semis",
+        "laggards": "Consumer staples, health care, software"
+      },
+      "afterHours": [
+        {
+          "ticker": "RBRK",
+          "move": "n/a",
+          "why": "Beat after the bell: EPS $0.27 vs $0.08 expected, revenue $461.5M vs $430.4M expected; after-hours reaction not confirmed at publish time."
+        }
+      ],
+      "calendar": [
+        {
+          "time": "9:00 CT",
+          "item": "ISM Manufacturing PMI (Nov)",
+          "consensus": "55.0 (prior 55.5)"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "JOLTS job openings (Oct)",
+          "consensus": "7.46M (prior 7.52M)"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "Construction spending (Oct)",
+          "consensus": "+0.7% (prior -1.9%)"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "Fed Gov. Bowman testimony",
+          "consensus": ""
+        },
+        {
+          "time": "9:30 CT",
+          "item": "Dallas Fed services (Nov)",
+          "consensus": "2 (prior 4)"
+        },
+        {
+          "time": "During day",
+          "item": "Nvidia CEO Huang House briefing",
+          "consensus": ""
+        },
+        {
+          "time": "Pre-market",
+          "item": "Earnings: Trip.com (TCOM)",
+          "consensus": ""
+        },
+        {
+          "time": "After close",
+          "item": "Earnings: Marvell (MRVL), MongoDB (MDB), Okta (OKTA), NetApp (NTAP), Credo (CRDO), Copart (CPRT), American Eagle (AEO), NIO",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "SMMT",
+          "move": "+92%",
+          "why": "Ivonescimab plus chemo beat Keytruda plus chemo on progression-free survival in a Phase 3 lung-cancer trial, two weeks after an FDA rejection."
+        },
+        {
+          "ticker": "ANT",
+          "move": "+15%",
+          "why": "Record high, back above $100 and its $83 IPO price on the Amodei essay and pretraining delay."
+        },
+        {
+          "ticker": "PANW",
+          "move": "+10%",
+          "why": "Cybersecurity bid (CRWD +7%, NET +11%) on reports advanced AI could threaten common encryption; claim unproven."
+        },
+        {
+          "ticker": "GOOGL",
+          "move": "+7%",
+          "why": "AI-driven search improvements; Zacks notes a $561B Google Cloud backlog."
+        },
+        {
+          "ticker": "MRVL",
+          "move": "+7%",
+          "why": "Chip rebound into Tuesday's earnings report."
+        },
+        {
+          "ticker": "NKE",
+          "move": "-2.8%",
+          "why": "Reports of weak holiday foot traffic."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008 - The Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+        },
+        {
+          "title": "Stock Market Today November 30 2026: Summary - Vista Partners",
+          "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+        },
+        {
+          "title": "Stock Market Today: November 30, 2026 - TheStreet Pro",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-11-30"
+        },
+        {
+          "title": "S&P 500 Closes November With Its Strongest Single-Day Gain in Weeks - 24/7 Wall St.",
+          "url": "https://247wallst.com/cards/risk-appetite-came-roaring-back-on-the-last-day-of-november-gspc-market-bell-01m8q4atrn1ey29c6ex5dbxwpv"
+        },
+        {
+          "title": "Bond traders are betting on more Fed rate hikes beyond December - MarketWatch (via FMP)",
+          "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e"
+        },
+        {
+          "title": "Week Ahead: Payrolls, Nvidia Hearing And MSCI Deletions - Seeking Alpha (via FMP)",
+          "url": "https://seekingalpha.com/article/4973189-week-ahead-payrolls-nvidia-hearing-msci-deletions"
+        },
+        {
+          "title": "A Year's Worth Of S&P 500 Drama In November - Seeking Alpha (via FMP)",
+          "url": "https://seekingalpha.com/article/4973207-a-years-worth-of-s-and-p-500-drama-in-november-eyeing-new-december-trends"
+        },
+        {
+          "title": "Stock Market News for Nov 30, 2026 - Zacks",
+          "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Does Alphabet's $561B Cloud Backlog Give the Stock Revenue Visibility? - Zacks",
+          "url": "https://www.zacks.com/stock/news/3037305/does-alphabet's-$561b-cloud-backlog-give-the-stock-revenue-visibility?&utm_source=zacks_mcp"
+        },
+        {
+          "title": "Summit Stock Falls on FDA Rejection for Lung Cancer Drug - Zacks",
+          "url": "https://www.zacks.com/stock/news/3030553/summit-stock-falls-on-fda-rejection-for-lung-cancer-drug?utm_source=zacks_mcp"
+        },
+        {
+          "title": "SMMT - Zacks",
+          "url": "https://www.zacks.com/stock/quote/SMMT?utm_source=zacks_mcp"
+        },
+        {
+          "title": "GOOGL - Zacks",
+          "url": "https://www.zacks.com/stock/quote/GOOGL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "PANW - Zacks",
+          "url": "https://www.zacks.com/stock/quote/PANW?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Prices, yields, sectors and calendars - Financial Modeling Prep",
+          "url": "https://financialmodelingprep.com"
+        }
+      ],
+      "id": "2026-11-30-afternoon"
+    },
+    {
+      "date": "2026-11-30",
       "session": "morning",
       "generatedAt": "2026-11-30T13:55:00Z",
       "headline": "Futures higher with tech leading, extending last week's sharp AI-led rebound, into a loaded week: Nvidia CEO Huang's congressional testimony, a Dec 8-9 Fed meeting with a hike priced, and Friday's jobs report.",
