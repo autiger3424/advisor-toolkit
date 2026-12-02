@@ -3,6 +3,305 @@
   "briefs": [
     {
       "date": "2026-12-02",
+      "session": "afternoon",
+      "generatedAt": "2026-12-02T21:45:00Z",
+      "headline": "A rotation day, not a risk-off day: the Dow extended its win streak (+0.8%) and the S&P 500 edged up (+0.2%) while the Nasdaq slipped (-0.2%) as Nvidia and chips sold off ahead of Jensen Huang's Senate testimony Thursday; the 10-year held above 5% for a second day with a Dec 9 Fed hike nearly fully priced.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,418",
+          "change": "+0.2%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,741",
+          "change": "-0.2%"
+        },
+        {
+          "label": "Dow",
+          "value": "51,350",
+          "change": "+0.8%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,781",
+          "change": "+0.5%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.05%",
+          "change": "+2 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "18.4",
+          "change": "-4.7%"
+        },
+        {
+          "label": "WTI",
+          "value": "$86.99",
+          "change": "+0.7%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,686",
+          "change": "+1.6%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$59,400",
+          "change": "-0.4%"
+        }
+      ],
+      "data": [
+        {
+          "name": "ADP private payrolls (Nov)",
+          "actual": "+76K",
+          "consensus": "+80K",
+          "prior": "+67K (rev. from +86K)",
+          "read": "in line; prior month revised down",
+          "reaction": "little market reaction; Friday BLS payrolls consensus ~+86K"
+        },
+        {
+          "name": "EIA crude inventories (wk Nov 27)",
+          "actual": "+3.3M bbl",
+          "consensus": "-0.4M bbl",
+          "prior": "+1.1M bbl",
+          "read": "larger build",
+          "reaction": "capped oil gains; WTI still settled +0.7%"
+        }
+      ],
+      "drivers": [
+        "AI/chip de-risking: Nvidia fell about 3% after House members said they were unconvinced by Huang's closed-door answers on chips diverted to China; he testifies publicly before Senate Banking on Thursday. The SOX chip index fell 1.8% and money rotated into utilities, industrials and healthcare. Breadth was strong (S&P advancers roughly 2.4 to 1) and the S&P recovered from an early dip.",
+        "Rates and Fed: the 10-year stayed above 5% for a second session; CME FedWatch shows about 90% odds of a 25 bp hike on Dec 9, with 50 bp odds ticking up to about 10%. Fed officials are in blackout, so no speakers until the decision.",
+        "Data: ADP private payrolls +76K vs about +80K consensus (in line); October revised down to +67K from +86K; wages +3.3% y/y. Friday's BLS payrolls consensus is about +86K.",
+        "Oil and geopolitics: WTI settled $86.99 (+0.7%) on tanker attacks around the Strait of Hormuz and Houthi strikes on Saudi Arabia, with a record-low Strategic Petroleum Reserve adding to the supply-risk narrative; a 3.3M bbl EIA crude build capped gains.",
+        "Markets also mourned Warren Buffett, who died Tuesday at 96; Berkshire shares dipped slightly. Changed since the morning: the pre-open narrative was AI pause plus higher yields equals risk-off; by the close it was a broad rotation with strong breadth and a falling VIX."
+      ],
+      "sectors": {
+        "leaders": "Utilities (+2.4%), Industrials (+2.2%), Healthcare (+1.8%)",
+        "laggards": "Communication Services (-1.5%), Energy (-1.0%); Tech flat with semis weak"
+      },
+      "afterHours": [
+        {
+          "ticker": "CRM",
+          "move": "-9.6%",
+          "why": "Q3 beat (EPS $4.14 vs $3.45, revenue $11.6B vs $11.46B) but Q4 guide (EPS $3.39-3.41, revenue $12.14-12.29B) came in below the Street"
+        },
+        {
+          "ticker": "SNOW",
+          "move": "+10%",
+          "why": "Revenue $1.74B vs $1.65B est.; EPS $0.57 vs $0.60; Q4 product-revenue guide about $1.72B"
+        },
+        {
+          "ticker": "FIVE",
+          "move": "+6%",
+          "why": "EPS $1.55 vs $1.19 est.; revenue $1.30B vs $1.24B est."
+        },
+        {
+          "ticker": "AI",
+          "move": "-17%",
+          "why": "C3.ai loss narrower than expected, revenue in line; shares sold off on the outlook"
+        }
+      ],
+      "calendar": [
+        {
+          "time": "7:30 CT",
+          "item": "Initial jobless claims (wk Nov 28)",
+          "consensus": "~190K (prior 189K)"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Continuing claims (wk Nov 21)",
+          "consensus": "~1,708K (prior 1,697K)"
+        },
+        {
+          "time": "8:45 CT",
+          "item": "S&P Global US Services PMI (Nov final)",
+          "consensus": "54.7 (prior 54.7)"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "ISM Services PMI (Nov)",
+          "consensus": "54.5-54.6 (prior 54.5)"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "Factory orders (Oct)",
+          "consensus": "+0.4% (prior +1.8%)"
+        },
+        {
+          "time": "Thu",
+          "item": "Jensen Huang testifies before Senate Banking Committee",
+          "consensus": "Nvidia/China chip-diversion questions"
+        },
+        {
+          "time": "Thu",
+          "item": "Fed speakers",
+          "consensus": "None; FOMC blackout ahead of Dec 9 decision"
+        },
+        {
+          "time": "Pre-mkt",
+          "item": "Earnings: Dollar General, Kroger, Hormel, Brown-Forman, PVH, RBC, TD, CIBC",
+          "consensus": "DG EPS $1.42; KR $1.16; HRL $0.37; BF-B $0.46; PVH $2.62; RY $2.94; TD $1.76; CM $1.80"
+        },
+        {
+          "time": "After close",
+          "item": "Earnings: Ulta Beauty, DocuSign, Veeva, SAIC, SentinelOne, Samsara, UiPath, Guidewire, Cooper Cos",
+          "consensus": "ULTA EPS $5.70; DOCU $1.18; VEEV $2.34; SAIC $2.35; S $0.09; IOT $0.19; PATH $0.19; GWRE $0.74; COO $1.07"
+        },
+        {
+          "time": "Fri 7:30 CT",
+          "item": "November jobs report (nonfarm payrolls)",
+          "consensus": "~+86K"
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "MDB",
+          "move": "-19%",
+          "why": "Beat and raised FY27 guidance, but sold off hard on high expectations"
+        },
+        {
+          "ticker": "M",
+          "move": "-15%",
+          "why": "Macy's EPS beat, revenue light, weak Q4 outlook"
+        },
+        {
+          "ticker": "LLY",
+          "move": "+3%",
+          "why": "Raised full-year guidance"
+        },
+        {
+          "ticker": "AMGN",
+          "move": "+3.1%",
+          "why": "Wells Fargo upgrade to overweight; led healthcare"
+        },
+        {
+          "ticker": "RKT",
+          "move": "+3.4%",
+          "why": "Joining the S&P 500 before the open on Dec 4"
+        },
+        {
+          "ticker": "SNDK",
+          "move": "-4%",
+          "why": "Sold off with memory and AI-hardware names"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wall Street mixed; Nvidia weighs on Nasdaq (Reuters via Kitco)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
+        },
+        {
+          "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
+        },
+        {
+          "title": "Stock Market Today, Dec. 2 (Motley Fool)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
+        },
+        {
+          "title": "Stock Market Update 2:30 PM ET (STL.News)",
+          "url": "https://www.stl.news/stock-market-update-december-2-2026-230-pm-et/"
+        },
+        {
+          "title": "Dow posts longest win streak since May 2025 (CNBC)",
+          "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "The VIX just did something it hasn't done in 40 years (CNBC via FMP)",
+          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+        },
+        {
+          "title": "The Fed will sound less hawkish next week, says CIBC's Chris Harvey (CNBC Television via FMP)",
+          "url": "https://www.youtube.com/watch?v=ZsZUYjTsiV0"
+        },
+        {
+          "title": "Huang Reverses China Chip Denials (Bloomberg via FMP)",
+          "url": "https://www.youtube.com/watch?v=oMhMJ3WuxBs"
+        },
+        {
+          "title": "Salesforce shares drop as Q4 outlook misses estimates (Investing.com)",
+          "url": "https://www.investing.com/news/earnings/salesforce-shares-drop-as-q4-outlook-misses-estimates-q3-beats-5062517"
+        },
+        {
+          "title": "Snowflake Q3 FY2027 results (StockNow)",
+          "url": "https://stocknow.ai/en/breaking-news/c4isnn2cvho5m7j5jw1mfyhs/snowflake-inc-snow-q3-2027-usd-adj-eps-0-57-exp-0-60-revenue-1-74bln-exp-1-65bln"
+        },
+        {
+          "title": "Oil Climbs as Supply Risks Intensify (Rigzone)",
+          "url": "https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article"
+        },
+        {
+          "title": "Jobless claims, services PMI, and ISM data highlight Thursday's agenda (Investing.com)",
+          "url": "https://au.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-4808378"
+        },
+        {
+          "title": "Key Events This Week: Jobs, ISMs, And Jensen Testifies (ZeroHedge)",
+          "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+        },
+        {
+          "title": "Pre-Market Mixed - Zacks, 12/02/2026",
+          "url": "https://www.zacks.com/stock/news/3038703/pre-market-mixed?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Stock Market News for Dec 2, 2026 - Zacks",
+          "url": "https://www.zacks.com/stock/news/3038308/stock-market-news-for-dec-2,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MDB Q3 Earnings Beat Estimates, Outlook Raised - Zacks, 12/02/2026",
+          "url": "https://www.zacks.com/stock/news/3038860/mdb-q3-earnings-beat-estimates-on-atlas-&-ea-strength,-outlook-raised?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MRVL Q3 Earnings Beat on Data Center Strength - Zacks, 12/02/2026",
+          "url": "https://www.zacks.com/stock/news/3038686/mrvl-q3-earnings-beat-on-data-center-strength,-outlook-raised?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MDB - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MDB?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MRVL - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MRVL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "OKTA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/OKTA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "SNOW - Zacks",
+          "url": "https://www.zacks.com/stock/quote/SNOW?utm_source=zacks_mcp"
+        },
+        {
+          "title": "PPL - Zacks",
+          "url": "https://www.zacks.com/stock/quote/PPL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "KSS - Zacks",
+          "url": "https://www.zacks.com/stock/quote/KSS?utm_source=zacks_mcp"
+        },
+        {
+          "title": "CEG - Zacks",
+          "url": "https://www.zacks.com/stock/quote/CEG?utm_source=zacks_mcp"
+        },
+        {
+          "title": "CSCO - Zacks",
+          "url": "https://www.zacks.com/stock/quote/CSCO?utm_source=zacks_mcp"
+        },
+        {
+          "title": "M - Zacks",
+          "url": "https://www.zacks.com/stock/quote/M?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-02-afternoon"
+    },
+    {
+      "date": "2026-12-02",
       "session": "morning",
       "generatedAt": "2026-12-02T13:59:34Z",
       "headline": "Mixed, tech-heavy open: Nasdaq futures lag as Marvell's guidance and Nvidia's China testimony hit chips, while the Dow leads and the 10-year sits above 5% with a Fed hike priced for next week.",
