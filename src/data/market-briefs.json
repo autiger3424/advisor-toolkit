@@ -3,6 +3,260 @@
   "briefs": [
     {
       "date": "2026-12-03",
+      "session": "afternoon",
+      "generatedAt": "2026-12-03T21:30:00Z",
+      "headline": "Stocks shook off a sharply lower open to finish mixed and roughly flat, as a bitcoin crash on an encryption scare, a hot data run and Nvidia's Senate grilling were absorbed by a late bid into chips, cybersecurity and materials.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,406",
+          "change": "+0.07%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,773",
+          "change": "+0.34%"
+        },
+        {
+          "label": "Dow",
+          "value": "51,157",
+          "change": "-0.20%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,779",
+          "change": "-0.09%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.08%",
+          "change": "+1 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "18.4",
+          "change": "+0.1%"
+        },
+        {
+          "label": "WTI",
+          "value": "$84.3",
+          "change": "-3.1%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,764",
+          "change": "+2.3%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$54.2K",
+          "change": "-7.9%"
+        }
+      ],
+      "data": [
+        {
+          "name": "Initial jobless claims",
+          "actual": "181K",
+          "consensus": "195K",
+          "prior": "191K",
+          "read": "lowest since May 1969",
+          "reaction": "yields firm, hike odds steady"
+        },
+        {
+          "name": "ISM Services PMI (Nov)",
+          "actual": "55.8",
+          "consensus": "54.5",
+          "prior": "54.5",
+          "read": "firmer; new orders 61.9, prices 68.5",
+          "reaction": "supports hawkish Fed"
+        },
+        {
+          "name": "Factory orders (Oct)",
+          "actual": "+1.0%",
+          "consensus": "+0.4%",
+          "prior": "+2.0%",
+          "read": "firmer",
+          "reaction": "minor"
+        },
+        {
+          "name": "S&P Global Services PMI (Nov)",
+          "actual": "53.8",
+          "consensus": "54.7",
+          "prior": "56.1",
+          "read": "softer",
+          "reaction": "minor"
+        },
+        {
+          "name": "Challenger job cuts (Nov)",
+          "actual": "75.3K",
+          "consensus": "48K",
+          "prior": "44.0K",
+          "read": "higher",
+          "reaction": "minor"
+        }
+      ],
+      "drivers": [
+        "Crypto crash on an AI/encryption warning: a US intelligence advisory urging firms to upgrade encryption (AI may find cryptographic weaknesses; quantum fears piled on) sent bitcoin down as much as 13% to a two-year low near $50.9K. MSTR fell 15% and COIN about 8%, while cybersecurity and quantum names surged (PANW +14-16%, CRWD and NET +12%, IONQ +20%, RGTI +16%).",
+        "Labor and services data ran hot: initial claims 181K vs 195K expected, the lowest since May 1969; ISM Services 55.8 vs 54.5 with new orders at 61.9; factory orders +1.0% vs +0.4%. A 25 bp Fed hike on Dec 9 stays the market's base case and the 10-year held near 5.08%.",
+        "Nvidia CEO Jensen Huang testified before Senate Banking on chip smuggling; Senator Warren accused him of lying and Senator Ricketts pushed to subpoena the board. NVDA fell about 3% early and closed down 0.8%; AMD +7% and Intel +4% as the share-shift trade continued.",
+        "Software sold off: Salesforce beat on Q3 but guided Q4 revenue ($12.14-12.29B) and EPS ($3.39-3.41) below the Street and fell 6-9%; C3.ai dropped 34% after withdrawing long-term targets; Microsoft slipped 2%.",
+        "Changed since the morning: futures were down hard pre-market (Dow -450) but the Huang hearing proved less damaging than feared and the tape recovered into the close. Also, Trump signed the bipartisan energy permitting-reform bill (solar rallied), oil fell 3% despite Iranian attacks near the Strait of Hormuz, gold rose 2.3%, and CNBC reported Tesla-SpaceX merger talks."
+      ],
+      "sectors": {
+        "leaders": "Materials, Utilities, Technology (semis and cybersecurity)",
+        "laggards": "Energy, Communication Services; software the weak pocket inside tech"
+      },
+      "afterHours": [
+        {
+          "ticker": "DOCU",
+          "move": "+3.5%",
+          "why": "Q3 beat: EPS $1.25 vs $1.18, revenue $897M vs $889M"
+        },
+        {
+          "ticker": "VEEV",
+          "move": "-8%",
+          "why": "Falling despite a beat (EPS $2.40 vs $2.34, revenue $953M vs $935M)"
+        },
+        {
+          "ticker": "IOT",
+          "move": "-4%",
+          "why": "Samsara lower despite a beat (EPS $0.24 vs $0.19)"
+        },
+        {
+          "ticker": "ULTA",
+          "move": "flat",
+          "why": "EPS $5.90 vs $5.70, revenue $3.08B vs $3.01B; little after-hours reaction so far"
+        },
+        {
+          "ticker": "PVH",
+          "move": "flat",
+          "why": "EPS $2.87 vs $2.62 on thin after-hours trade"
+        }
+      ],
+      "calendar": [
+        {
+          "time": "7:30 CT",
+          "item": "November jobs report (7:30 CT): nonfarm payrolls, unemployment rate, average hourly earnings",
+          "consensus": "NFP +90K (prior +165K); unemployment 4.1%; AHE +0.3% m/m, +3.0% y/y"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "University of Michigan consumer sentiment, December preliminary",
+          "consensus": "53.0 (prior 51.5); 1-yr inflation expectations 3.7%"
+        },
+        {
+          "time": "12:00 CT",
+          "item": "Baker Hughes oil rig count",
+          "consensus": "469 (prior 470)"
+        },
+        {
+          "time": "All day",
+          "item": "Fed speakers: none (pre-meeting blackout ahead of the Dec 9 decision; market prices a 25 bp hike)",
+          "consensus": ""
+        },
+        {
+          "time": "All day",
+          "item": "Notable earnings: no major large-cap US reporters scheduled",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "PANW",
+          "move": "+14%",
+          "why": "Cybersecurity bid on the US encryption warning; CRWD, NET, OKTA and S rallied in sympathy"
+        },
+        {
+          "ticker": "MSTR",
+          "move": "-15%",
+          "why": "Bitcoin fell to a two-year low"
+        },
+        {
+          "ticker": "CRM",
+          "move": "-6% to -9%",
+          "why": "Soft Q4 guidance despite a Q3 beat; dragged software lower"
+        },
+        {
+          "ticker": "AI",
+          "move": "-34%",
+          "why": "C3.ai withdrew its long-term financial targets"
+        },
+        {
+          "ticker": "IONQ",
+          "move": "+20%",
+          "why": "Quantum names rallied on the same encryption scare; RGTI +16%, QBTS +13%"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        },
+        {
+          "title": "Stock Market Today, Dec. 3: AI Trade Takes a Turn as Cybersecurity Stocks Surge - Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+        },
+        {
+          "title": "Strong November Jobs Report Could Nudge Fed Toward Back-to-Back Rate Increases - Barron's (via FMP)",
+          "url": "https://www.barrons.com/articles/november-jobs-employment-payrolls-report-economy-6ed5366b"
+        },
+        {
+          "title": "U.S. jobless claims fall to lowest since 1969 - Fast Company (via FMP)",
+          "url": "https://www.fastcompany.com/91652424/jobs-layoffs-economy-consumer"
+        },
+        {
+          "title": "Jobless claims plunge to lowest level since 1969 - Fox Business (via FMP)",
+          "url": "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969"
+        },
+        {
+          "title": "Bitcoin Hits Two-Year Low on AI, Quantum Concerns - Bloomberg (via FMP)",
+          "url": "https://www.youtube.com/watch?v=3kh8VYYVuxU"
+        },
+        {
+          "title": "Senator Warren Accuses Huang of Lying - Bloomberg (via FMP)",
+          "url": "https://www.youtube.com/watch?v=l7HqHGgDkG8"
+        },
+        {
+          "title": "Senator Ricketts Pushes to Subpoena Nvidia's Board - Bloomberg (via FMP)",
+          "url": "https://www.youtube.com/watch?v=7h-EXeyVN88"
+        },
+        {
+          "title": "Trump Signs Bipartisan Energy Permitting Bill - Fox Business (via FMP)",
+          "url": "https://www.youtube.com/watch?v=UEGXZAbxMYU"
+        },
+        {
+          "title": "Canadian dollar weakens as investors weigh a hawkish Fed - Reuters (via FMP)",
+          "url": "https://www.reuters.com/markets/us/canadian-dollar-weakens-investors-weigh-prospects-hawkish-fed-2026-12-03/"
+        },
+        {
+          "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill - Zacks, Dec 03, 2026",
+          "url": "https://www.zacks.com/stock/news/3039461/new-jobless-claims-fall-to-1969-levels,-huang-back-on-the-hill?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Salesforce Q3 Earnings Beat on Strong Sales & Investment Gains - Zacks, Dec 03, 2026",
+          "url": "https://www.zacks.com/stock/news/3039620/salesforce-q3-earnings-beat-on-strong-sales-&-investment-gains?utm_source=zacks_mcp"
+        },
+        {
+          "title": "SNOW Q3 Earnings Miss Estimates, Robust AI Demand Drives Revenues - Zacks, Dec 03, 2026",
+          "url": "https://www.zacks.com/stock/news/3039735/snow-q3-earnings-miss-estimates,-robust-ai-demand-drives-revenues?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "CRM - Zacks",
+          "url": "https://www.zacks.com/stock/quote/CRM?utm_source=zacks_mcp"
+        },
+        {
+          "title": "SNOW - Zacks",
+          "url": "https://www.zacks.com/stock/quote/SNOW?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-03-afternoon"
+    },
+    {
+      "date": "2026-12-03",
       "session": "morning",
       "generatedAt": "2026-12-03T14:00:00Z",
       "headline": "Risk-off open ahead: futures down 1.2 to 1.4 percent as an NSA and big-tech push to replace current encryption over AI-cracking fears crushes crypto and lifts cybersecurity names, with Jensen Huang's Senate testimony still to come; strong jobless claims did not change the tone.",
