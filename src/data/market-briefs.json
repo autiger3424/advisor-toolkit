@@ -3,6 +3,272 @@
   "briefs": [
     {
       "date": "2026-12-04",
+      "session": "afternoon",
+      "generatedAt": "2026-12-04T21:40:00Z",
+      "headline": "Stocks sold off into the weekend, Nasdaq down 2.4%, as a WSJ report that OpenAI's revenue has stalled about 20% below plan hit the whole AI chain, and a negative November payrolls print (-6K) did not shake the market's near-certain Fed hike next Wednesday. Selling deepened through the afternoon with no reversal.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,295.77",
+          "change": "-1.49%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,186.78",
+          "change": "-2.37%"
+        },
+        {
+          "label": "Dow",
+          "value": "50,760.79",
+          "change": "-0.77%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,772.90",
+          "change": "-0.21%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.01%",
+          "change": "-7bp"
+        },
+        {
+          "label": "VIX",
+          "value": "21.81",
+          "change": "+18.1%"
+        },
+        {
+          "label": "WTI",
+          "value": "$83.2",
+          "change": "-1.4%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,808",
+          "change": "+1.0%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$48,300",
+          "change": "-8.5%"
+        }
+      ],
+      "data": [
+        {
+          "name": "Nonfarm payrolls (Nov)",
+          "actual": "-6K",
+          "consensus": "+90K",
+          "prior": "+144K",
+          "read": "First negative print of the cycle; private payrolls +6K vs +86K est",
+          "reaction": "10-yr fell 7bp to 5.01%; Dec 9 hike still ~92% priced"
+        },
+        {
+          "name": "Unemployment rate (Nov)",
+          "actual": "4.0%",
+          "consensus": "4.1%",
+          "prior": "4.1%",
+          "read": "Fell only because participation slipped to 61.8%",
+          "reaction": "Not read as strength"
+        },
+        {
+          "name": "Avg hourly earnings m/m (Nov)",
+          "actual": "+0.2%",
+          "consensus": "+0.3%",
+          "prior": "+0.4%",
+          "read": "Wage pressure cooling; 3.0% y/y in line",
+          "reaction": "Supported the bond bid"
+        },
+        {
+          "name": "UMich consumer sentiment (Dec prelim)",
+          "actual": "55.7",
+          "consensus": "53.0",
+          "prior": "51.5",
+          "read": "Beat; 1-yr inflation expectations eased to 3.5% from 3.7%",
+          "reaction": "Ignored by equities"
+        }
+      ],
+      "drivers": [
+        "OpenAI stall (WSJ): annualized revenue roughly flat near $50B for two months and about 20% under its Q4 target, with muted GPT-6.2 uptake cited. NVDA -7.8%, AMD -8%, ORCL -9.5%, CRWV -12%, INTC -7%; a Bill Gates letter to Congress on AI displacing workers added to the mood.",
+        "Jobs: payrolls -6K vs +90K est (Oct revised to +144K); unemployment 4.0% vs 4.1% only because participation slipped to 61.8%; wages +0.2% m/m vs +0.3%. Yields fell, but a 25bp hike on Dec 9 is still about 92% priced, so the focus is on 2027 guidance.",
+        "Crypto and encryption scare, day two: the NSA post-quantum warning kept pressure on bitcoin, which broke below $50K for the first time since Aug 2024. MSTR -9%, IBIT -7%, miners down 10-15%.",
+        "Changed since the morning: UMich sentiment beat with easing inflation expectations was ignored; utilities (-2.2%) joined the AI-power unwind while health care, real estate and materials caught the rotation."
+      ],
+      "sectors": {
+        "leaders": "Health Care, Real Estate, Materials",
+        "laggards": "Utilities, Industrials, Communication Services, Tech"
+      },
+      "afterHours": [
+        {
+          "ticker": "ANT",
+          "move": "+4.1%",
+          "why": "Anthropic joins the Nasdaq-100 before the open on Dec 21; no notable earnings after Friday's close"
+        }
+      ],
+      "calendar": [
+        {
+          "time": "10:00 CT Mon",
+          "item": "NY Fed consumer inflation expectations (Nov)",
+          "consensus": "3.9% (prior 3.9%)"
+        },
+        {
+          "time": "12:00 CT Mon",
+          "item": "3-year note auction",
+          "consensus": "prior 4.627%"
+        },
+        {
+          "time": "2:00 CT Mon",
+          "item": "Consumer credit (Oct)",
+          "consensus": "$14.2B (prior $27.8B)"
+        },
+        {
+          "time": "After close Mon",
+          "item": "Toll Brothers (TOL) earnings",
+          "consensus": "EPS $4.87"
+        },
+        {
+          "time": "All day Mon",
+          "item": "Fed speakers: none, FOMC blackout",
+          "consensus": "25bp hike on Wed Dec 9 ~92% priced"
+        },
+        {
+          "time": "7:30 CT Tue",
+          "item": "Trade balance (Oct); 10-yr note auction 12:00 CT",
+          "consensus": "-$120B (prior -$105B)"
+        },
+        {
+          "time": "1:00 CT Wed",
+          "item": "Fed decision, projections; Powell presser 1:30 CT",
+          "consensus": "Hike to 4.25% from 4.00%"
+        },
+        {
+          "time": "7:30 CT Thu",
+          "item": "CPI (Nov) and initial claims; 30-yr bond auction 12:00 CT",
+          "consensus": "Headline 3.7% y/y, 0.0% m/m; core 2.9% y/y, 0.2% m/m; claims 189K"
+        },
+        {
+          "time": "Fri",
+          "item": "Fed speakers Goolsbee (8:40 CT), Waller (1:00 CT), Cook (1:15 CT)",
+          "consensus": "First post-meeting commentary"
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "ORCL",
+          "move": "-9.5%",
+          "why": "Biggest OpenAI-linked cloud counterparty; sold on the WSJ revenue-stall report"
+        },
+        {
+          "ticker": "CRWV",
+          "move": "-12.2%",
+          "why": "Neocloud exposure to OpenAI spending"
+        },
+        {
+          "ticker": "S",
+          "move": "+20.0%",
+          "why": "SentinelOne beat on Q3 EPS and revenue; cybersecurity bid continued"
+        },
+        {
+          "ticker": "FRHC",
+          "move": "-25.4%",
+          "why": "SEC alleges a $4B fraud at Freedom Holding and its CEO"
+        },
+        {
+          "ticker": "F",
+          "move": "+5.7%",
+          "why": "Standout large-cap gainer in a down tape"
+        },
+        {
+          "ticker": "INTC",
+          "move": "-7.2%",
+          "why": "Sold with the AI chip complex"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        },
+        {
+          "title": "Stock Market Today, Dec. 4: Markets Await Jobs Report; OpenAI Revenue Miss Weighs on Sentiment (TipRanks)",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
+        },
+        {
+          "title": "Bitcoin dives below $50K for first time in two years (NY Post, via FMP)",
+          "url": "https://nypost.com/2026/12/04/business/bitcoin-dives-below-50k-for-first-time-in-two-years-on-fears-ai-could-hack-safeguards/"
+        },
+        {
+          "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets (Fox Business, via FMP)",
+          "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+        },
+        {
+          "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring (NYT, via FMP)",
+          "url": "https://www.nytimes.com/2026/12/04/business/economy/heres-the-latest.html"
+        },
+        {
+          "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions (WSJ, via FMP)",
+          "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad"
+        },
+        {
+          "title": "Kazakh billionaire hit with SEC fraud charges; Freedom Holding stock plunging (MarketWatch, via FMP)",
+          "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589"
+        },
+        {
+          "title": "The AI trade and jobs report push stocks lower (CNBC Television, via FMP)",
+          "url": "https://www.youtube.com/watch?v=h_xbj-YHBsk"
+        },
+        {
+          "title": "Stock Market News for Dec 4, 2026 (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3040007/stock-market-news-for-dec-4,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "SentinelOne (S) Q3 Earnings and Revenues Surpass Estimates (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3039754/sentinelone-(s)-q3-earnings-and-revenues-surpass-estimates?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "ORCL - Zacks",
+          "url": "https://www.zacks.com/stock/quote/ORCL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "S - Zacks",
+          "url": "https://www.zacks.com/stock/quote/S?utm_source=zacks_mcp"
+        },
+        {
+          "title": "CVI - Zacks",
+          "url": "https://www.zacks.com/stock/quote/CVI?utm_source=zacks_mcp"
+        },
+        {
+          "title": "GDYN - Zacks",
+          "url": "https://www.zacks.com/stock/quote/GDYN?utm_source=zacks_mcp"
+        },
+        {
+          "title": "SNOW - Zacks",
+          "url": "https://www.zacks.com/stock/quote/SNOW?utm_source=zacks_mcp"
+        },
+        {
+          "title": "CBRS - Zacks",
+          "url": "https://www.zacks.com/stock/quote/CBRS?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MDB - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MDB?utm_source=zacks_mcp"
+        },
+        {
+          "title": "OKTA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/OKTA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "HOOD - Zacks",
+          "url": "https://www.zacks.com/stock/quote/HOOD?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-04-afternoon"
+    },
+    {
+      "date": "2026-12-04",
       "session": "morning",
       "generatedAt": "2026-12-04T13:59:00Z",
       "headline": "Risk-off into the open: Nasdaq futures fell about 2% overnight on a WSJ report that OpenAI is running roughly 20% below its internal revenue targets, and a surprise negative November payrolls print pared the losses only partly while pulling yields lower.",
