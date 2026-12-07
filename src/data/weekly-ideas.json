@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-07",
   "generatedBy": "scripts/screen.mjs (FMP, quality + growth)",
-  "priceDate": "2026-11-27",
+  "priceDate": "2026-12-04",
   "rules": {
     "universe": "US stocks over $25B by sector (FMP screener), top 15 per sector by market cap, plus an AI watchlist; current holdings always re-screened",
     "quality": "gate: ROIC ≥ 10% (financials ROE ≥ 12%), operating margin ≥ 10% and not down more than 3 pts over 2 years, 3-yr operating cash flow ≥ 80% of net income, net debt ≤ 3x EBITDA; relaxed for financials, REITs, utilities and thin-margin sectors",
@@ -15,14 +15,48 @@
   "sectorsEmpty": [],
   "holdings": [
     {
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc.",
+      "sector": "Technology",
+      "sleeve": "core",
+      "zacksRank": null,
+      "price": 354.19,
+      "ret52w": 152.3,
+      "vsHigh": -40.5,
+      "fwdEpsGrowth": 100.7,
+      "fwdRevGrowth": 47.4,
+      "trailEpsGrowth": 38.9,
+      "epsFy1": 29.73,
+      "fy1": "2027",
+      "revision": 14.8,
+      "roic": 27.6,
+      "roe": -1077.2,
+      "opMargin": 10.9,
+      "netMargin": 8.7,
+      "cashConv": 175.6,
+      "fcfToNi": 117.7,
+      "netDebtEbitda": 1.1,
+      "pe": 14.7,
+      "ps": 1.3,
+      "peg": 0.1,
+      "upgrades": 0,
+      "downgrades": 1,
+      "lastSurprise": 43.2,
+      "gateStrikes": 0,
+      "score": 97.8,
+      "tag": "Watch",
+      "reason": "41% below its 52-week high (price only, not a removal trigger)",
+      "nextEarnings": "2027-02-25"
+    },
+    {
       "ticker": "ANET",
       "name": "Arista Networks, Inc.",
       "sector": "Technology",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 174.73,
-      "ret52w": 36.4,
-      "vsHigh": -19.6,
+      "price": 196.05,
+      "ret52w": 51.8,
+      "vsHigh": -9.8,
       "fwdEpsGrowth": 48.4,
       "fwdRevGrowth": 44.2,
       "trailEpsGrowth": 37,
@@ -36,16 +70,16 @@
       "cashConv": 119.7,
       "fcfToNi": 117.5,
       "netDebtEbitda": -0.4,
-      "pe": 46.3,
-      "ps": 18.6,
-      "peg": 1,
+      "pe": 52,
+      "ps": 20.8,
+      "peg": 1.1,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 11.1,
       "gateStrikes": 0,
-      "score": 88.5,
+      "score": 88.3,
       "tag": "Hold",
-      "reason": "EPS growth +48%/yr expected through 2027; revenue +44%/yr; ROIC 23%; estimates +6.4% in 42d",
+      "reason": "EPS growth +48%/yr expected through 2027; revenue +44%/yr; ROIC 23%; estimates +6.4% in 49d",
       "nextEarnings": "2027-02-11"
     },
     {
@@ -54,15 +88,15 @@
       "sector": "Technology",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 150.49,
-      "ret52w": -16.4,
-      "vsHigh": -38.2,
-      "fwdEpsGrowth": 84,
-      "fwdRevGrowth": 83.5,
+      "price": 138.81,
+      "ret52w": -25.2,
+      "vsHigh": -43,
+      "fwdEpsGrowth": 84.1,
+      "fwdRevGrowth": 83.7,
       "trailEpsGrowth": 206.6,
-      "epsFy1": 9.63,
+      "epsFy1": 9.64,
       "fy1": "2027",
-      "revision": 3.7,
+      "revision": 3.8,
       "roic": 62.8,
       "roe": 106.7,
       "opMargin": 66.1,
@@ -70,16 +104,16 @@
       "cashConv": 87.5,
       "fcfToNi": 82.9,
       "netDebtEbitda": 0,
-      "pe": 16.1,
-      "ps": 10,
+      "pe": 14.8,
+      "ps": 9.2,
       "peg": 0.2,
       "upgrades": 2,
       "downgrades": 10,
       "lastSurprise": 7.6,
       "gateStrikes": 0,
-      "score": 85.2,
+      "score": 85.3,
       "tag": "Watch",
-      "reason": "38% below its 52-week high (price only, not a removal trigger)",
+      "reason": "43% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-02-24"
     },
     {
@@ -88,15 +122,15 @@
       "sector": "Technology",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 75.14,
-      "ret52w": 7.9,
-      "vsHigh": -16.4,
-      "fwdEpsGrowth": 47.6,
-      "fwdRevGrowth": 40.7,
+      "price": 79.33,
+      "ret52w": 13.3,
+      "vsHigh": -11.8,
+      "fwdEpsGrowth": 48.2,
+      "fwdRevGrowth": 40.9,
       "trailEpsGrowth": 29.7,
-      "epsFy1": 2.82,
+      "epsFy1": 2.83,
       "fy1": "2026",
-      "revision": 5.2,
+      "revision": 5.6,
       "roic": 17.2,
       "roe": 39.6,
       "opMargin": 27.9,
@@ -104,16 +138,16 @@
       "cashConv": 124.1,
       "fcfToNi": 100.5,
       "netDebtEbitda": 1.3,
-      "pe": 31.2,
-      "ps": 5.6,
+      "pe": 32.9,
+      "ps": 5.9,
       "peg": 0.7,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 9.7,
       "gateStrikes": 0,
-      "score": 84.9,
+      "score": 85.2,
       "tag": "Hold",
-      "reason": "EPS growth +48%/yr expected through 2027; revenue +41%/yr; ROIC 17%; estimates +5.2% in 42d",
+      "reason": "EPS growth +48%/yr expected through 2027; revenue +41%/yr; ROIC 17%; estimates +5.6% in 49d",
       "nextEarnings": "2027-01-27"
     },
     {
@@ -122,67 +156,33 @@
       "sector": "Technology",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 115.57,
-      "ret52w": -32.5,
-      "vsHigh": -62.6,
-      "fwdEpsGrowth": 96.3,
-      "fwdRevGrowth": 70,
+      "price": 102.25,
+      "ret52w": -42.9,
+      "vsHigh": -66.9,
+      "fwdEpsGrowth": 98,
+      "fwdRevGrowth": 72.3,
       "trailEpsGrowth": null,
-      "epsFy1": 6.3,
+      "epsFy1": 6.33,
       "fy1": "2027",
-      "revision": 0,
-      "roic": 17.9,
-      "roe": 27.2,
-      "opMargin": 31.7,
-      "netMargin": 33.8,
+      "revision": 0.5,
+      "roic": 18.3,
+      "roe": 25.5,
+      "opMargin": 30.6,
+      "netMargin": 32.9,
       "cashConv": 113.3,
       "fcfToNi": 91.3,
       "netDebtEbitda": -0.8,
-      "pe": 39.2,
-      "ps": 13.7,
-      "peg": 0.4,
+      "pe": 30.9,
+      "ps": 10.4,
+      "peg": 0.3,
       "upgrades": 0,
       "downgrades": 0,
-      "lastSurprise": 2.6,
+      "lastSurprise": 5.4,
       "gateStrikes": 0,
-      "score": 78.2,
+      "score": 81,
       "tag": "Watch",
-      "reason": "reports 2026-12-01. 63% below its 52-week high (price only, not a removal trigger)",
-      "nextEarnings": "2026-12-01"
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML Holding N.V.",
-      "sector": "Technology",
-      "sleeve": "core",
-      "zacksRank": null,
-      "price": 1325.82,
-      "ret52w": 21.9,
-      "vsHigh": -33.7,
-      "fwdEpsGrowth": 51.8,
-      "fwdRevGrowth": 32.5,
-      "trailEpsGrowth": 20.5,
-      "epsFy1": 41.19,
-      "fy1": "2026",
-      "revision": 0.4,
-      "roic": 37.2,
-      "roe": 63.9,
-      "opMargin": 38.6,
-      "netMargin": 34.1,
-      "cashConv": 117,
-      "fcfToNi": 93.6,
-      "netDebtEbitda": -0.4,
-      "pe": 34.2,
-      "ps": 11.7,
-      "peg": 0.7,
-      "upgrades": 0,
-      "downgrades": 0,
-      "lastSurprise": 19.4,
-      "gateStrikes": 0,
-      "score": 77.5,
-      "tag": "Watch",
-      "reason": "34% below its 52-week high (price only, not a removal trigger)",
-      "nextEarnings": "2027-01-27"
+      "reason": "67% below its 52-week high (price only, not a removal trigger)",
+      "nextEarnings": "2027-03-01"
     },
     {
       "ticker": "TER",
@@ -190,9 +190,9 @@
       "sector": "Technology",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 222.96,
-      "ret52w": 24.1,
-      "vsHigh": -54.3,
+      "price": 235.6,
+      "ret52w": 16.1,
+      "vsHigh": -51.7,
       "fwdEpsGrowth": 88.7,
       "fwdRevGrowth": 43,
       "trailEpsGrowth": -6.3,
@@ -206,8 +206,8 @@
       "cashConv": 125,
       "fcfToNi": 87.4,
       "netDebtEbitda": -0.2,
-      "pe": 25.4,
-      "ps": 7,
+      "pe": 26.9,
+      "ps": 7.4,
       "peg": 0.3,
       "upgrades": 0,
       "downgrades": 0,
@@ -215,7 +215,41 @@
       "gateStrikes": 0,
       "score": 77.1,
       "tag": "Watch",
-      "reason": "54% below its 52-week high (price only, not a removal trigger)",
+      "reason": "52% below its 52-week high (price only, not a removal trigger)",
+      "nextEarnings": "2027-01-27"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "sector": "Technology",
+      "sleeve": "core",
+      "zacksRank": null,
+      "price": 1323.35,
+      "ret52w": 18.2,
+      "vsHigh": -33.8,
+      "fwdEpsGrowth": 51.6,
+      "fwdRevGrowth": 32.4,
+      "trailEpsGrowth": 20.5,
+      "epsFy1": 41.07,
+      "fy1": "2026",
+      "revision": 0.1,
+      "roic": 37.2,
+      "roe": 63.9,
+      "opMargin": 38.6,
+      "netMargin": 34.1,
+      "cashConv": 117,
+      "fcfToNi": 93.6,
+      "netDebtEbitda": -0.4,
+      "pe": 35.3,
+      "ps": 12.1,
+      "peg": 0.7,
+      "upgrades": 0,
+      "downgrades": 0,
+      "lastSurprise": 19.4,
+      "gateStrikes": 0,
+      "score": 76.9,
+      "tag": "Watch",
+      "reason": "34% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-01-27"
     },
     {
@@ -224,9 +258,9 @@
       "sector": "Technology",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 192.69,
-      "ret52w": 24.5,
-      "vsHigh": -56.1,
+      "price": 196.5,
+      "ret52w": 20.7,
+      "vsHigh": -55.2,
       "fwdEpsGrowth": 45,
       "fwdRevGrowth": 35.1,
       "trailEpsGrowth": 20.2,
@@ -240,16 +274,16 @@
       "cashConv": 101.4,
       "fcfToNi": 88.5,
       "netDebtEbitda": -0.4,
-      "pe": 28.5,
-      "ps": 9.2,
+      "pe": 29.1,
+      "ps": 9.4,
       "peg": 0.6,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 0.9,
       "gateStrikes": 0,
-      "score": 75.5,
+      "score": 75.8,
       "tag": "Watch",
-      "reason": "56% below its 52-week high (price only, not a removal trigger)",
+      "reason": "55% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-01-27"
     },
     {
@@ -258,13 +292,13 @@
       "sector": "Technology",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 399.21,
-      "ret52w": -36,
-      "vsHigh": -45.9,
-      "fwdEpsGrowth": 46,
+      "price": 387.49,
+      "ret52w": -43.8,
+      "vsHigh": -47.5,
+      "fwdEpsGrowth": 45.9,
       "fwdRevGrowth": 38.6,
       "trailEpsGrowth": null,
-      "epsFy1": 16.26,
+      "epsFy1": 16.25,
       "fy1": "2026",
       "revision": 2.8,
       "roic": 70.6,
@@ -274,51 +308,17 @@
       "cashConv": 132.8,
       "fcfToNi": 132.1,
       "netDebtEbitda": 0.1,
-      "pe": 26.8,
-      "ps": 15.8,
+      "pe": 26,
+      "ps": 15.3,
       "peg": 0.6,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 6.7,
       "gateStrikes": 0,
-      "score": 71.8,
+      "score": 72.3,
       "tag": "Watch",
-      "reason": "46% below its 52-week high (price only, not a removal trigger)",
+      "reason": "47% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-02-10"
-    },
-    {
-      "ticker": "DELL",
-      "name": "Dell Technologies Inc.",
-      "sector": "Technology",
-      "sleeve": "core",
-      "zacksRank": null,
-      "price": 316.96,
-      "ret52w": 140,
-      "vsHigh": -46.8,
-      "fwdEpsGrowth": 99.4,
-      "fwdRevGrowth": 46.8,
-      "trailEpsGrowth": 38.9,
-      "epsFy1": 29.29,
-      "fy1": "2027",
-      "revision": 13.1,
-      "roic": 27.6,
-      "roe": -1077.2,
-      "opMargin": 10.9,
-      "netMargin": 8.7,
-      "cashConv": 175.6,
-      "fcfToNi": 117.7,
-      "netDebtEbitda": 1.1,
-      "pe": 13.1,
-      "ps": 1.1,
-      "peg": 0.1,
-      "upgrades": 0,
-      "downgrades": 1,
-      "lastSurprise": 43.2,
-      "gateStrikes": 0,
-      "score": 97.9,
-      "tag": "New",
-      "reason": "added by screen. 47% below its 52-week high (price only, not a removal trigger)",
-      "nextEarnings": "2027-02-25"
     },
     {
       "ticker": "RDDT",
@@ -326,15 +326,15 @@
       "sector": "Communication Services",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 93.83,
-      "ret52w": -58,
-      "vsHigh": -64.4,
-      "fwdEpsGrowth": 60.7,
-      "fwdRevGrowth": 40.3,
+      "price": 97.39,
+      "ret52w": -58.9,
+      "vsHigh": -63,
+      "fwdEpsGrowth": 60.8,
+      "fwdRevGrowth": 40,
       "trailEpsGrowth": null,
-      "epsFy1": 5.45,
+      "epsFy1": 5.47,
       "fy1": "2026",
-      "revision": 1,
+      "revision": 1.4,
       "roic": 24.8,
       "roe": 30.6,
       "opMargin": 29.4,
@@ -342,51 +342,17 @@
       "cashConv": 121.5,
       "fcfToNi": null,
       "netDebtEbitda": -1.3,
-      "pe": 18.1,
-      "ps": 5.9,
+      "pe": 18.8,
+      "ps": 6.1,
       "peg": 0.3,
       "upgrades": 0,
       "downgrades": 4,
       "lastSurprise": 5.3,
       "gateStrikes": 0,
-      "score": 65.8,
+      "score": 66.3,
       "tag": "Watch",
-      "reason": "64% below its 52-week high (price only, not a removal trigger)",
+      "reason": "63% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-02-04"
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix, Inc.",
-      "sector": "Communication Services",
-      "sleeve": "core",
-      "zacksRank": null,
-      "price": 60.93,
-      "ret52w": -44.2,
-      "vsHigh": -44.5,
-      "fwdEpsGrowth": 21.9,
-      "fwdRevGrowth": 11.9,
-      "trailEpsGrowth": 36.3,
-      "epsFy1": 3.58,
-      "fy1": "2026",
-      "revision": -0.5,
-      "roic": 26.6,
-      "roe": 50.4,
-      "opMargin": 31.3,
-      "netMargin": 29.7,
-      "cashConv": 98.7,
-      "fcfToNi": 92.9,
-      "netDebtEbitda": 0.2,
-      "pe": 17.3,
-      "ps": 5,
-      "peg": 0.8,
-      "upgrades": 0,
-      "downgrades": 2,
-      "lastSurprise": 6.1,
-      "gateStrikes": 0,
-      "score": 52.7,
-      "tag": "Watch",
-      "reason": "44% below its 52-week high (price only, not a removal trigger)",
-      "nextEarnings": "2027-01-19"
     },
     {
       "ticker": "GOOGL",
@@ -394,9 +360,9 @@
       "sector": "Communication Services",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 274.96,
-      "ret52w": -12.7,
-      "vsHigh": -32.7,
+      "price": 285.39,
+      "ret52w": -9,
+      "vsHigh": -30.2,
       "fwdEpsGrowth": 17.7,
       "fwdRevGrowth": 25.8,
       "trailEpsGrowth": 33.3,
@@ -410,17 +376,51 @@
       "cashConv": 128,
       "fcfToNi": 70.4,
       "netDebtEbitda": 0.3,
-      "pe": 14.2,
-      "ps": 7.1,
+      "pe": 14.7,
+      "ps": 7.4,
       "peg": 0.8,
       "upgrades": 0,
       "downgrades": 1,
       "lastSurprise": -29.8,
       "gateStrikes": 0,
       "score": 53.4,
-      "tag": "New",
-      "reason": "added by screen. missed last earnings by 30%; a second miss removes it. 33% below its 52-week high (price only, not a removal trigger)",
+      "tag": "Watch",
+      "reason": "missed last earnings by 30%; a second miss removes it. 30% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-02-03"
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "sector": "Communication Services",
+      "sleeve": "core",
+      "zacksRank": null,
+      "price": 57.98,
+      "ret52w": -40.1,
+      "vsHigh": -46.8,
+      "fwdEpsGrowth": 21.9,
+      "fwdRevGrowth": 11.9,
+      "trailEpsGrowth": 36.3,
+      "epsFy1": 3.58,
+      "fy1": "2026",
+      "revision": -0.5,
+      "roic": 26.6,
+      "roe": 50.4,
+      "opMargin": 31.3,
+      "netMargin": 29.7,
+      "cashConv": 98.7,
+      "fcfToNi": 92.9,
+      "netDebtEbitda": 0.2,
+      "pe": 16.5,
+      "ps": 4.8,
+      "peg": 0.8,
+      "upgrades": 0,
+      "downgrades": 2,
+      "lastSurprise": 6.1,
+      "gateStrikes": 0,
+      "score": 53,
+      "tag": "Watch",
+      "reason": "47% below its 52-week high (price only, not a removal trigger)",
+      "nextEarnings": "2027-01-19"
     },
     {
       "ticker": "LLY",
@@ -428,15 +428,15 @@
       "sector": "Healthcare",
       "sleeve": "core",
       "zacksRank": 3,
-      "price": 1392.38,
-      "ret52w": 31.6,
-      "vsHigh": -5.6,
+      "price": 1424.07,
+      "ret52w": 42.8,
+      "vsHigh": -3.5,
       "fwdEpsGrowth": 48.9,
-      "fwdRevGrowth": 28.3,
+      "fwdRevGrowth": 28.4,
       "trailEpsGrowth": 49.3,
-      "epsFy1": 35.42,
+      "epsFy1": 35.37,
       "fy1": "2026",
-      "revision": 2.6,
+      "revision": 2.4,
       "roic": 30.5,
       "roe": 83.6,
       "opMargin": 46.1,
@@ -444,16 +444,16 @@
       "cashConv": 81.9,
       "fcfToNi": 37.1,
       "netDebtEbitda": 1,
-      "pe": 45.1,
-      "ps": 15.1,
+      "pe": 46.1,
+      "ps": 15.5,
       "peg": 0.9,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 31,
       "gateStrikes": 0,
-      "score": 82.8,
+      "score": 83.2,
       "tag": "Hold",
-      "reason": "EPS growth +49%/yr expected through 2027; revenue +28%/yr; ROIC 30%; estimates +2.6% in 42d",
+      "reason": "EPS growth +49%/yr expected through 2027; revenue +28%/yr; ROIC 30%; estimates +2.4% in 49d",
       "nextEarnings": "2027-02-03"
     },
     {
@@ -462,9 +462,9 @@
       "sector": "Healthcare",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 430.18,
-      "ret52w": -24.2,
-      "vsHigh": -28.8,
+      "price": 421.63,
+      "ret52w": -25.6,
+      "vsHigh": -30.2,
       "fwdEpsGrowth": 26,
       "fwdRevGrowth": 15.2,
       "trailEpsGrowth": 29.2,
@@ -478,16 +478,16 @@
       "cashConv": 103.2,
       "fcfToNi": 64.6,
       "netDebtEbitda": -0.7,
-      "pe": 51.5,
-      "ps": 12.9,
-      "peg": 2,
+      "pe": 50.4,
+      "ps": 12.6,
+      "peg": 1.9,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 13.2,
       "gateStrikes": 0,
-      "score": 67.4,
+      "score": 68.2,
       "tag": "Watch",
-      "reason": "29% below its 52-week high (price only, not a removal trigger)",
+      "reason": "30% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-01-28"
     },
     {
@@ -496,9 +496,9 @@
       "sector": "Healthcare",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 291.88,
-      "ret52w": 29.7,
-      "vsHigh": -3.7,
+      "price": 289.55,
+      "ret52w": 29.8,
+      "vsHigh": -4.4,
       "fwdEpsGrowth": 162,
       "fwdRevGrowth": 9.9,
       "trailEpsGrowth": -29,
@@ -512,16 +512,16 @@
       "cashConv": 455.1,
       "fcfToNi": 432.9,
       "netDebtEbitda": 2.8,
-      "pe": 50.1,
+      "pe": 49.7,
       "ps": 7.8,
       "peg": 0.3,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 2.4,
       "gateStrikes": 0,
-      "score": 61.4,
+      "score": 61,
       "tag": "Hold",
-      "reason": "EPS growth +162%/yr expected through 2027; revenue +10%/yr; ROIC 15%; estimates +0.4% in 42d",
+      "reason": "EPS growth +162%/yr expected through 2027; revenue +10%/yr; ROIC 15%; estimates +0.4% in 49d",
       "nextEarnings": "2027-02-03"
     },
     {
@@ -530,9 +530,9 @@
       "sector": "Healthcare",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 334.27,
-      "ret52w": -10.2,
-      "vsHigh": -14.1,
+      "price": 316.29,
+      "ret52w": -10.6,
+      "vsHigh": -18.8,
       "fwdEpsGrowth": 39.3,
       "fwdRevGrowth": 6.9,
       "trailEpsGrowth": 10.8,
@@ -546,14 +546,14 @@
       "cashConv": 138.2,
       "fcfToNi": 116,
       "netDebtEbitda": 1.8,
-      "pe": 35.4,
-      "ps": 4.8,
+      "pe": 33.5,
+      "ps": 4.6,
       "peg": 0.9,
       "upgrades": 0,
-      "downgrades": 1,
+      "downgrades": 2,
       "lastSurprise": -0.8,
       "gateStrikes": 0,
-      "score": 47.1,
+      "score": 46.8,
       "tag": "Watch",
       "reason": "missed last earnings by 1%; a second miss removes it",
       "nextEarnings": "2027-02-04"
@@ -564,9 +564,9 @@
       "sector": "Financial Services",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 121.96,
-      "ret52w": -16.7,
-      "vsHigh": -26.1,
+      "price": 121.88,
+      "ret52w": -19.5,
+      "vsHigh": -26.2,
       "fwdEpsGrowth": 37.1,
       "fwdRevGrowth": 15.2,
       "trailEpsGrowth": 18,
@@ -587,7 +587,7 @@
       "downgrades": 0,
       "lastSurprise": 4.8,
       "gateStrikes": 0,
-      "score": 62.4,
+      "score": 62.8,
       "tag": "Watch",
       "reason": "26% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-01-28"
@@ -598,9 +598,9 @@
       "sector": "Financial Services",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 1166.96,
-      "ret52w": 12.2,
-      "vsHigh": -6.1,
+      "price": 1144.7,
+      "ret52w": 7.8,
+      "vsHigh": -7.8,
       "fwdEpsGrowth": 35.9,
       "fwdRevGrowth": 16.2,
       "trailEpsGrowth": 1.3,
@@ -614,8 +614,8 @@
       "cashConv": 72,
       "fcfToNi": 66.6,
       "netDebtEbitda": 0.2,
-      "pe": 26.2,
-      "ps": 6.3,
+      "pe": 25.7,
+      "ps": 6.2,
       "peg": 0.7,
       "upgrades": 1,
       "downgrades": 0,
@@ -623,7 +623,7 @@
       "gateStrikes": 0,
       "score": 59.9,
       "tag": "Hold",
-      "reason": "EPS growth +36%/yr expected through 2027; revenue +16%/yr; ROIC 4%; estimates +0.6% in 42d",
+      "reason": "EPS growth +36%/yr expected through 2027; revenue +16%/yr; ROIC 4%; estimates +0.6% in 49d",
       "nextEarnings": "2027-01-21"
     },
     {
@@ -632,9 +632,9 @@
       "sector": "Financial Services",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 666.96,
-      "ret52w": 22.6,
-      "vsHigh": -2.2,
+      "price": 668.06,
+      "ret52w": 23.6,
+      "vsHigh": -2,
       "fwdEpsGrowth": 18.6,
       "fwdRevGrowth": 13.3,
       "trailEpsGrowth": 17.3,
@@ -646,18 +646,18 @@
       "opMargin": 58.6,
       "netMargin": 46.7,
       "cashConv": 113.8,
-      "fcfToNi": 108.5,
+      "fcfToNi": 110.3,
       "netDebtEbitda": 0.6,
-      "pe": 34.8,
+      "pe": 34.9,
       "ps": 16,
       "peg": 1.9,
       "upgrades": 0,
       "downgrades": 1,
       "lastSurprise": 2.7,
       "gateStrikes": 0,
-      "score": 45.8,
+      "score": 46.1,
       "tag": "Hold",
-      "reason": "EPS growth +19%/yr expected through 2027; revenue +13%/yr; ROIC 48%; estimates +0.5% in 42d",
+      "reason": "EPS growth +19%/yr expected through 2027; revenue +13%/yr; ROIC 48%; estimates +0.5% in 49d",
       "nextEarnings": "2027-01-28"
     },
     {
@@ -666,9 +666,9 @@
       "sector": "Financial Services",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 78.23,
-      "ret52w": 23.1,
-      "vsHigh": -20.8,
+      "price": 75.04,
+      "ret52w": 14,
+      "vsHigh": -24,
       "fwdEpsGrowth": 22.1,
       "fwdRevGrowth": -6.7,
       "trailEpsGrowth": 33.3,
@@ -682,16 +682,16 @@
       "cashConv": 275,
       "fcfToNi": 273.4,
       "netDebtEbitda": 2.9,
-      "pe": 29.7,
-      "ps": 11.9,
+      "pe": 28.5,
+      "ps": 11.4,
       "peg": 1.3,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 0.3,
       "gateStrikes": 0,
-      "score": 45.6,
+      "score": 45.2,
       "tag": "Hold",
-      "reason": "EPS growth +22%/yr expected through 2027; revenue -7%/yr; ROIC 15%; estimates +0.1% in 42d",
+      "reason": "EPS growth +22%/yr expected through 2027; revenue -7%/yr; ROIC 15%; estimates +0.1% in 49d",
       "nextEarnings": "2027-01-19"
     },
     {
@@ -700,9 +700,9 @@
       "sector": "Financial Services",
       "sleeve": "core",
       "zacksRank": 3,
-      "price": 429.56,
-      "ret52w": 30,
-      "vsHigh": -2.9,
+      "price": 430.97,
+      "ret52w": 31.9,
+      "vsHigh": -2.5,
       "fwdEpsGrowth": 18.5,
       "fwdRevGrowth": 11.2,
       "trailEpsGrowth": 13.9,
@@ -716,16 +716,16 @@
       "cashConv": 105.4,
       "fcfToNi": 98.5,
       "netDebtEbitda": 0.3,
-      "pe": 34.8,
+      "pe": 34.9,
       "ps": 17.5,
       "peg": 1.9,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 1.2,
       "gateStrikes": 0,
-      "score": 43.6,
+      "score": 43.3,
       "tag": "Hold",
-      "reason": "EPS growth +18%/yr expected through 2028; revenue +11%/yr; ROIC 36%; estimates +0.0% in 28d",
+      "reason": "EPS growth +19%/yr expected through 2028; revenue +11%/yr; ROIC 36%; estimates +0.0% in 35d",
       "nextEarnings": "2027-01-28"
     },
     {
@@ -734,11 +734,11 @@
       "sector": "Industrials",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 912.36,
-      "ret52w": 6.6,
-      "vsHigh": -17.1,
+      "price": 951.1,
+      "ret52w": 8.1,
+      "vsHigh": -13.5,
       "fwdEpsGrowth": 20.4,
-      "fwdRevGrowth": 12.7,
+      "fwdRevGrowth": 12.8,
       "trailEpsGrowth": 21.1,
       "epsFy1": 37.03,
       "fy1": "2027",
@@ -750,16 +750,16 @@
       "cashConv": 115,
       "fcfToNi": 102,
       "netDebtEbitda": 2.8,
-      "pe": 30.9,
-      "ps": 5.1,
-      "peg": 1.5,
+      "pe": 32.2,
+      "ps": 5.4,
+      "peg": 1.6,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 8.4,
       "gateStrikes": 0,
-      "score": 59.3,
+      "score": 59.9,
       "tag": "Hold",
-      "reason": "EPS growth +20%/yr expected through 2028; revenue +13%/yr; ROIC 10%; estimates +3.7% in 42d",
+      "reason": "EPS growth +20%/yr expected through 2028; revenue +13%/yr; ROIC 10%; estimates +3.7% in 49d",
       "nextEarnings": "2027-02-04"
     },
     {
@@ -768,11 +768,11 @@
       "sector": "Industrials",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 561.74,
-      "ret52w": -1.1,
-      "vsHigh": -47.7,
-      "fwdEpsGrowth": 30.9,
-      "fwdRevGrowth": 14.6,
+      "price": 586.44,
+      "ret52w": -1.7,
+      "vsHigh": -45.4,
+      "fwdEpsGrowth": 30.8,
+      "fwdRevGrowth": 14.3,
       "trailEpsGrowth": 14.2,
       "epsFy1": 27.29,
       "fy1": "2026",
@@ -784,16 +784,16 @@
       "cashConv": 122.2,
       "fcfToNi": 86.9,
       "netDebtEbitda": 2,
-      "pe": 21.9,
-      "ps": 3.3,
+      "pe": 22.9,
+      "ps": 3.5,
       "peg": 0.7,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 2,
       "gateStrikes": 0,
-      "score": 55.8,
+      "score": 56.1,
       "tag": "Watch",
-      "reason": "48% below its 52-week high (price only, not a removal trigger)",
+      "reason": "45% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-02-04"
     },
     {
@@ -802,9 +802,9 @@
       "sector": "Industrials",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 605.88,
-      "ret52w": 38,
-      "vsHigh": -12.4,
+      "price": 627.11,
+      "ret52w": 34.8,
+      "vsHigh": -9.4,
       "fwdEpsGrowth": 24.5,
       "fwdRevGrowth": 7.9,
       "trailEpsGrowth": -0.3,
@@ -818,16 +818,16 @@
       "cashConv": 135.8,
       "fcfToNi": 106.7,
       "netDebtEbitda": 1.4,
-      "pe": 21.4,
+      "pe": 22.2,
       "ps": 1.8,
       "peg": 0.9,
       "upgrades": 1,
       "downgrades": 0,
       "lastSurprise": 6,
       "gateStrikes": 0,
-      "score": 45.8,
+      "score": 46.5,
       "tag": "Hold",
-      "reason": "EPS growth +25%/yr expected through 2027; revenue +8%/yr; ROIC 20%; estimates +0.8% in 42d",
+      "reason": "EPS growth +25%/yr expected through 2027; revenue +8%/yr; ROIC 20%; estimates +0.8% in 49d",
       "nextEarnings": "2027-01-26"
     },
     {
@@ -836,9 +836,9 @@
       "sector": "Industrials",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 297.89,
-      "ret52w": 28.8,
-      "vsHigh": -5.7,
+      "price": 302.24,
+      "ret52w": 28.4,
+      "vsHigh": -4.4,
       "fwdEpsGrowth": 9.7,
       "fwdRevGrowth": 8.8,
       "trailEpsGrowth": 2.2,
@@ -852,51 +852,17 @@
       "cashConv": 133.3,
       "fcfToNi": 79.8,
       "netDebtEbitda": 2.1,
-      "pe": 23.2,
-      "ps": 6.7,
+      "pe": 23.5,
+      "ps": 6.8,
       "peg": 2.4,
       "upgrades": 0,
       "downgrades": 1,
       "lastSurprise": 1.7,
       "gateStrikes": 0,
-      "score": 22.5,
+      "score": 22.9,
       "tag": "Hold",
-      "reason": "EPS growth +10%/yr expected through 2027; revenue +9%/yr; ROIC 12%; estimates +0.6% in 42d",
+      "reason": "EPS growth +10%/yr expected through 2027; revenue +9%/yr; ROIC 12%; estimates +0.6% in 49d",
       "nextEarnings": "2027-01-26"
-    },
-    {
-      "ticker": "MPC",
-      "name": "Marathon Petroleum Corporation",
-      "sector": "Energy",
-      "sleeve": "core",
-      "zacksRank": null,
-      "price": 359.8,
-      "ret52w": 83.4,
-      "vsHigh": -27.2,
-      "fwdEpsGrowth": 102.8,
-      "fwdRevGrowth": 12.6,
-      "trailEpsGrowth": -22.1,
-      "epsFy1": 67.27,
-      "fy1": "2026",
-      "revision": 4.8,
-      "roic": 23.4,
-      "roe": 76.6,
-      "opMargin": 12.5,
-      "netMargin": 8.4,
-      "cashConv": 153,
-      "fcfToNi": 114,
-      "netDebtEbitda": 0.9,
-      "pe": 7,
-      "ps": 0.6,
-      "peg": 0.1,
-      "upgrades": 0,
-      "downgrades": 0,
-      "lastSurprise": 6.1,
-      "gateStrikes": 0,
-      "score": 68.5,
-      "tag": "Watch",
-      "reason": "27% below its 52-week high (price only, not a removal trigger)",
-      "nextEarnings": "2027-02-02"
     },
     {
       "ticker": "OXY",
@@ -904,15 +870,15 @@
       "sector": "Energy",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 54.17,
-      "ret52w": 27.9,
-      "vsHigh": -19.7,
-      "fwdEpsGrowth": 80.3,
-      "fwdRevGrowth": 9.4,
+      "price": 54.56,
+      "ret52w": 31.9,
+      "vsHigh": -19.1,
+      "fwdEpsGrowth": 81.4,
+      "fwdRevGrowth": 9.2,
       "trailEpsGrowth": -49.4,
-      "epsFy1": 7.29,
+      "epsFy1": 7.3,
       "fy1": "2026",
-      "revision": 8.7,
+      "revision": 8.8,
       "roic": 7.1,
       "roe": 20.6,
       "opMargin": 27.2,
@@ -921,16 +887,50 @@
       "fcfToNi": 143.5,
       "netDebtEbitda": 0.5,
       "pe": 7.2,
-      "ps": 2.1,
+      "ps": 2.2,
       "peg": 0.1,
       "upgrades": 0,
       "downgrades": 1,
       "lastSurprise": 30.8,
       "gateStrikes": 0,
-      "score": 66.2,
+      "score": 66,
       "tag": "Hold",
-      "reason": "EPS growth +80%/yr expected through 2027; revenue +9%/yr; ROIC 7%; estimates +8.7% in 42d",
+      "reason": "EPS growth +81%/yr expected through 2027; revenue +9%/yr; ROIC 7%; estimates +8.8% in 49d",
       "nextEarnings": "2027-02-17"
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "sector": "Energy",
+      "sleeve": "core",
+      "zacksRank": null,
+      "price": 376.21,
+      "ret52w": 98.4,
+      "vsHigh": -23.8,
+      "fwdEpsGrowth": 102.2,
+      "fwdRevGrowth": 12.2,
+      "trailEpsGrowth": -22.1,
+      "epsFy1": 66.77,
+      "fy1": "2026",
+      "revision": 4.1,
+      "roic": 23.4,
+      "roe": 76.6,
+      "opMargin": 12.5,
+      "netMargin": 8.4,
+      "cashConv": 153,
+      "fcfToNi": 114,
+      "netDebtEbitda": 0.9,
+      "pe": 7.3,
+      "ps": 0.6,
+      "peg": 0.1,
+      "upgrades": 0,
+      "downgrades": 1,
+      "lastSurprise": 6.1,
+      "gateStrikes": 0,
+      "score": 64.3,
+      "tag": "Hold",
+      "reason": "EPS growth +102%/yr expected through 2027; revenue +12%/yr; ROIC 23%; estimates +4.1% in 49d",
+      "nextEarnings": "2027-02-02"
     },
     {
       "ticker": "ABNB",
@@ -938,10 +938,10 @@
       "sector": "Consumer Cyclical",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 179.16,
-      "ret52w": 50.8,
-      "vsHigh": -9.5,
-      "fwdEpsGrowth": 26,
+      "price": 180.46,
+      "ret52w": 47.9,
+      "vsHigh": -8.8,
+      "fwdEpsGrowth": 25.9,
       "fwdRevGrowth": 15,
       "trailEpsGrowth": 13,
       "epsFy1": 5.6,
@@ -954,16 +954,16 @@
       "cashConv": 131.1,
       "fcfToNi": 131.1,
       "netDebtEbitda": -1.3,
-      "pe": 33.1,
+      "pe": 33.3,
       "ps": 7.7,
       "peg": 1.3,
-      "upgrades": 2,
+      "upgrades": 1,
       "downgrades": 0,
       "lastSurprise": 10.9,
       "gateStrikes": 0,
-      "score": 63,
+      "score": 62.4,
       "tag": "Hold",
-      "reason": "EPS growth +26%/yr expected through 2027; revenue +15%/yr; ROIC 22%; estimates +5.4% in 42d",
+      "reason": "EPS growth +26%/yr expected through 2027; revenue +15%/yr; ROIC 22%; estimates +5.4% in 49d",
       "nextEarnings": "2027-02-11"
     },
     {
@@ -972,10 +972,10 @@
       "sector": "Consumer Cyclical",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 150.39,
-      "ret52w": -23.1,
-      "vsHigh": -31.9,
-      "fwdEpsGrowth": 36,
+      "price": 150.5,
+      "ret52w": -27.3,
+      "vsHigh": -31.8,
+      "fwdEpsGrowth": 36.1,
       "fwdRevGrowth": 8.2,
       "trailEpsGrowth": 29.4,
       "epsFy1": 10.47,
@@ -995,10 +995,10 @@
       "downgrades": 0,
       "lastSurprise": 3.8,
       "gateStrikes": 0,
-      "score": 61.4,
+      "score": 60.7,
       "tag": "Watch",
       "reason": "32% below its 52-week high (price only, not a removal trigger)",
-      "nextEarnings": "2027-02-17"
+      "nextEarnings": "2027-02-24"
     },
     {
       "ticker": "AMZN",
@@ -1006,9 +1006,9 @@
       "sector": "Consumer Cyclical",
       "sleeve": "core",
       "zacksRank": 3,
-      "price": 254.12,
-      "ret52w": 8.7,
-      "vsHigh": -11.5,
+      "price": 254.52,
+      "ret52w": 12.2,
+      "vsHigh": -11.4,
       "fwdEpsGrowth": 22.3,
       "fwdRevGrowth": 15.8,
       "trailEpsGrowth": null,
@@ -1023,7 +1023,7 @@
       "fcfToNi": 43.5,
       "netDebtEbitda": 0.8,
       "pe": 20.3,
-      "ps": 3.4,
+      "ps": 3.5,
       "peg": 0.9,
       "upgrades": 0,
       "downgrades": 0,
@@ -1040,15 +1040,15 @@
       "sector": "Consumer Cyclical",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 224.21,
-      "ret52w": 26.3,
-      "vsHigh": -12.8,
-      "fwdEpsGrowth": 16.8,
-      "fwdRevGrowth": 10.2,
+      "price": 205.03,
+      "ret52w": 15.1,
+      "vsHigh": -20.2,
+      "fwdEpsGrowth": 16.9,
+      "fwdRevGrowth": 10.1,
       "trailEpsGrowth": 14.7,
-      "epsFy1": 8.48,
+      "epsFy1": 8.47,
       "fy1": "2027",
-      "revision": 0.2,
+      "revision": 0.1,
       "roic": 21.3,
       "roe": 42.1,
       "opMargin": 13.9,
@@ -1056,16 +1056,16 @@
       "cashConv": 129.3,
       "fcfToNi": 91.6,
       "netDebtEbitda": 0.2,
-      "pe": 25.9,
-      "ps": 2.9,
-      "peg": 1.5,
+      "pe": 23.7,
+      "ps": 2.6,
+      "peg": 1.4,
       "upgrades": 1,
       "downgrades": 0,
       "lastSurprise": 2.1,
       "gateStrikes": 0,
       "score": 46.8,
       "tag": "Hold",
-      "reason": "EPS growth +17%/yr expected through 2028; revenue +10%/yr; ROIC 21%; estimates +0.2% in 42d",
+      "reason": "EPS growth +17%/yr expected through 2028; revenue +10%/yr; ROIC 21%; estimates +0.1% in 49d",
       "nextEarnings": "2027-03-02"
     },
     {
@@ -1074,10 +1074,10 @@
       "sector": "Consumer Defensive",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 42.59,
-      "ret52w": 12.1,
-      "vsHigh": -15.1,
-      "fwdEpsGrowth": 15.5,
+      "price": 45.15,
+      "ret52w": 22.1,
+      "vsHigh": -10,
+      "fwdEpsGrowth": 15.6,
       "fwdRevGrowth": 14.2,
       "trailEpsGrowth": 20.1,
       "epsFy1": 1.15,
@@ -1090,16 +1090,16 @@
       "cashConv": 113.9,
       "fcfToNi": 101.3,
       "netDebtEbitda": -0.7,
-      "pe": 38.4,
-      "ps": 8.7,
-      "peg": 2.5,
+      "pe": 40.7,
+      "ps": 9.2,
+      "peg": 2.6,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 0.3,
       "gateStrikes": 0,
-      "score": 46,
+      "score": 45.6,
       "tag": "Hold",
-      "reason": "EPS growth +16%/yr expected through 2027; revenue +14%/yr; ROIC 21%; estimates -0.9% in 42d",
+      "reason": "EPS growth +16%/yr expected through 2027; revenue +14%/yr; ROIC 21%; estimates -0.9% in 49d",
       "nextEarnings": "2027-02-25"
     },
     {
@@ -1108,13 +1108,13 @@
       "sector": "Consumer Defensive",
       "sleeve": "core",
       "zacksRank": 3,
-      "price": 187.8,
-      "ret52w": 20.3,
-      "vsHigh": -12.4,
-      "fwdEpsGrowth": 11.5,
-      "fwdRevGrowth": 6,
+      "price": 190.62,
+      "ret52w": 28.5,
+      "vsHigh": -11.1,
+      "fwdEpsGrowth": 11.4,
+      "fwdRevGrowth": 5.9,
       "trailEpsGrowth": 7.7,
-      "epsFy1": 8.34,
+      "epsFy1": 8.33,
       "fy1": "2026",
       "revision": -0.8,
       "roic": 27.5,
@@ -1124,16 +1124,16 @@
       "cashConv": 124.2,
       "fcfToNi": 108.2,
       "netDebtEbitda": 2.2,
-      "pe": 27.4,
-      "ps": 6.8,
+      "pe": 27.8,
+      "ps": 6.9,
       "peg": 2.4,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 2.6,
       "gateStrikes": 0,
-      "score": 23.2,
+      "score": 23.3,
       "tag": "Hold",
-      "reason": "EPS growth +11%/yr expected through 2027; revenue +6%/yr; ROIC 27%; estimates -0.8% in 42d",
+      "reason": "EPS growth +11%/yr expected through 2027; revenue +6%/yr; ROIC 27%; estimates -0.8% in 49d",
       "nextEarnings": "2027-02-05"
     },
     {
@@ -1142,32 +1142,32 @@
       "sector": "Basic Materials",
       "sleeve": "core",
       "zacksRank": 3,
-      "price": 50.77,
-      "ret52w": 17.9,
-      "vsHigh": -36.7,
+      "price": 54.09,
+      "ret52w": 20.2,
+      "vsHigh": -32.6,
       "fwdEpsGrowth": 66.2,
       "fwdRevGrowth": 17.7,
       "trailEpsGrowth": -14,
       "epsFy1": 3.11,
       "fy1": "2026",
-      "revision": -1.5,
-      "roic": 9.4,
-      "roe": 17.3,
-      "opMargin": 27.6,
+      "revision": -1.6,
+      "roic": 9.7,
+      "roe": 17.4,
+      "opMargin": 28.3,
       "netMargin": 13,
       "cashConv": 173.6,
       "fcfToNi": 37.7,
-      "netDebtEbitda": 0.7,
-      "pe": 21.3,
-      "ps": 2.8,
+      "netDebtEbitda": 0.6,
+      "pe": 22.6,
+      "ps": 2.9,
       "peg": 0.3,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 8,
       "gateStrikes": 0,
-      "score": 60.8,
+      "score": 61,
       "tag": "Watch",
-      "reason": "37% below its 52-week high (price only, not a removal trigger)",
+      "reason": "33% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-01-28"
     },
     {
@@ -1176,9 +1176,9 @@
       "sector": "Basic Materials",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 146.99,
-      "ret52w": 13.6,
-      "vsHigh": -32.8,
+      "price": 152.71,
+      "ret52w": 12.8,
+      "vsHigh": -30.1,
       "fwdEpsGrowth": 19.6,
       "fwdRevGrowth": 12.5,
       "trailEpsGrowth": 15.4,
@@ -1192,16 +1192,16 @@
       "cashConv": 125.4,
       "fcfToNi": 92.4,
       "netDebtEbitda": 0.3,
-      "pe": 19.2,
-      "ps": 7.3,
+      "pe": 20,
+      "ps": 7.6,
       "peg": 1,
       "upgrades": 1,
       "downgrades": 0,
       "lastSurprise": 8,
       "gateStrikes": 0,
-      "score": 54.1,
+      "score": 54.6,
       "tag": "Watch",
-      "reason": "33% below its 52-week high (price only, not a removal trigger)",
+      "reason": "30% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-01-27"
     },
     {
@@ -1210,9 +1210,9 @@
       "sector": "Real Estate",
       "sleeve": "core",
       "zacksRank": 3,
-      "price": 984.87,
-      "ret52w": 34.3,
-      "vsHigh": -12.7,
+      "price": 1014.52,
+      "ret52w": 37.1,
+      "vsHigh": -10.1,
       "fwdEpsGrowth": 19.6,
       "fwdRevGrowth": 11.8,
       "trailEpsGrowth": 21.5,
@@ -1226,16 +1226,16 @@
       "cashConv": 331.4,
       "fcfToNi": 7,
       "netDebtEbitda": 5.1,
-      "pe": 58.9,
-      "ps": 9.7,
-      "peg": 3,
+      "pe": 60.6,
+      "ps": 10,
+      "peg": 3.1,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 20,
       "gateStrikes": 0,
-      "score": 59.1,
+      "score": 58.9,
       "tag": "Hold",
-      "reason": "EPS growth +20%/yr expected through 2027; revenue +12%/yr; ROIC 5%; estimates +5.3% in 42d",
+      "reason": "EPS growth +20%/yr expected through 2027; revenue +12%/yr; ROIC 5%; estimates +5.3% in 49d",
       "nextEarnings": "2027-02-10"
     },
     {
@@ -1244,15 +1244,15 @@
       "sector": "Real Estate",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 184.93,
-      "ret52w": 4.9,
-      "vsHigh": -8.7,
+      "price": 187.78,
+      "ret52w": 2.5,
+      "vsHigh": -7.3,
       "fwdEpsGrowth": 13.1,
       "fwdRevGrowth": 3.5,
       "trailEpsGrowth": 12.2,
-      "epsFy1": 6.95,
+      "epsFy1": 6.94,
       "fy1": "2026",
-      "revision": -0.3,
+      "revision": -0.4,
       "roic": 7.2,
       "roe": 92,
       "opMargin": 44.8,
@@ -1260,16 +1260,16 @@
       "cashConv": 246.6,
       "fcfToNi": 165.8,
       "netDebtEbitda": 5.9,
-      "pe": 26,
-      "ps": 7.8,
+      "pe": 26.4,
+      "ps": 7.9,
       "peg": 2,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 0,
       "gateStrikes": 0,
-      "score": 23,
+      "score": 22.2,
       "tag": "Hold",
-      "reason": "EPS growth +13%/yr expected through 2027; revenue +4%/yr; ROIC 7%; estimates -0.3% in 42d",
+      "reason": "EPS growth +13%/yr expected through 2027; revenue +4%/yr; ROIC 7%; estimates -0.4% in 49d",
       "nextEarnings": "2027-02-23"
     },
     {
@@ -1278,15 +1278,15 @@
       "sector": "Utilities",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 238.1,
-      "ret52w": -33.7,
-      "vsHigh": -37.5,
+      "price": 248.05,
+      "ret52w": -30.6,
+      "vsHigh": -34.9,
       "fwdEpsGrowth": 33.6,
-      "fwdRevGrowth": 15.7,
+      "fwdRevGrowth": 16.1,
       "trailEpsGrowth": null,
-      "epsFy1": 12.41,
+      "epsFy1": 12.43,
       "fy1": "2026",
-      "revision": 3,
+      "revision": 3.1,
       "roic": 4.8,
       "roe": 15.5,
       "opMargin": 17.5,
@@ -1294,17 +1294,17 @@
       "cashConv": -45.9,
       "fcfToNi": -149.3,
       "netDebtEbitda": 2.4,
-      "pe": 19.1,
-      "ps": 2.4,
+      "pe": 19.9,
+      "ps": 2.5,
       "peg": 0.6,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 29.7,
       "gateStrikes": 0,
-      "score": 61.8,
+      "score": 63.3,
       "tag": "Watch",
-      "reason": "37% below its 52-week high (price only, not a removal trigger)",
-      "nextEarnings": "2027-02-23"
+      "reason": "35% below its 52-week high (price only, not a removal trigger)",
+      "nextEarnings": "2027-02-24"
     },
     {
       "ticker": "ETR",
@@ -1312,9 +1312,9 @@
       "sector": "Utilities",
       "sleeve": "core",
       "zacksRank": null,
-      "price": 107.95,
-      "ret52w": 14.1,
-      "vsHigh": -8.9,
+      "price": 109.97,
+      "ret52w": 18.4,
+      "vsHigh": -7.2,
       "fwdEpsGrowth": 14.4,
       "fwdRevGrowth": 9.1,
       "trailEpsGrowth": 13.3,
@@ -1328,16 +1328,16 @@
       "cashConv": 268.9,
       "fcfToNi": -90.5,
       "netDebtEbitda": 4.9,
-      "pe": 24.5,
+      "pe": 24.9,
       "ps": 3.7,
       "peg": 1.7,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 14.5,
       "gateStrikes": 0,
-      "score": 39,
+      "score": 38.9,
       "tag": "Hold",
-      "reason": "EPS growth +14%/yr expected through 2027; revenue +9%/yr; ROIC 4%; estimates +0.4% in 42d",
+      "reason": "EPS growth +14%/yr expected through 2027; revenue +9%/yr; ROIC 4%; estimates +0.4% in 49d",
       "nextEarnings": "2027-02-11"
     },
     {
@@ -1346,9 +1346,9 @@
       "sector": "Industrials",
       "sleeve": "ai",
       "zacksRank": null,
-      "price": 178.71,
-      "ret52w": -0.3,
-      "vsHigh": -53,
+      "price": 191.54,
+      "ret52w": 3.2,
+      "vsHigh": -49.6,
       "fwdEpsGrowth": 70.6,
       "fwdRevGrowth": 38.4,
       "trailEpsGrowth": null,
@@ -1362,51 +1362,17 @@
       "cashConv": 189.3,
       "fcfToNi": 165.5,
       "netDebtEbitda": -0.1,
-      "pe": 32.7,
-      "ps": 5.2,
+      "pe": 35,
+      "ps": 5.6,
       "peg": 0.5,
       "upgrades": 0,
       "downgrades": 1,
       "lastSurprise": 21.4,
       "gateStrikes": 0,
-      "score": 78.5,
+      "score": 78.9,
       "tag": "Watch",
-      "reason": "53% below its 52-week high (price only, not a removal trigger)",
+      "reason": "50% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-02-10"
-    },
-    {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "sector": "Technology",
-      "sleeve": "ai",
-      "zacksRank": 2,
-      "price": 353.34,
-      "ret52w": 22.8,
-      "vsHigh": -27.5,
-      "fwdEpsGrowth": 48.8,
-      "fwdRevGrowth": 41.1,
-      "trailEpsGrowth": 18.6,
-      "epsFy1": 544.62,
-      "fy1": "2026",
-      "revision": 0.1,
-      "roic": 28.8,
-      "roe": 41.2,
-      "opMargin": 57.9,
-      "netMargin": 51.5,
-      "cashConv": 143.3,
-      "fcfToNi": 57.6,
-      "netDebtEbitda": -0.7,
-      "pe": 23.1,
-      "ps": 11.9,
-      "peg": 0.5,
-      "upgrades": 0,
-      "downgrades": 0,
-      "lastSurprise": 3.4,
-      "gateStrikes": 0,
-      "score": 76.4,
-      "tag": "Watch",
-      "reason": "28% below its 52-week high (price only, not a removal trigger)",
-      "nextEarnings": "2027-01-21"
     },
     {
       "ticker": "MU",
@@ -1414,15 +1380,15 @@
       "sector": "Technology",
       "sleeve": "ai",
       "zacksRank": 3,
-      "price": 646.95,
-      "ret52w": 169,
-      "vsHigh": -48.5,
-      "fwdEpsGrowth": 67.2,
-      "fwdRevGrowth": 55.3,
+      "price": 727.08,
+      "ret52w": 194.5,
+      "vsHigh": -42.1,
+      "fwdEpsGrowth": 66.8,
+      "fwdRevGrowth": 55.1,
       "trailEpsGrowth": null,
-      "epsFy1": 175.22,
+      "epsFy1": 174.86,
       "fy1": "2027",
-      "revision": 0,
+      "revision": -0.2,
       "roic": 50.1,
       "roe": 91.8,
       "opMargin": 74.6,
@@ -1430,17 +1396,51 @@
       "cashConv": 122.7,
       "fcfToNi": 64.4,
       "netDebtEbitda": -0.3,
-      "pe": 8.6,
-      "ps": 5.5,
+      "pe": 9.7,
+      "ps": 6.2,
       "peg": 0.1,
-      "upgrades": 0,
+      "upgrades": 1,
       "downgrades": 0,
       "lastSurprise": 5.2,
       "gateStrikes": 0,
-      "score": 74.3,
+      "score": 77.9,
       "tag": "Watch",
-      "reason": "48% below its 52-week high (price only, not a removal trigger)",
+      "reason": "42% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2026-12-23"
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "sector": "Technology",
+      "sleeve": "ai",
+      "zacksRank": 2,
+      "price": 358.41,
+      "ret52w": 18.7,
+      "vsHigh": -26.5,
+      "fwdEpsGrowth": 48.7,
+      "fwdRevGrowth": 41.1,
+      "trailEpsGrowth": 18.6,
+      "epsFy1": 544.28,
+      "fy1": "2026",
+      "revision": 0,
+      "roic": 28.8,
+      "roe": 41.2,
+      "opMargin": 57.9,
+      "netMargin": 51.5,
+      "cashConv": 143.3,
+      "fcfToNi": 57.6,
+      "netDebtEbitda": -0.7,
+      "pe": 22.2,
+      "ps": 11.5,
+      "peg": 0.5,
+      "upgrades": 0,
+      "downgrades": 0,
+      "lastSurprise": 3.4,
+      "gateStrikes": 0,
+      "score": 75.5,
+      "tag": "Watch",
+      "reason": "26% below its 52-week high (price only, not a removal trigger)",
+      "nextEarnings": "2027-01-21"
     },
     {
       "ticker": "KLAC",
@@ -1448,10 +1448,10 @@
       "sector": "Technology",
       "sleeve": "ai",
       "zacksRank": null,
-      "price": 140.86,
-      "ret52w": 21.7,
-      "vsHigh": -54.2,
-      "fwdEpsGrowth": 39.6,
+      "price": 145.65,
+      "ret52w": 18.9,
+      "vsHigh": -52.6,
+      "fwdEpsGrowth": 39.5,
       "fwdRevGrowth": 29.3,
       "trailEpsGrowth": 14.9,
       "epsFy1": 5.78,
@@ -1464,16 +1464,16 @@
       "cashConv": 99,
       "fcfToNi": 90.4,
       "netDebtEbitda": 0.7,
-      "pe": 35,
-      "ps": 12.7,
+      "pe": 36.2,
+      "ps": 13.1,
       "peg": 0.9,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 2.5,
       "gateStrikes": 0,
-      "score": 73.3,
+      "score": 73.9,
       "tag": "Watch",
-      "reason": "54% below its 52-week high (price only, not a removal trigger)",
+      "reason": "53% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-02-04"
     },
     {
@@ -1482,9 +1482,9 @@
       "sector": "Technology",
       "sleeve": "ai",
       "zacksRank": null,
-      "price": 303.91,
-      "ret52w": -1.8,
-      "vsHigh": -27.1,
+      "price": 292.62,
+      "ret52w": -13.2,
+      "vsHigh": -29.8,
       "fwdEpsGrowth": 55.8,
       "fwdRevGrowth": 17.7,
       "trailEpsGrowth": 9.5,
@@ -1498,16 +1498,16 @@
       "cashConv": 135.3,
       "fcfToNi": 123.3,
       "netDebtEbitda": 0.6,
-      "pe": 60.1,
-      "ps": 13.6,
-      "peg": 1.1,
+      "pe": 57.8,
+      "ps": 13.1,
+      "peg": 1,
       "upgrades": 0,
       "downgrades": 0,
       "lastSurprise": 2.9,
       "gateStrikes": 0,
-      "score": 72,
+      "score": 72.1,
       "tag": "Watch",
-      "reason": "27% below its 52-week high (price only, not a removal trigger)",
+      "reason": "30% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-02-16"
     },
     {
@@ -1516,15 +1516,15 @@
       "sector": "Technology",
       "sleeve": "ai",
       "zacksRank": null,
-      "price": 322.04,
-      "ret52w": 26.4,
+      "price": 321.6,
+      "ret52w": 19.9,
       "vsHigh": -56.5,
       "fwdEpsGrowth": 40.3,
-      "fwdRevGrowth": 30.1,
+      "fwdRevGrowth": 30.2,
       "trailEpsGrowth": 15.9,
       "epsFy1": 19.35,
       "fy1": "2027",
-      "revision": null,
+      "revision": 1.2,
       "roic": 27.6,
       "roe": 41.4,
       "opMargin": 32.2,
@@ -1539,116 +1539,13 @@
       "downgrades": 0,
       "lastSurprise": 2.5,
       "gateStrikes": 0,
-      "score": 68.5,
+      "score": 71.3,
       "tag": "Watch",
-      "reason": "56% below its 52-week high (price only, not a removal trigger)",
+      "reason": "57% below its 52-week high (price only, not a removal trigger)",
       "nextEarnings": "2027-02-11"
     }
   ],
-  "removed": [
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet, Inc.",
-      "sector": "Technology",
-      "sleeve": "core",
-      "zacksRank": null,
-      "price": 139.48,
-      "ret52w": 70.5,
-      "vsHigh": -29.2,
-      "fwdEpsGrowth": 26.8,
-      "fwdRevGrowth": 15.8,
-      "trailEpsGrowth": 31.7,
-      "epsFy1": 3.56,
-      "fy1": "2026",
-      "revision": 3.3,
-      "roic": 31.1,
-      "roe": 151.5,
-      "opMargin": 33,
-      "netMargin": 29,
-      "cashConv": 142.9,
-      "fcfToNi": 123,
-      "netDebtEbitda": -1.1,
-      "pe": 45,
-      "ps": 13,
-      "peg": 1.7,
-      "upgrades": 0,
-      "downgrades": 0,
-      "lastSurprise": 5.8,
-      "gateStrikes": 0,
-      "score": 69.8,
-      "tag": "Removed",
-      "reason": "replaced by DELL, which outscored it by 28 points",
-      "nextEarnings": "2027-02-04"
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms, Inc.",
-      "sector": "Communication Services",
-      "sleeve": "core",
-      "zacksRank": null,
-      "price": 628.96,
-      "ret52w": -1.9,
-      "vsHigh": -19.3,
-      "fwdEpsGrowth": 20.3,
-      "fwdRevGrowth": 24.8,
-      "trailEpsGrowth": 39.8,
-      "epsFy1": 29.03,
-      "fy1": "2026",
-      "revision": -5.3,
-      "roic": 18.1,
-      "roe": 30.3,
-      "opMargin": 32.9,
-      "netMargin": 31.1,
-      "cashConv": 171.8,
-      "fcfToNi": 89,
-      "netDebtEbitda": 0.9,
-      "pe": 21.2,
-      "ps": 6.7,
-      "peg": 1,
-      "upgrades": 0,
-      "downgrades": 0,
-      "lastSurprise": 13.1,
-      "gateStrikes": 0,
-      "score": null,
-      "tag": "Removed",
-      "reason": "2026 EPS consensus cut -5.3% over 42 days",
-      "nextEarnings": "2027-01-27"
-    },
-    {
-      "ticker": "CIEN",
-      "name": "Ciena Corporation",
-      "sector": "Technology",
-      "sleeve": "core",
-      "zacksRank": null,
-      "price": 256.58,
-      "ret52w": 27.7,
-      "vsHigh": -59.8,
-      "fwdEpsGrowth": 273.4,
-      "fwdRevGrowth": 33.1,
-      "trailEpsGrowth": -5.3,
-      "epsFy1": 7.17,
-      "fy1": "2026",
-      "revision": -0.1,
-      "roic": 10.1,
-      "roe": 22.8,
-      "opMargin": 12.3,
-      "netMargin": 10.9,
-      "cashConv": 322.2,
-      "fcfToNi": 239.2,
-      "netDebtEbitda": -2.3,
-      "pe": 55.5,
-      "ps": 6,
-      "peg": 0.2,
-      "upgrades": 0,
-      "downgrades": 0,
-      "lastSurprise": 22,
-      "gateStrikes": 2,
-      "score": null,
-      "tag": "Removed",
-      "reason": "operating margin down 4.0 pts over 2 years (2 runs in a row)",
-      "nextEarnings": "2026-12-10"
-    }
-  ],
+  "removed": [],
   "estimateHistory": {
     "AAPL": [
       {
@@ -1685,43 +1582,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 9.44
-      }
-    ],
-    "MSFT": [
-      {
-        "date": "2026-10-19",
-        "fy": "2027",
-        "eps": 19.75
       },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2027",
-        "eps": 19.75
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2027",
-        "eps": 20.01
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2027",
-        "eps": 20.05
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2027",
-        "eps": 20.1
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2027",
-        "eps": 20.08
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2027",
-        "eps": 20.08
+        "eps": 9.43
       }
     ],
     "NVDA": [
@@ -1759,6 +1624,70 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 9.63
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 9.64
+      }
+    ],
+    "MSFT": [
+      {
+        "date": "2026-10-19",
+        "fy": "2027",
+        "eps": 19.75
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2027",
+        "eps": 19.75
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2027",
+        "eps": 20.01
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2027",
+        "eps": 20.05
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2027",
+        "eps": 20.1
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2027",
+        "eps": 20.08
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 20.08
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 20.08
+      }
+    ],
+    "ANT": [
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 0.48
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 0.56
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 0.59
       }
     ],
     "AVGO": [
@@ -1796,18 +1725,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 11.68
-      }
-    ],
-    "ANT": [
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 0.48
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 0.56
+        "eps": 11.68
       }
     ],
     "MU": [
@@ -1845,6 +1767,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 175.22
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 174.86
       }
     ],
     "AMD": [
@@ -1882,43 +1809,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 8.08
-      }
-    ],
-    "PLTR": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 1.6
       },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 1.6
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 1.6
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 1.68
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 1.68
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 1.69
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 1.69
+        "eps": 8.08
       }
     ],
     "CSCO": [
@@ -1956,80 +1851,53 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 5.51
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 5.51
       }
     ],
-    "ORCL": [
-      {
-        "date": "2026-10-19",
-        "fy": "2027",
-        "eps": 8.14
-      },
-      {
-        "date": "2026-10-26",
-        "fy": "2027",
-        "eps": 8.14
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2027",
-        "eps": 8.14
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2027",
-        "eps": 8.14
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2027",
-        "eps": 8.15
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2027",
-        "eps": 8.15
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2027",
-        "eps": 8.15
-      }
-    ],
-    "INTC": [
+    "PLTR": [
       {
         "date": "2026-10-19",
         "fy": "2026",
-        "eps": 1.55
+        "eps": 1.6
       },
       {
         "date": "2026-10-26",
         "fy": "2026",
-        "eps": 1.56
+        "eps": 1.6
       },
       {
         "date": "2026-11-02",
         "fy": "2026",
-        "eps": 1.51
+        "eps": 1.6
       },
       {
         "date": "2026-11-09",
         "fy": "2026",
-        "eps": 1.5
+        "eps": 1.68
       },
       {
         "date": "2026-11-16",
         "fy": "2026",
-        "eps": 1.5
+        "eps": 1.68
       },
       {
         "date": "2026-11-23",
         "fy": "2026",
-        "eps": 1.5
+        "eps": 1.69
       },
       {
         "date": "2026-11-30",
         "fy": "2026",
-        "eps": 1.5
+        "eps": 1.69
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 1.69
       }
     ],
     "PANW": [
@@ -2067,154 +1935,95 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 4.28
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 4.28
       }
     ],
-    "TXN": [
+    "INTC": [
       {
         "date": "2026-10-19",
         "fy": "2026",
-        "eps": 8.52
+        "eps": 1.55
       },
       {
         "date": "2026-10-26",
         "fy": "2026",
-        "eps": 9.04
+        "eps": 1.56
       },
       {
         "date": "2026-11-02",
         "fy": "2026",
-        "eps": 9.04
+        "eps": 1.51
       },
       {
         "date": "2026-11-09",
         "fy": "2026",
-        "eps": 9.04
+        "eps": 1.5
       },
       {
         "date": "2026-11-16",
         "fy": "2026",
-        "eps": 9.06
+        "eps": 1.5
       },
       {
         "date": "2026-11-23",
         "fy": "2026",
-        "eps": 9.06
+        "eps": 1.5
       },
       {
         "date": "2026-11-30",
         "fy": "2026",
-        "eps": 9.06
+        "eps": 1.5
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 1.5
       }
     ],
-    "AMAT": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 12.83
-      },
-      {
-        "date": "2026-10-26",
-        "fy": "2026",
-        "eps": 12.83
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 12.82
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 12.82
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2027",
-        "eps": 19.12
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2027",
-        "eps": 19.26
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2027",
-        "eps": 19.35
-      }
-    ],
-    "LRCX": [
+    "ORCL": [
       {
         "date": "2026-10-19",
         "fy": "2027",
-        "eps": 9.53
+        "eps": 8.14
       },
       {
         "date": "2026-10-26",
         "fy": "2027",
-        "eps": 9.69
+        "eps": 8.14
       },
       {
         "date": "2026-11-02",
         "fy": "2027",
-        "eps": 9.66
+        "eps": 8.14
       },
       {
         "date": "2026-11-09",
         "fy": "2027",
-        "eps": 9.66
+        "eps": 8.14
       },
       {
         "date": "2026-11-16",
         "fy": "2027",
-        "eps": 9.66
+        "eps": 8.15
       },
       {
         "date": "2026-11-23",
         "fy": "2027",
-        "eps": 9.66
+        "eps": 8.15
       },
       {
         "date": "2026-11-30",
         "fy": "2027",
-        "eps": 9.66
-      }
-    ],
-    "IBM": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 12.31
+        "eps": 8.15
       },
       {
-        "date": "2026-10-26",
-        "fy": "2026",
-        "eps": 12.4
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 12.41
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 12.41
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 12.41
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 12.41
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 12.42
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 8.15
       }
     ],
     "CRWD": [
@@ -2252,6 +2061,137 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 1.28
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 1.28
+      }
+    ],
+    "TXN": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 8.52
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 9.04
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 9.04
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 9.04
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 9.06
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 9.06
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 9.06
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 9.06
+      }
+    ],
+    "IBM": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 12.31
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 12.4
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 12.41
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 12.41
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 12.41
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 12.41
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 12.42
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 12.42
+      }
+    ],
+    "AMAT": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 12.83
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 12.83
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 12.82
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 12.82
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2027",
+        "eps": 19.12
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2027",
+        "eps": 19.26
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 19.35
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 19.35
       }
     ],
     "ANET": [
@@ -2289,6 +2229,53 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 4.37
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 4.37
+      }
+    ],
+    "LRCX": [
+      {
+        "date": "2026-10-19",
+        "fy": "2027",
+        "eps": 9.53
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2027",
+        "eps": 9.69
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2027",
+        "eps": 9.66
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2027",
+        "eps": 9.66
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2027",
+        "eps": 9.66
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2027",
+        "eps": 9.66
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 9.66
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 9.66
       }
     ],
     "DELL": [
@@ -2326,43 +2313,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 29.29
-      }
-    ],
-    "QCOM": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 10.54
       },
       {
-        "date": "2026-10-26",
-        "fy": "2026",
-        "eps": 10.54
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 10.54
-      },
-      {
-        "date": "2026-11-09",
+        "date": "2026-12-07",
         "fy": "2027",
-        "eps": 9.9
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2027",
-        "eps": 9.69
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2027",
-        "eps": 9.68
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2027",
-        "eps": 9.68
+        "eps": 29.73
       }
     ],
     "APH": [
@@ -2400,6 +2355,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.82
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.83
       }
     ],
     "KLAC": [
@@ -2437,6 +2397,53 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 5.78
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 5.78
+      }
+    ],
+    "QCOM": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 10.54
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 10.54
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 10.54
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2027",
+        "eps": 9.9
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2027",
+        "eps": 9.69
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2027",
+        "eps": 9.68
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 9.68
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 9.68
       }
     ],
     "ADI": [
@@ -2474,6 +2481,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 17.16
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 17.11
       }
     ],
     "CRM": [
@@ -2511,75 +2523,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 16.75
-      }
-    ],
-    "UBER": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 3.36
       },
       {
-        "date": "2026-10-26",
-        "fy": "2026",
-        "eps": 3.36
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 3.36
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 3.37
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 3.36
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 3.37
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 3.37
-      }
-    ],
-    "ADP": [
-      {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2027",
-        "eps": 12.26
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2027",
-        "eps": 12.36
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2027",
-        "eps": 12.36
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2027",
-        "eps": 12.37
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2027",
-        "eps": 12.37
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2027",
-        "eps": 12.37
+        "eps": 17.23
       }
     ],
     "MRVL": [
@@ -2617,28 +2565,154 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 4.21
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 4.34
       }
     ],
-    "APP": [
+    "UBER": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 3.36
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 3.36
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 3.36
+      },
       {
         "date": "2026-11-09",
         "fy": "2026",
-        "eps": 15.81
+        "eps": 3.37
       },
       {
         "date": "2026-11-16",
         "fy": "2026",
-        "eps": 16.22
+        "eps": 3.36
       },
       {
         "date": "2026-11-23",
         "fy": "2026",
-        "eps": 16.23
+        "eps": 3.37
       },
       {
         "date": "2026-11-30",
         "fy": "2026",
-        "eps": 16.26
+        "eps": 3.37
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 3.36
+      }
+    ],
+    "FTNT": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 3.45
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 3.45
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 3.56
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 3.56
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 3.56
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 3.56
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 3.56
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 3.56
+      }
+    ],
+    "ADP": [
+      {
+        "date": "2026-10-26",
+        "fy": "2027",
+        "eps": 12.26
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2027",
+        "eps": 12.36
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2027",
+        "eps": 12.36
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2027",
+        "eps": 12.37
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2027",
+        "eps": 12.37
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 12.37
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 12.37
+      }
+    ],
+    "NET": [
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 1.35
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 1.35
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 1.35
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 1.35
       }
     ],
     "WDC": [
@@ -2676,23 +2750,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 24.88
-      }
-    ],
-    "NET": [
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 1.35
       },
       {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 1.35
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 1.35
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 24.91
       }
     ],
     "GOOGL": [
@@ -2703,6 +2765,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 19.62
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 19.62
       }
@@ -2742,6 +2809,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 29.03
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 29.03
       }
     ],
     "NFLX": [
@@ -2777,6 +2849,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 3.58
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 3.58
       }
@@ -2816,6 +2893,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 7.61
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 7.61
       }
     ],
     "VZ": [
@@ -2851,6 +2933,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 5.05
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 5.05
       }
@@ -2890,6 +2977,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 11.15
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 11.18
       }
     ],
     "T": [
@@ -2925,6 +3017,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 2.4
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 2.4
       }
@@ -2964,6 +3061,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 3.47
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 3.47
       }
     ],
     "DASH": [
@@ -3001,6 +3103,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.8
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.81
       }
     ],
     "LYV": [
@@ -3038,6 +3145,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": -0.37
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": -0.37
       }
     ],
     "FOX": [
@@ -3058,6 +3170,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 5.72
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2027",
         "eps": 5.72
       }
@@ -3082,6 +3199,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 1.87
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 1.87
       }
     ],
     "OMC": [
@@ -3089,6 +3211,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 10.15
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 10.16
       }
     ],
     "LLY": [
@@ -3126,6 +3253,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 35.42
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 35.37
       }
     ],
     "JNJ": [
@@ -3163,6 +3295,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 11.11
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 11.12
       }
     ],
     "ABBV": [
@@ -3198,6 +3335,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 14.01
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 14.01
       }
@@ -3237,6 +3379,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.79
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.79
       }
     ],
     "UNH": [
@@ -3272,6 +3419,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 20.61
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 20.61
       }
@@ -3311,6 +3463,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 23.57
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 23.57
       }
     ],
     "TMO": [
@@ -3346,6 +3503,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 25.29
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 25.29
       }
@@ -3385,6 +3547,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": -0.97
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": -0.99
       }
     ],
     "ABT": [
@@ -3420,6 +3587,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 5.52
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 5.52
       }
@@ -3459,6 +3631,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 3.05
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 3.05
       }
     ],
     "DHR": [
@@ -3494,6 +3671,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 8.59
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 8.59
       }
@@ -3533,6 +3715,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 11.26
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 11.26
       }
     ],
     "VRTX": [
@@ -3570,28 +3757,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 18.16
-      }
-    ],
-    "SYK": [
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 14.84
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 14.84
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 14.84
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 14.83
+        "eps": 18.12
       }
     ],
     "BMY": [
@@ -3629,6 +3799,18 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 6.44
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 6.44
+      }
+    ],
+    "MCK": [
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 46.02
       }
     ],
     "BRK-B": [
@@ -3649,6 +3831,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 22.66
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 22.66
       }
@@ -3688,6 +3875,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 24.69
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 24.65
       }
     ],
     "V": [
@@ -3723,6 +3915,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 15.04
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2027",
         "eps": 15.04
       }
@@ -3762,6 +3959,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 20.07
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 20.07
       }
     ],
     "BAC": [
@@ -3799,6 +4001,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 4.37
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 4.38
       }
     ],
     "MS": [
@@ -3836,6 +4043,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 12.9
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 12.89
       }
     ],
     "WFC": [
@@ -3871,6 +4083,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 7.33
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 7.33
       }
@@ -3910,6 +4127,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 71.44
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 71.38
       }
     ],
     "AXP": [
@@ -3945,6 +4167,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 18.29
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 18.29
       }
@@ -3984,6 +4211,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 11.4
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 11.41
       }
     ],
     "BLK": [
@@ -4019,6 +4251,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 57.79
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 57.79
       }
@@ -4058,6 +4295,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 6.45
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 6.45
       }
     ],
     "BX": [
@@ -4090,6 +4332,18 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 5.87
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 5.87
+      }
+    ],
+    "SPGI": [
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 17.9
       }
     ],
     "PGR": [
@@ -4102,43 +4356,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 18.41
-      }
-    ],
-    "IBKR": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 2.7
       },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 2.7
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 2.71
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 2.7
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 2.7
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 2.7
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 2.7
+        "eps": 18.39
       }
     ],
     "SPCX": [
@@ -4174,6 +4396,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 0.23
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 0.23
       }
@@ -4213,6 +4440,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 8.15
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 8.15
       }
     ],
     "RTX": [
@@ -4248,6 +4480,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 7.71
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 7.71
       }
@@ -4287,6 +4524,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 27.29
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 27.29
       }
     ],
     "GEV": [
@@ -4324,43 +4566,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 31.66
-      }
-    ],
-    "UNP": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 13.1
       },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 13.17
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 13.18
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 13.18
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 13.18
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 13.18
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 13.18
+        "eps": 31.67
       }
     ],
     "DE": [
@@ -4398,6 +4608,53 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 20.41
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 19.9
+      }
+    ],
+    "UNP": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 13.1
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 13.17
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 13.18
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 13.18
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 13.18
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 13.18
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 13.18
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 13.18
       }
     ],
     "LMT": [
@@ -4433,6 +4690,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 30.67
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 30.67
       }
@@ -4472,6 +4734,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": -1.9
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": -1.9
       }
     ],
     "PH": [
@@ -4509,28 +4776,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 37.03
-      }
-    ],
-    "MMM": [
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 9.12
       },
       {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 9.12
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 9.12
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 9.12
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 37.03
       }
     ],
     "GD": [
@@ -4568,6 +4818,45 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 17.3
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 17.3
+      }
+    ],
+    "MMM": [
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 9.12
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 9.12
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 9.12
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 9.12
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 9.12
+      }
+    ],
+    "PWR": [
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 18.19
       }
     ],
     "WM": [
@@ -4603,6 +4892,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 8.06
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 8.06
       }
@@ -4642,18 +4936,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.06
-      }
-    ],
-    "CTAS": [
-      {
-        "date": "2026-11-23",
-        "fy": "2027",
-        "eps": 5.55
       },
       {
-        "date": "2026-11-30",
-        "fy": "2027",
-        "eps": 5.55
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.06
       }
     ],
     "XOM": [
@@ -4691,6 +4978,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 13.62
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 13.64
       }
     ],
     "CVX": [
@@ -4728,6 +5020,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 18.2
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 18.31
       }
     ],
     "COP": [
@@ -4765,6 +5062,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 11.97
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 11.96
       }
     ],
     "MPC": [
@@ -4802,43 +5104,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 67.27
-      }
-    ],
-    "PSX": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 31.48
       },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 31.49
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 33.25
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 33.81
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 34.7
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 34.94
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 34.72
+        "eps": 66.77
       }
     ],
     "VLO": [
@@ -4876,6 +5146,53 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 59.48
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 59.3
+      }
+    ],
+    "PSX": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 31.48
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 31.49
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 33.25
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 33.81
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 34.7
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 34.94
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 34.72
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 34.59
       }
     ],
     "WMB": [
@@ -4911,6 +5228,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 2.46
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 2.46
       }
@@ -4950,6 +5272,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 3.05
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 3.05
       }
     ],
     "EOG": [
@@ -4987,43 +5314,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 18.99
-      }
-    ],
-    "SLB": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 2.45
       },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 2.44
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 2.45
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 2.44
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 2.44
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 2.44
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 2.45
+        "eps": 19
       }
     ],
     "KMI": [
@@ -5061,43 +5356,53 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 1.58
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 1.58
       }
     ],
-    "LNG": [
+    "SLB": [
       {
         "date": "2026-10-19",
         "fy": "2026",
-        "eps": 10.61
+        "eps": 2.45
       },
       {
         "date": "2026-10-26",
         "fy": "2026",
-        "eps": 10.63
+        "eps": 2.44
       },
       {
         "date": "2026-11-02",
         "fy": "2026",
-        "eps": 12.03
+        "eps": 2.45
       },
       {
         "date": "2026-11-09",
         "fy": "2026",
-        "eps": 12.34
+        "eps": 2.44
       },
       {
         "date": "2026-11-16",
         "fy": "2026",
-        "eps": 12.66
+        "eps": 2.44
       },
       {
         "date": "2026-11-23",
         "fy": "2026",
-        "eps": 14.14
+        "eps": 2.44
       },
       {
         "date": "2026-11-30",
         "fy": "2026",
-        "eps": 14.14
+        "eps": 2.45
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.45
       }
     ],
     "TRGP": [
@@ -5135,6 +5440,53 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 11.78
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 11.77
+      }
+    ],
+    "LNG": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 10.61
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 10.63
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 12.03
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 12.34
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 12.66
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 14.14
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 14.14
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 14.33
       }
     ],
     "MPLX": [
@@ -5157,11 +5509,21 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 4.3
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 4.3
       }
     ],
     "OKE": [
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 6.38
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 6.38
       }
@@ -5201,6 +5563,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 12.83
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 12.83
       }
     ],
     "TSLA": [
@@ -5238,6 +5605,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 1.68
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 1.67
       }
     ],
     "HD": [
@@ -5273,6 +5645,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 14.95
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2027",
         "eps": 14.95
       }
@@ -5312,6 +5689,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 12.94
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 12.94
       }
     ],
     "TJX": [
@@ -5347,6 +5729,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 5.23
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2027",
         "eps": 5.23
       }
@@ -5386,6 +5773,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 12.25
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 12.25
       }
     ],
     "SBUX": [
@@ -5421,6 +5813,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 3.22
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2027",
         "eps": 3.22
       }
@@ -5460,6 +5857,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 10.47
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 10.47
       }
     ],
     "MAR": [
@@ -5497,6 +5899,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 12.08
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 12.09
       }
     ],
     "ABNB": [
@@ -5532,6 +5939,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 5.6
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 5.6
       }
@@ -5571,6 +5983,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 17.91
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 17.92
       }
     ],
     "HLT": [
@@ -5608,23 +6025,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 9.13
-      }
-    ],
-    "ORLY": [
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 3.32
       },
       {
-        "date": "2026-11-23",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 3.32
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 3.32
+        "eps": 9.14
       }
     ],
     "CVNA": [
@@ -5652,43 +6057,40 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 1.55
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 1.55
       }
     ],
-    "ROST": [
-      {
-        "date": "2026-10-19",
-        "fy": "2027",
-        "eps": 8.46
-      },
-      {
-        "date": "2026-10-26",
-        "fy": "2027",
-        "eps": 8.44
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2027",
-        "eps": 8.45
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2027",
-        "eps": 8.45
-      },
+    "ORLY": [
       {
         "date": "2026-11-16",
-        "fy": "2027",
-        "eps": 8.49
+        "fy": "2026",
+        "eps": 3.32
       },
       {
         "date": "2026-11-23",
-        "fy": "2027",
-        "eps": 8.48
+        "fy": "2026",
+        "eps": 3.32
       },
       {
         "date": "2026-11-30",
-        "fy": "2027",
-        "eps": 8.48
+        "fy": "2026",
+        "eps": 3.32
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 3.32
+      }
+    ],
+    "GM": [
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 13.5
       }
     ],
     "WMT": [
@@ -5724,6 +6126,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 2.89
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2027",
         "eps": 2.89
       }
@@ -5763,6 +6170,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 22.82
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 22.8
       }
     ],
     "KO": [
@@ -5800,6 +6212,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 3.35
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 3.34
       }
     ],
     "PG": [
@@ -5835,6 +6252,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 6.98
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2027",
         "eps": 6.98
       }
@@ -5874,6 +6296,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 8.34
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 8.33
       }
     ],
     "PEP": [
@@ -5909,6 +6336,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 8.4
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 8.4
       }
@@ -5948,43 +6380,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 5.7
-      }
-    ],
-    "MDLZ": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 3.05
       },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 3.05
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 3.06
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 3.06
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 3.06
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 3.06
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 3.06
+        "eps": 5.7
       }
     ],
     "MNST": [
@@ -6022,43 +6422,53 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 1.15
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 1.15
       }
     ],
-    "CL": [
+    "MDLZ": [
       {
         "date": "2026-10-19",
         "fy": "2026",
-        "eps": 3.86
+        "eps": 3.05
       },
       {
         "date": "2026-10-26",
         "fy": "2026",
-        "eps": 3.86
+        "eps": 3.05
       },
       {
         "date": "2026-11-02",
         "fy": "2026",
-        "eps": 3.88
+        "eps": 3.06
       },
       {
         "date": "2026-11-09",
         "fy": "2026",
-        "eps": 3.92
+        "eps": 3.06
       },
       {
         "date": "2026-11-16",
         "fy": "2026",
-        "eps": 3.92
+        "eps": 3.06
       },
       {
         "date": "2026-11-23",
         "fy": "2026",
-        "eps": 3.92
+        "eps": 3.06
       },
       {
         "date": "2026-11-30",
         "fy": "2026",
-        "eps": 3.92
+        "eps": 3.06
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 3.06
       }
     ],
     "TGT": [
@@ -6096,6 +6506,53 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 11.08
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 11.11
+      }
+    ],
+    "CL": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 3.86
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 3.86
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 3.88
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 3.92
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 3.92
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 3.92
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 3.92
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 3.92
       }
     ],
     "KDP": [
@@ -6133,75 +6590,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.3
-      }
-    ],
-    "SYY": [
-      {
-        "date": "2026-10-19",
-        "fy": "2027",
-        "eps": 5.08
       },
       {
-        "date": "2026-10-26",
-        "fy": "2027",
-        "eps": 5.07
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2027",
-        "eps": 5.06
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2027",
-        "eps": 5.07
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2027",
-        "eps": 5.07
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2027",
-        "eps": 5.07
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2027",
-        "eps": 5.07
-      }
-    ],
-    "KR": [
-      {
-        "date": "2026-10-26",
-        "fy": "2027",
-        "eps": 5.19
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2027",
-        "eps": 5.19
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2027",
-        "eps": 5.19
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2027",
-        "eps": 5.2
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2027",
-        "eps": 5.19
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2027",
-        "eps": 5.19
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.29
       }
     ],
     "EL": [
@@ -6239,6 +6632,90 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 3.44
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 3.44
+      }
+    ],
+    "SYY": [
+      {
+        "date": "2026-10-19",
+        "fy": "2027",
+        "eps": 5.08
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2027",
+        "eps": 5.07
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2027",
+        "eps": 5.06
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2027",
+        "eps": 5.07
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2027",
+        "eps": 5.07
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2027",
+        "eps": 5.07
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 5.07
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 5.07
+      }
+    ],
+    "KR": [
+      {
+        "date": "2026-10-26",
+        "fy": "2027",
+        "eps": 5.19
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2027",
+        "eps": 5.19
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2027",
+        "eps": 5.19
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2027",
+        "eps": 5.2
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2027",
+        "eps": 5.19
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 5.19
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 5.25
       }
     ],
     "SCCO": [
@@ -6274,6 +6751,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 7.93
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 7.93
       }
@@ -6313,43 +6795,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 9.27
-      }
-    ],
-    "SHW": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 12.1
       },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 12.09
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 12.04
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 12.04
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 12.04
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 12.03
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 12.03
+        "eps": 9.25
       }
     ],
     "ECL": [
@@ -6387,6 +6837,53 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 8.16
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 8.16
+      }
+    ],
+    "SHW": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 12.1
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 12.09
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 12.04
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 12.04
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 12.04
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 12.03
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 12.03
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 12.03
       }
     ],
     "FCX": [
@@ -6422,6 +6919,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 3.11
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 3.11
       }
@@ -6461,6 +6963,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 14.37
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 14.37
       }
     ],
     "NUE": [
@@ -6498,6 +7005,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 20.17
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 20.23
       }
     ],
     "VYLR": [
@@ -6515,6 +7027,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.43
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.39
       }
     ],
     "AU": [
@@ -6552,6 +7069,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 8.53
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 8.44
       }
     ],
     "VMC": [
@@ -6589,6 +7111,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 8.79
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 8.78
       }
     ],
     "MLM": [
@@ -6624,6 +7151,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 15.57
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 15.57
       }
@@ -6663,6 +7195,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 17.57
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 17.67
       }
     ],
     "PPG": [
@@ -6688,6 +7225,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 8.01
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 8.01
       }
@@ -6727,6 +7269,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.75
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.75
       }
     ],
     "PLD": [
@@ -6762,6 +7309,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 3.76
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 3.76
       }
@@ -6801,6 +7353,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 18.12
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 18.12
       }
     ],
     "AMT": [
@@ -6838,6 +7395,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 6.95
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 6.94
       }
     ],
     "SPG": [
@@ -6875,6 +7437,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 6.66
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 6.63
       }
     ],
     "DLR": [
@@ -6910,6 +7477,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 2.8
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 2.8
       }
@@ -6949,6 +7521,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 9.17
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 9.17
       }
     ],
     "O": [
@@ -6984,6 +7561,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 1.54
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 1.54
       }
@@ -7023,6 +7605,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 0.51
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 0.51
       }
     ],
     "CBRE": [
@@ -7058,6 +7645,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 7.83
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 7.83
       }
@@ -7097,6 +7689,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 1.94
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 1.94
       }
     ],
     "EXR": [
@@ -7132,6 +7729,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 4.64
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 4.64
       }
@@ -7171,6 +7773,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.52
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.52
       }
     ],
     "VICI": [
@@ -7208,6 +7815,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.49
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.44
       }
     ],
     "NEE": [
@@ -7245,6 +7857,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 4.03
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 4.03
       }
     ],
     "SO": [
@@ -7265,6 +7882,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 4.67
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 4.67
       }
@@ -7304,6 +7926,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 6.75
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 6.76
       }
     ],
     "CEG": [
@@ -7341,6 +7968,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 12.41
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 12.43
       }
     ],
     "AEP": [
@@ -7378,6 +8010,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 6.5
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 6.51
       }
     ],
     "D": [
@@ -7415,43 +8052,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 3.6
-      }
-    ],
-    "XEL": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 4.13
       },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-07",
         "fy": "2026",
-        "eps": 4.13
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 4.14
-      },
-      {
-        "date": "2026-11-09",
-        "fy": "2026",
-        "eps": 4.14
-      },
-      {
-        "date": "2026-11-16",
-        "fy": "2026",
-        "eps": 4.14
-      },
-      {
-        "date": "2026-11-23",
-        "fy": "2026",
-        "eps": 4.14
-      },
-      {
-        "date": "2026-11-30",
-        "fy": "2026",
-        "eps": 4.15
+        "eps": 3.61
       }
     ],
     "SRE": [
@@ -7489,6 +8094,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 5.2
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 5.21
       }
     ],
     "ETR": [
@@ -7526,6 +8136,53 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 4.42
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 4.42
+      }
+    ],
+    "XEL": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 4.13
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 4.13
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 4.14
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 4.14
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 4.14
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 4.14
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 4.15
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 4.15
       }
     ],
     "EXC": [
@@ -7563,6 +8220,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 2.86
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.87
       }
     ],
     "ED": [
@@ -7598,6 +8260,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 6.11
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 6.11
       }
@@ -7637,6 +8304,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 8.46
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 8.49
       }
     ],
     "WEC": [
@@ -7659,6 +8331,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 5.62
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 5.62
       }
     ],
     "PCG": [
@@ -7674,6 +8351,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 1.65
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 1.65
       }
@@ -7713,6 +8395,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 544.62
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 544.28
       }
     ],
     "VRT": [
@@ -7748,6 +8435,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 7.19
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 7.19
       }
@@ -7787,6 +8479,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 6.52
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 6.52
       }
     ],
     "TER": [
@@ -7822,6 +8519,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 9.5
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 9.5
       }
@@ -7861,6 +8563,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 8.48
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 8.48
       }
     ],
     "COHR": [
@@ -7896,6 +8603,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 10.41
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2027",
         "eps": 10.41
       }
@@ -7935,6 +8647,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 7.17
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 7.17
       }
     ],
     "CRDO": [
@@ -7972,6 +8689,11 @@
         "date": "2026-11-30",
         "fy": "2027",
         "eps": 6.3
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 6.33
       }
     ],
     "ALAB": [
@@ -8007,6 +8729,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 4.31
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 4.31
       }
@@ -8046,6 +8773,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 15.16
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 15.16
       }
     ],
     "CDNS": [
@@ -8081,6 +8813,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 8.41
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2026",
         "eps": 8.41
       }
@@ -8120,6 +8857,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": -3.8
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": -3.83
       }
     ],
     "NBIS": [
@@ -8157,6 +8899,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": -1.2
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": -1.14
       }
     ],
     "ARM": [
@@ -8192,6 +8939,11 @@
       },
       {
         "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 2.24
+      },
+      {
+        "date": "2026-12-07",
         "fy": "2027",
         "eps": 2.24
       }
@@ -8231,6 +8983,11 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 41.19
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 41.07
       }
     ],
     "MPWR": [
@@ -8268,43 +9025,38 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 29.2
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 29.2
       }
     ],
-    "FTNT": [
-      {
-        "date": "2026-10-19",
-        "fy": "2026",
-        "eps": 3.45
-      },
-      {
-        "date": "2026-10-26",
-        "fy": "2026",
-        "eps": 3.45
-      },
-      {
-        "date": "2026-11-02",
-        "fy": "2026",
-        "eps": 3.56
-      },
+    "APP": [
       {
         "date": "2026-11-09",
         "fy": "2026",
-        "eps": 3.56
+        "eps": 15.81
       },
       {
         "date": "2026-11-16",
         "fy": "2026",
-        "eps": 3.56
+        "eps": 16.22
       },
       {
         "date": "2026-11-23",
         "fy": "2026",
-        "eps": 3.56
+        "eps": 16.23
       },
       {
         "date": "2026-11-30",
         "fy": "2026",
-        "eps": 3.56
+        "eps": 16.26
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 16.25
       }
     ],
     "RDDT": [
@@ -8342,6 +9094,80 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 5.45
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 5.47
+      }
+    ],
+    "SYK": [
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 14.84
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 14.84
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 14.84
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 14.83
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 14.83
+      }
+    ],
+    "IBKR": [
+      {
+        "date": "2026-10-19",
+        "fy": "2026",
+        "eps": 2.7
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2026",
+        "eps": 2.7
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2026",
+        "eps": 2.71
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2026",
+        "eps": 2.7
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2026",
+        "eps": 2.7
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2026",
+        "eps": 2.7
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2026",
+        "eps": 2.7
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 2.7
       }
     ],
     "OXY": [
@@ -8379,6 +9205,53 @@
         "date": "2026-11-30",
         "fy": "2026",
         "eps": 7.29
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2026",
+        "eps": 7.3
+      }
+    ],
+    "ROST": [
+      {
+        "date": "2026-10-19",
+        "fy": "2027",
+        "eps": 8.46
+      },
+      {
+        "date": "2026-10-26",
+        "fy": "2027",
+        "eps": 8.44
+      },
+      {
+        "date": "2026-11-02",
+        "fy": "2027",
+        "eps": 8.45
+      },
+      {
+        "date": "2026-11-09",
+        "fy": "2027",
+        "eps": 8.45
+      },
+      {
+        "date": "2026-11-16",
+        "fy": "2027",
+        "eps": 8.49
+      },
+      {
+        "date": "2026-11-23",
+        "fy": "2027",
+        "eps": 8.48
+      },
+      {
+        "date": "2026-11-30",
+        "fy": "2027",
+        "eps": 8.48
+      },
+      {
+        "date": "2026-12-07",
+        "fy": "2027",
+        "eps": 8.47
       }
     ]
   }
