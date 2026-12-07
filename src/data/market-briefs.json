@@ -2,6 +2,232 @@
   "keepDays": 15,
   "briefs": [
     {
+      "date": "2026-12-07",
+      "session": "morning",
+      "generatedAt": "2026-12-07T14:15:00Z",
+      "headline": "Risk-off in tech again: Nasdaq 100 futures down about 1.2% as Nvidia (-4%) and Tesla (-9%) sell off pre-market into a week with a near-certain Fed hike Wednesday and CPI Thursday; Dow futures flat as the rotation out of AI and semis continues.",
+      "levels": [
+        {
+          "label": "S&P 500 fut",
+          "value": "~7,265",
+          "change": "-0.5%"
+        },
+        {
+          "label": "Nasdaq 100 fut",
+          "value": "~26,620",
+          "change": "-1.2%"
+        },
+        {
+          "label": "Dow fut",
+          "value": "~50,820",
+          "change": "+0.1%"
+        },
+        {
+          "label": "Russell fut",
+          "value": "~2,765",
+          "change": "-0.3%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.01%",
+          "change": "-1 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "22.7",
+          "change": "+5%"
+        },
+        {
+          "label": "WTI",
+          "value": "$83.5",
+          "change": "+0.4%"
+        },
+        {
+          "label": "Brent",
+          "value": "$92",
+          "change": "+0.5%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,787",
+          "change": "+0.1%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$46.6K",
+          "change": "+0.4%"
+        }
+      ],
+      "data": [],
+      "drivers": [
+        "Nvidia down ~4% pre-market: delayed 10-Q, disclosed weakness in financial-reporting controls, a CBS report of a DOJ probe, and a ~20% price-target cut from a major bank. Huang faces the House Intelligence Committee this week. NVDA dragged semis lower Friday (AMD -8%, AVGO -8%) and is doing it again.",
+        "Tesla/SpaceX merger talks collapsed over price; TSLA down 8-9% pre-market.",
+        "Fed Wednesday: roughly 93% odds of a 25 bp hike to 4.00-4.25% per FedWatch; Friday's jobs miss (-6K vs +86K) took a 50 bp move off the table. FOMC blackout in effect. CPI Thursday. Oil firm on Hormuz shipping attacks; BIS called the AI selloff a healthy development.",
+        "Overseas: Europe soft (DAX -0.5%, FTSE flat, CAC slightly higher). Asia mixed (Nikkei -0.5%, Kospi -0.3%, Shanghai -0.5%, Hang Seng +0.4%)."
+      ],
+      "calendar": [
+        {
+          "time": "9:00 CT",
+          "item": "Conference Board Employment Trends (Nov)",
+          "consensus": "prior 108.36"
+        },
+        {
+          "time": "10:00 CT",
+          "item": "NY Fed consumer inflation expectations (Nov)",
+          "consensus": "3.9% (prior 3.9%)"
+        },
+        {
+          "time": "10:30 CT",
+          "item": "3- and 6-month bill auctions",
+          "consensus": ""
+        },
+        {
+          "time": "12:00 CT",
+          "item": "3-year note auction",
+          "consensus": "prior 4.627%"
+        },
+        {
+          "time": "2:00 CT",
+          "item": "Consumer credit (Oct)",
+          "consensus": "$14B (prior $27.8B)"
+        },
+        {
+          "time": "All day",
+          "item": "Fed: FOMC blackout, no speakers. Decision Wed 1:00 CT, Powell 1:30 CT; ~93% odds of a 25 bp hike. CPI Thu 7:30 CT.",
+          "consensus": ""
+        },
+        {
+          "time": "Pre-bell",
+          "item": "Hello Group (MOMO) reported: EPS $0.28 vs $0.20 est; revenue $359M vs $364M est",
+          "consensus": ""
+        },
+        {
+          "time": "After bell",
+          "item": "Toll Brothers (TOL)",
+          "consensus": "EPS $4.86, revenue $3.51B"
+        },
+        {
+          "time": "This week",
+          "item": "Earnings: AVGO, ADBE, SNPS, COST, LULU, GME, CHWY",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "NVDA",
+          "move": "-4%",
+          "why": "Delayed filing, reporting-control weakness, DOJ-probe report, price-target cut; ~$133 vs $138.81 Friday close"
+        },
+        {
+          "ticker": "TSLA",
+          "move": "-8.7%",
+          "why": "SpaceX merger talks terminated over price; ~$375 vs $410.65 Friday close"
+        },
+        {
+          "ticker": "MU",
+          "move": "-4%",
+          "why": "Bernstein downgrade on softer DRAM pricing; reports Dec 17"
+        },
+        {
+          "ticker": "LNG",
+          "move": "+2.8%",
+          "why": "Joining the S&P 500 before the open Dec 21 (with ROIV; MOS and ARE out)"
+        },
+        {
+          "ticker": "DOCU",
+          "move": "+1.8%",
+          "why": "Q3 beat and raised full-year revenue guidance"
+        }
+      ],
+      "sources": [
+        {
+          "title": "STL.News market update 7:30am ET",
+          "url": "https://www.stl.news/stock-market-today-update-december-7-2026-730-am-et/"
+        },
+        {
+          "title": "Raspberry Trades - Stock Market Today Dec 7",
+          "url": "https://raspberrytrades.com/stock-market-today"
+        },
+        {
+          "title": "FinanceFeeds - Dow futures flat as Nasdaq drops into Fed week",
+          "url": "https://financefeeds.com/dow-jones-50760-monday-futures-flat-as-nasdaq-drops-fed-week-bull-51257-bear-50183/"
+        },
+        {
+          "title": "TipRanks - Stock Market Today Dec 7",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+        },
+        {
+          "title": "Fortune - Price of bitcoin Dec 4",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-04-2026/"
+        },
+        {
+          "title": "Reuters - S&P, Dow futures drift as investors reassess AI trade before Fed meet (via FMP)",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        },
+        {
+          "title": "Reuters - AI market selloff healthy development, BIS says (via FMP)",
+          "url": "https://www.reuters.com/business/retail-consumer/global-markets-bis-pix-2026-12-07/"
+        },
+        {
+          "title": "CNBC - Asset managers bet big on the dollar; jobs miss (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html"
+        },
+        {
+          "title": "MarketWatch - Nvidia missed its filing deadline (via FMP)",
+          "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab"
+        },
+        {
+          "title": "Finbold - Banking giant cuts Nvidia price target (via FMP)",
+          "url": "https://finbold.com/banking-giant-cuts-nvidia-stock-price-target/"
+        },
+        {
+          "title": "Proactive - Tesla and SpaceX call off merger talks (via FMP)",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103060"
+        },
+        {
+          "title": "IBD - Tesla, SpaceX call off negotiations (via FMP)",
+          "url": "https://www.investors.com/news/tesla-spacex-merger-elon-musk-ai-wall-street/"
+        },
+        {
+          "title": "Invezz - Why is Micron falling premarket (via FMP)",
+          "url": "https://invezz.com/news/2026/12/07/why-is-micron-stock-falling-in-premarket-trade-on-monday/"
+        },
+        {
+          "title": "Invezz - Nasdaq 100 futures: 5 things to know (via FMP)",
+          "url": "https://invezz.com/news/2026/12/07/nasdaq-100-futures-5-things-to-know-before-wall-street-opens/"
+        },
+        {
+          "title": "StockAnalysis - Nasdaq and NYSE Arca start 23-hour trading (via FMP)",
+          "url": "https://stockanalysis.com/news/nasdaq-nyse-arca-start-23-hour-trading/"
+        },
+        {
+          "title": "Barron's - Sleepless on Wall Street (via FMP)",
+          "url": "https://www.barrons.com/articles/stock-market-outlook-overnight-trading-fed-ai-risks-4043e2a9"
+        },
+        {
+          "title": "Stock Market News for Dec 7, 2026 - Zacks",
+          "url": "https://www.zacks.com/stock/news/3040880/stock-market-news-for-dec-7,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "BLS Jobs Numbers Surprise - Zacks",
+          "url": "https://www.zacks.com/stock/news/3040211/bls-jobs-numbers-surprise:--6k,-+4.0-unemployment?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "TSLA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/TSLA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "AMD - Zacks",
+          "url": "https://www.zacks.com/stock/quote/AMD?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-07-morning"
+    },
+    {
       "date": "2026-12-04",
       "session": "afternoon",
       "generatedAt": "2026-12-04T21:40:00Z",
@@ -6591,468 +6817,6 @@
         }
       ],
       "id": "2026-11-17-morning"
-    },
-    {
-      "date": "2026-11-16",
-      "session": "afternoon",
-      "generatedAt": "2026-11-16T21:35:00Z",
-      "headline": "Stocks sold off hard into the close, with the Nasdaq down 2.5%, as the AI trade cracked again ahead of Nvidia's Tuesday earnings: the board signaled it isn't bringing Jensen Huang back, new chip-export rules hit semis, and hawkish Fed talk kept a lid on any bounce. The market opened lower and never reversed.",
-      "levels": [
-        {
-          "label": "S&P 500",
-          "value": "7,416",
-          "change": "-1.9%"
-        },
-        {
-          "label": "Nasdaq",
-          "value": "24,510",
-          "change": "-2.5%"
-        },
-        {
-          "label": "Dow",
-          "value": "51,608",
-          "change": "-1.4%"
-        },
-        {
-          "label": "Russell 2000",
-          "value": "2,743",
-          "change": "-1.7%"
-        },
-        {
-          "label": "10-yr yield",
-          "value": "5.12%",
-          "change": "-3 bp"
-        },
-        {
-          "label": "VIX",
-          "value": "23.1",
-          "change": "+19.8%"
-        },
-        {
-          "label": "WTI",
-          "value": "$85.3",
-          "change": "-3.7%"
-        },
-        {
-          "label": "Gold",
-          "value": "$3,854",
-          "change": "-0.8%"
-        },
-        {
-          "label": "Bitcoin",
-          "value": "$65,200",
-          "change": "-0.2%"
-        }
-      ],
-      "data": [
-        {
-          "name": "Empire State manufacturing (Nov)",
-          "actual": "7.8",
-          "consensus": "18.0",
-          "prior": "25.5",
-          "read": "softer",
-          "reaction": "added to the risk-off tone; yields eased 3bp"
-        }
-      ],
-      "drivers": [
-        "Nvidia/AI unwind: NVDA -4.1% after a report the board isn't considering reinstating Jensen Huang, and a Commerce rule on remote access to advanced chips via overseas data centers hit the group. INTC -7%, AMD -5.6%, Nasdaq tech down about 3%. Alphabet -4.1% and Amazon -3.3% also slid as Anthropic's Thursday IPO (ticker ANT, roughly $1.4T target) looms as a liquidity test for the AI trade.",
-        "Fed stays hawkish: Cleveland Fed's Hammack reiterated the case for slow, steady hikes; markets price better than 90% odds of a hike at the Dec 8-9 meeting with CPI near 4% and PPI at 6.5%. Yields eased slightly on the risk-off tone.",
-        "Growth wobble: Empire State manufacturing printed 7.8 vs about 18 expected (25.5 prior).",
-        "Banks hit by outages: online-banking outages at Chase, Bank of America, Wells Fargo and Capital One sent big banks down about 2% midday. Oil fell about 3.7% on recovering Hormuz shipments, dragging energy."
-      ],
-      "sectors": {
-        "leaders": "Real Estate, Consumer Staples, Utilities (roughly flat)",
-        "laggards": "Communication Services, Energy, Health Care, Consumer Discretionary"
-      },
-      "afterHours": [
-        {
-          "ticker": "NVDA",
-          "move": "+0.7%",
-          "why": "Ticked up to about $157 after hours; no major earnings reporters after the bell so far. Reports Q3 Tuesday after the close."
-        },
-        {
-          "ticker": "TSN",
-          "move": "+10%",
-          "why": "Pre-market report: sales beat, adjusted EPS $0.61 missed, FY27 sales guided down 3.5-5.5% on beef weakness."
-        },
-        {
-          "ticker": "XPEV",
-          "move": "+5.7%",
-          "why": "Q3 revenue up 19%; Q4 deliveries guided 169K-174K."
-        }
-      ],
-      "calendar": [
-        {
-          "time": "6:30 CT",
-          "item": "Fed's Musalem speaks",
-          "consensus": ""
-        },
-        {
-          "time": "7:30 CT",
-          "item": "Retail Sales (Oct) m/m",
-          "consensus": "+0.2% (prior +0.8%); ex-autos +0.4%; control group +0.4%"
-        },
-        {
-          "time": "7:30 CT",
-          "item": "Import Prices (Oct) m/m",
-          "consensus": "+0.7% (prior +1.1%)"
-        },
-        {
-          "time": "8:15 CT",
-          "item": "Industrial Production (Oct) m/m",
-          "consensus": "+0.1% (prior +0.7%)"
-        },
-        {
-          "time": "8:20 CT",
-          "item": "Fed's Waller speaks",
-          "consensus": ""
-        },
-        {
-          "time": "8:30 CT",
-          "item": "Fed's Hammack speaks",
-          "consensus": ""
-        },
-        {
-          "time": "9:00 CT",
-          "item": "NAHB Housing Market Index (Nov); Business Inventories (Sep)",
-          "consensus": "29; +0.5%"
-        },
-        {
-          "time": "1:25 pm CT",
-          "item": "Fed's Williams speaks",
-          "consensus": ""
-        },
-        {
-          "time": "Pre-market",
-          "item": "Earnings: Home Depot, Disney, JD.com",
-          "consensus": "HD EPS ~$3.84; DIS ~$1.67"
-        },
-        {
-          "time": "After close",
-          "item": "Earnings: Nvidia (Q3)",
-          "consensus": "EPS ~$2.48 on ~$108.9B revenue"
-        }
-      ],
-      "movers": [
-        {
-          "ticker": "NVDA",
-          "move": "-4.1%",
-          "why": "Board reportedly not weighing Huang's return; earnings Tuesday after the close."
-        },
-        {
-          "ticker": "INTC",
-          "move": "-7.0%",
-          "why": "Shareholder class action plus export-rule pressure on chips."
-        },
-        {
-          "ticker": "GOOGL",
-          "move": "-4.1%",
-          "why": "Anthropic backers sold with the AI complex; AMZN -3.3%."
-        },
-        {
-          "ticker": "TU",
-          "move": "+12%",
-          "why": "Board reviewing an unsolicited non-binding proposal from Quebecor."
-        },
-        {
-          "ticker": "CRWV",
-          "move": "-6.1%",
-          "why": "Neocloud credit worries as AI-capex scrutiny rises."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Stock market today: Dow and S&P 500 drop, Nasdaq sinks over 2% as Nvidia leads AI trade lower - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-16-dow-sp-500-nasdaq-nvidia-oil-091631084.html"
-        },
-        {
-          "title": "Stock Market Today, November 16, 2026: Tech Stocks Pull the Market Lower Before Nvidia's Results - StockTitan",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-16-2026"
-        },
-        {
-          "title": "Closing Tape, Monday, November 16, 2026 - MarketAlleys",
-          "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-11-16"
-        },
-        {
-          "title": "Stock Market News for Nov 16, 2026 - Yahoo Finance/Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-16-132700717.html"
-        },
-        {
-          "title": "Financial stocks slide as online banking outages reported at several large US banks - Fox Business (via FMP)",
-          "url": "https://www.foxbusiness.com/markets/financial-stocks-slide-online-banking-outages-reported-several-large-us-banks"
-        },
-        {
-          "title": "Fed's Hammack reiterates case for slow, steady rate hikes - Reuters (via FMP)",
-          "url": "https://www.reuters.com/business/feds-hammack-reiterates-case-slow-steady-rate-hikes-bloomberg-tv-2026-11-16/"
-        },
-        {
-          "title": "Tech Trade Turns Painful - Seeking Alpha (via FMP)",
-          "url": "https://seekingalpha.com/article/4968744-tech-trade-turns-painful"
-        },
-        {
-          "title": "US Dollar Rallies as Fed Rate Risks Pressure Global Markets - FXEmpire (via FMP)",
-          "url": "https://www.fxempire.com/forecasts/article/us-dollar-rallies-as-fed-rate-risks-pressure-global-markets-1644971"
-        },
-        {
-          "title": "Jensen Leaves Void at Nvidia Ahead of Earnings, What's Next? - Zacks, 11/16/2026",
-          "url": "https://www.zacks.com/commentary/3030624/jensen-leaves-void-at-nvidia-ahead-of-earnings,-what's-next??utm_source=zacks_mcp"
-        },
-        {
-          "title": "Anthropic IPO: 5 Big Ways It Could Boost NVIDIA Stock - Zacks, 11/16/2026",
-          "url": "https://www.zacks.com/stock/news/3030641/anthropic-ipo:-5-big-ways-it-could-boost-nvidia-stock-?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Pre-Markets Lower as Puzzle Pieces Sorted - Zacks, 11/16/2026",
-          "url": "https://www.zacks.com/stock/news/3030351/pre-markets-lower-as-puzzle-pieces-sorted?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Tyson Foods' Q4 Earnings Miss Estimates as Beef Losses Widen - Zacks, 11/16/2026",
-          "url": "https://www.zacks.com/stock/news/3030416/tyson-foods'-q4-earnings-miss-estimates-as-beef-losses-widen?utm_source=zacks_mcp"
-        },
-        {
-          "title": "NVDA - Zacks",
-          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
-        },
-        {
-          "title": "INTC - Zacks",
-          "url": "https://www.zacks.com/stock/quote/INTC?utm_source=zacks_mcp"
-        },
-        {
-          "title": "CRWV - Zacks",
-          "url": "https://www.zacks.com/stock/quote/CRWV?utm_source=zacks_mcp"
-        },
-        {
-          "title": "TSN - Zacks",
-          "url": "https://www.zacks.com/stock/quote/TSN?utm_source=zacks_mcp"
-        }
-      ],
-      "id": "2026-11-16-afternoon"
-    },
-    {
-      "date": "2026-11-16",
-      "session": "morning",
-      "generatedAt": "2026-11-16T14:05:00Z",
-      "headline": "Risk-off into a make-or-break AI week: Nasdaq 100 futures down about 1% as Nvidia's leadership crisis bleeds into chips and AI-infrastructure names ahead of its Tuesday earnings and Thursday's Anthropic IPO; the Dow is flat.",
-      "levels": [
-        {
-          "label": "S&P 500 fut",
-          "value": "7,538",
-          "change": "-0.5%"
-        },
-        {
-          "label": "Nasdaq 100 fut",
-          "value": "27,670",
-          "change": "-1.1%"
-        },
-        {
-          "label": "Dow fut",
-          "value": "52,379",
-          "change": "-0.1%"
-        },
-        {
-          "label": "Russell fut",
-          "value": "2,783",
-          "change": "-0.5%"
-        },
-        {
-          "label": "10-yr yield",
-          "value": "5.15%",
-          "change": "+5bp"
-        },
-        {
-          "label": "VIX",
-          "value": "20.8",
-          "change": "+7.7%"
-        },
-        {
-          "label": "WTI",
-          "value": "$87.64",
-          "change": "-1.0%"
-        },
-        {
-          "label": "Brent",
-          "value": "$94.16",
-          "change": "-1.8%"
-        },
-        {
-          "label": "Gold",
-          "value": "$3,873",
-          "change": "-0.4%"
-        },
-        {
-          "label": "Bitcoin",
-          "value": "$64,247",
-          "change": "-1.6%"
-        }
-      ],
-      "data": [
-        {
-          "name": "Empire State Manufacturing (Nov)",
-          "actual": "7.8",
-          "consensus": "18.0",
-          "prior": "25.5",
-          "read": "sharp slowdown from last month's four-year high; still expansion but a big miss",
-          "reaction": "not yet captured; futures were already lower pre-print, 10-yr near 5.15%"
-        }
-      ],
-      "drivers": [
-        "Nvidia: Jensen Huang resigned Thursday; FT reports he is discussing a return and allies are lobbying the board, while Treasury's Bessent reportedly favors an outside pick. CFO Colette Kress is interim CEO. Shares are down about 13% over five sessions and 3% premarket; Q3 FY27 results come Tuesday after the close (consensus EPS $2.47, revenue about $109B).",
-        "Anthropic IPO prices Thursday at a targeted $1.4T valuation (deal size reported between $64B and $90B), potentially the largest debut ever and a test of AI appetite.",
-        "Fed: a December hike is fully priced after Friday's PPI (+6.5% y/y, highest since 2022), with about 8% odds of 50bp per CME. Morgan Stanley moved global equities to maximum overweight on valuations and earnings strength.",
-        "Geopolitics: Trump departs for Asia today (Philippines, then the Xi summit later this week; Musk joins, Huang does not). Iran struck a US base in Bahrain and a Gulf tanker was hit, but oil is lower as Hormuz flows normalize.",
-        "Overseas: Asia sold off (Nikkei -2.4%, Shanghai -0.9%, Korean chips led losses) after weak China October retail sales and output and a Japan Q3 GDP contraction; Hang Seng +0.5%. Europe mixed, with the FTSE near a two-week high on defense names."
-      ],
-      "calendar": [
-        {
-          "time": "8:05 CT",
-          "item": "Fed's Williams speaks",
-          "consensus": ""
-        },
-        {
-          "time": "Today",
-          "item": "Fed Chair Warsh moderates SF Fed panel on AI and productivity; Cleveland Fed's Hammack also speaks (no FOMC blackout; Dec 8-9 meeting, blackout starts Nov 28)",
-          "consensus": ""
-        },
-        {
-          "time": "10:30 CT",
-          "item": "3- and 6-month bill auctions",
-          "consensus": ""
-        },
-        {
-          "time": "5:10 pm CT",
-          "item": "Fed's Barkin speaks",
-          "consensus": ""
-        },
-        {
-          "time": "Pre-bell",
-          "item": "Tyson Foods (TSN) EPS $0.61 vs $0.53 est, rev $14.6B vs $14.0B; FY sales guide below expectations on beef costs",
-          "consensus": "beat, weak guide"
-        },
-        {
-          "time": "Pre-bell",
-          "item": "Aramark (ARMK) EPS $0.71 vs $0.76 est",
-          "consensus": "miss"
-        },
-        {
-          "time": "Pre-bell",
-          "item": "Baidu (BIDU) EPS $1.01 vs $0.85 est",
-          "consensus": "beat"
-        },
-        {
-          "time": "Today",
-          "item": "AECOM (ACM) and Trip.com (TCOM) earnings",
-          "consensus": "EPS $1.59 / $1.23"
-        },
-        {
-          "time": "Tue after close",
-          "item": "Nvidia (NVDA) Q3 FY27 earnings",
-          "consensus": "EPS $2.47, rev ~$109B"
-        },
-        {
-          "time": "Wed",
-          "item": "FOMC minutes; retail sales and industrial production this week",
-          "consensus": ""
-        },
-        {
-          "time": "Thu",
-          "item": "Anthropic IPO pricing",
-          "consensus": "~$1.4T valuation"
-        }
-      ],
-      "movers": [
-        {
-          "ticker": "NVDA",
-          "move": "-3%",
-          "why": "Huang return speculation versus governance uncertainty into Tuesday's earnings; Friday close $162.85"
-        },
-        {
-          "ticker": "SMMT",
-          "move": "52-wk low",
-          "why": "FDA declined to approve lung-cancer drug ivonescimab and wants survival data; Friday close $14.15"
-        },
-        {
-          "ticker": "CRWV",
-          "move": "-5.4%",
-          "why": "AI-infrastructure names sold with Nvidia; Nebius -5.5%, Dell and HP -5%, Super Micro -4%"
-        },
-        {
-          "ticker": "TSN",
-          "move": "earnings",
-          "why": "Beat on Q4 but FY27 sales guide implies a steeper decline on beef costs; call at 8:00 CT"
-        },
-        {
-          "ticker": "LLY",
-          "move": "deal",
-          "why": "Buying Calytrix Bio for up to $1.5B"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures slip ahead of pivotal week for AI - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-16-dow-sp-500-nasdaq-nvidia-oil-091631084.html"
-        },
-        {
-          "title": "S&P 500, Nasdaq futures fall ahead of Nvidia earnings, Anthropic IPO - Reuters via Marketscreener",
-          "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-futures-slide-as-nvidia-earnings-anthropic-debut-loom-ce785eded080f124"
-        },
-        {
-          "title": "US Stock Futures Decline Ahead of Nvidia Earnings - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-decline-ahead-095642402.html"
-        },
-        {
-          "title": "Stock Market Today, Nov. 16 - TipRanks",
-          "url": "https://www.tipranks.com/news/stock-market-today-nov-16-u-s-stocks-mixed-ahead-of-nvidia-results-and-anthropic-ipo"
-        },
-        {
-          "title": "Morgan Stanley raises global equities to maximum overweight - Reuters (via FMP)",
-          "url": "https://www.reuters.com/business/morgan-stanley-raises-global-equities-maximum-overweight-cheap-valuations-2026-11-16/"
-        },
-        {
-          "title": "Petition to reinstate Huang gathers pace - Sky News (via FMP)",
-          "url": "https://news.sky.com/story/nvidia-scandal-petition-to-reinstate-jensen-huang-gathers-pace-13612744"
-        },
-        {
-          "title": "Tyson Foods forecasts steeper-than-expected annual revenue decline - Reuters (via FMP)",
-          "url": "https://www.reuters.com/business/retail-consumer/tyson-foods-forecasts-steeper-than-expected-annual-revenue-decline-2026-11-16/"
-        },
-        {
-          "title": "Summit Therapeutics Faces FDA Hurdle For Lead Lung Cancer Drug - Benzinga (via FMP)",
-          "url": "https://www.benzinga.com/news/fda/26/11/63284061/summit-therapeutics-faces-fda-hurdle-for-lead-lung-cancer-drug-stock-tumbles"
-        },
-        {
-          "title": "Lilly to buy Calytrix Bio for up to $1.5 billion - Reuters (via FMP)",
-          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/lilly-buy-calytrix-bio-up-15-billion-2026-11-16/"
-        },
-        {
-          "title": "FTSE 100 nears 2-week high as defence stocks offset mining weakness - Reuters (via FMP)",
-          "url": "https://www.reuters.com/business/aerospace-defense/uks-ftse-100-nears-2-week-high-defence-stocks-offset-mining-weakness-2026-11-16/"
-        },
-        {
-          "title": "Stock Market News for Nov 16, 2026 - Zacks",
-          "url": "https://www.zacks.com/stock/news/3030162/-stock-market-news-for-nov-16,-2026?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Time to Buy the Dip in NVIDIA Despite Leadership Turmoil? - Zacks",
-          "url": "https://www.zacks.com/stock/news/3030045/time-to-buy-the-dip-in-nvidia-despite-leadership-turmoil?-etfs-in-focus-&utm_source=zacks_mcp"
-        },
-        {
-          "title": "PPI +6.5% YoY: Highest in Nearly 4 Years - Zacks",
-          "url": "https://www.zacks.com/stock/news/3029594/ppi-+6.5-yoy:-highest-in-nearly-4-years?utm_source=zacks_mcp"
-        },
-        {
-          "title": "NVDA - Zacks",
-          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
-        },
-        {
-          "title": "CRWV - Zacks",
-          "url": "https://www.zacks.com/stock/quote/CRWV?utm_source=zacks_mcp"
-        },
-        {
-          "title": "SMMT - Zacks",
-          "url": "https://www.zacks.com/stock/quote/SMMT?utm_source=zacks_mcp"
-        }
-      ],
-      "id": "2026-11-16-morning"
     }
   ]
 }
