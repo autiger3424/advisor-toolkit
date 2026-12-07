@@ -3,6 +3,233 @@
   "briefs": [
     {
       "date": "2026-12-07",
+      "session": "afternoon",
+      "generatedAt": "2026-12-07T21:33:00Z",
+      "headline": "Stocks fell for a second straight session as the chip and AI selloff deepened, with Nvidia down 5.8% after delaying its 10-Q and Tesla down 10% on the end of SpaceX merger talks, dragging the Nasdaq down 1.5% ahead of Wednesday's Fed decision.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,222",
+          "change": "-1.0%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "23,826",
+          "change": "-1.5%"
+        },
+        {
+          "label": "Dow",
+          "value": "50,421",
+          "change": "-0.7%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,725",
+          "change": "-1.7%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.01%",
+          "change": "+0bp"
+        },
+        {
+          "label": "VIX",
+          "value": "23.3",
+          "change": "+7.4%"
+        },
+        {
+          "label": "WTI",
+          "value": "$81.3",
+          "change": "-2.3%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,806",
+          "change": "+0.6%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$47,600",
+          "change": "+2.5%"
+        }
+      ],
+      "data": [
+        {
+          "name": "NY Fed 1-yr inflation expectations (Nov)",
+          "actual": "3.5%",
+          "consensus": "3.9%",
+          "prior": "3.9%",
+          "read": "softer",
+          "reaction": "little; Fed hike odds held near 93%"
+        },
+        {
+          "name": "Consumer credit (Oct)",
+          "actual": "+$6.2B",
+          "consensus": "+$14.0B",
+          "prior": "+$26.1B",
+          "read": "softer",
+          "reaction": "none"
+        },
+        {
+          "name": "3-yr note auction",
+          "actual": "4.819%",
+          "consensus": "",
+          "prior": "4.627%",
+          "read": "weak demand",
+          "reaction": "10-yr flat at 5.01%"
+        }
+      ],
+      "drivers": [
+        "Chips and AI unwound again: Nvidia fell 5.8% (about 30% off in a month) after delaying its quarterly filing and a Citi target cut to $190; Micron dropped roughly 8-9% on a Bernstein downgrade; Sandisk -11%, Intel -5%, AMD -5%. Bloomberg Intelligence trimmed its data-center capex outlook, hitting CoreWeave, IREN and other neoclouds.",
+        "Tesla fell 10.4% after SpaceX merger talks ended, weighing on the whole mega-cap complex. Changed since morning: the deal was still framed as likely before the open.",
+        "Wednesday's Fed decision is the backdrop: futures price about 93% odds of a quarter-point hike despite Friday's payrolls miss (-6K vs +84K expected; unemployment 4.0%). Today's soft prints (NY Fed 1-yr inflation expectations 3.5% vs 3.9% prior; consumer credit +$6.2B vs +$14B est) did not change that.",
+        "Crypto stabilized after weekend fears that AI and quantum computing could undermine digital-asset security; bitcoin bounced from a sub-$41K weekend low and Coinbase rose 7%.",
+        "No reversal: indexes opened lower, bled through the session and closed near the lows."
+      ],
+      "sectors": {
+        "leaders": "Communication Services, Real Estate, Health Care (small gains)",
+        "laggards": "Industrials, Consumer Staples, Materials; semiconductors the worst group"
+      },
+      "afterHours": [
+        {
+          "ticker": "TOL",
+          "move": "n/a",
+          "why": "Toll Brothers due after the bell (est. EPS $4.86); results not posted as of 3:30 CT"
+        }
+      ],
+      "calendar": [
+        {
+          "time": "7:30 CT",
+          "item": "Oct trade balance",
+          "consensus": "-$119.3B (prior -$105.0B)"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Q3 nonfarm productivity / unit labor costs",
+          "consensus": "+4.5% / -1.6%"
+        },
+        {
+          "time": "5:00 CT",
+          "item": "NFIB small business optimism (Nov)",
+          "consensus": "98.5 (prior 97.8)"
+        },
+        {
+          "time": "12:00 CT",
+          "item": "10-year note auction",
+          "consensus": "prior 5.02%"
+        },
+        {
+          "time": "3:30 CT",
+          "item": "API crude inventories",
+          "consensus": "prior -1.2M bbl"
+        },
+        {
+          "time": "Overnight",
+          "item": "RBA rate decision; China Nov trade data",
+          "consensus": "RBA hold at 4.85%; China exports +30.5% y/y"
+        },
+        {
+          "time": "Pre-market",
+          "item": "Earnings: AutoZone, Casey's, Ollie's, Core & Main, Academy Sports, Thor, UNFI",
+          "consensus": "AZO EPS est. $35.11"
+        },
+        {
+          "time": "After close",
+          "item": "Earnings: Synopsys, Lululemon, GameStop, AeroVironment, Braze, SailPoint",
+          "consensus": "SNPS est. $4.12; LULU est. $1.01"
+        },
+        {
+          "time": "Wed/Thu",
+          "item": "Wed: Fed decision + Broadcom, Adobe. Thu: Nov CPI + Costco",
+          "consensus": "Fed: ~93% odds of a 25bp hike"
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "TSLA",
+          "move": "-10.4%",
+          "why": "SpaceX merger talks collapsed"
+        },
+        {
+          "ticker": "NVDA",
+          "move": "-5.8%",
+          "why": "Delayed 10-Q filing; Citi cut target to $190 on governance and export-restriction risk"
+        },
+        {
+          "ticker": "MU",
+          "move": "-8.5%",
+          "why": "Bernstein downgrade to Market Perform on possible weaker China cloud demand"
+        },
+        {
+          "ticker": "SNDK",
+          "move": "-11.3%",
+          "why": "Memory names sold off with Micron"
+        },
+        {
+          "ticker": "RBLX",
+          "move": "+4%",
+          "why": "BofA upgrade to Buy, target nearly doubled to $80"
+        },
+        {
+          "ticker": "COIN",
+          "move": "+7.3%",
+          "why": "Crypto rebound after weekend selloff"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+        },
+        {
+          "title": "Stock Market News for Dec 7, 2026 - Yahoo Finance / Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html"
+        },
+        {
+          "title": "The Fed's looming interest rate increase is the easy part - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+        },
+        {
+          "title": "Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters (via FMP)",
+          "url": "https://www.reuters.com/business/bond-investors-brace-fed-hike-some-wonder-if-its-warranted-2026-12-07/"
+        },
+        {
+          "title": "Week Ahead: Fed Decision And CPI Lead A Big Macro Week - Seeking Alpha (via FMP)",
+          "url": "https://seekingalpha.com/article/4975520-week-ahead-fed-decision-cpi-lead-big-macro-week"
+        },
+        {
+          "title": "Data Center Capex Growth Heads for Big Slowdown - Bloomberg (via FMP)",
+          "url": "https://www.youtube.com/watch?v=9LTb1BS2b8Q"
+        },
+        {
+          "title": "Why Nvidia's Drop is a Rare Gift for Patient Investors - Zacks, 12/07/2026",
+          "url": "https://www.zacks.com/commentary/3041303/why-nvidia's-drop-is-a-rare-gift-for-patient-investors?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Tesla Stock's Golden Cross Is Here - Zacks, 12/07/2026",
+          "url": "https://www.zacks.com/stock/news/3040813/tesla-stock's-golden-cross-is-here:-is-it-time-to-buy-or-wait?-?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "TSLA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/TSLA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MU - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MU?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Index, yield, gold, bitcoin, sector and stock prices - Financial Modeling Prep",
+          "url": "https://financialmodelingprep.com"
+        }
+      ],
+      "id": "2026-12-07-afternoon"
+    },
+    {
+      "date": "2026-12-07",
       "session": "morning",
       "generatedAt": "2026-12-07T14:15:00Z",
       "headline": "Risk-off in tech again: Nasdaq 100 futures down about 1.2% as Nvidia (-4%) and Tesla (-9%) sell off pre-market into a week with a near-certain Fed hike Wednesday and CPI Thursday; Dow futures flat as the rotation out of AI and semis continues.",
