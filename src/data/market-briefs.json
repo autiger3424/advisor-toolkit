@@ -3,6 +3,289 @@
   "briefs": [
     {
       "date": "2026-12-10",
+      "session": "afternoon",
+      "generatedAt": "2026-12-10T21:45:00Z",
+      "headline": "Stocks fell about 3% across the board, the worst day in months, as the Fed's hawkish quarter-point hike and two more penciled in for 2027 collided with fresh AI-financing worries after Nvidia-backed Nscale paused its $45B West Virginia data center; in-line CPI gave the Fed no reason to pause and January hike odds climbed.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,048",
+          "change": "-2.9%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "23,334",
+          "change": "-3.0%"
+        },
+        {
+          "label": "Dow",
+          "value": "49,149",
+          "change": "-3.1%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,653",
+          "change": "-3.0%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "4.92%",
+          "change": "-0.00"
+        },
+        {
+          "label": "VIX",
+          "value": "26.4",
+          "change": "+27%"
+        },
+        {
+          "label": "WTI",
+          "value": "~$81.50",
+          "change": "-1%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,715",
+          "change": "-2.3%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$47,300",
+          "change": "-6.3%"
+        }
+      ],
+      "data": [
+        {
+          "name": "CPI m/m (Nov)",
+          "actual": "-0.1%",
+          "consensus": "-0.1%",
+          "prior": "+0.4%",
+          "read": "in line; energy -4.6% did the work",
+          "reaction": "10-yr touched 4.99% then eased"
+        },
+        {
+          "name": "CPI y/y (Nov)",
+          "actual": "3.7%",
+          "consensus": "3.7%",
+          "prior": "3.7%",
+          "read": "sticky, well above 2% target",
+          "reaction": "Jan hike odds ~80%"
+        },
+        {
+          "name": "Core CPI m/m / y/y (Nov)",
+          "actual": "+0.2% / 2.9%",
+          "consensus": "+0.2% / 2.9%",
+          "prior": "+0.3% / 2.6%",
+          "read": "core y/y highest since May",
+          "reaction": "banks and rate-sensitives sold"
+        },
+        {
+          "name": "Initial claims (wk Dec 5)",
+          "actual": "193K",
+          "consensus": "191K",
+          "prior": "181K",
+          "read": "labor still firm",
+          "reaction": "no help for the pause case"
+        },
+        {
+          "name": "Continuing claims (wk Nov 28)",
+          "actual": "1.661M",
+          "consensus": "1.720M",
+          "prior": "1.712M",
+          "read": "lowest since 2023",
+          "reaction": ""
+        }
+      ],
+      "drivers": [
+        "Fed plus CPI: November CPI -0.1% m/m and 3.7% y/y, core +0.2% and 2.9%, all exactly in line, but read as sticky; CME pricing for a January hike moved to about 80% and Morgan Stanley and Barclays now see at least two 2027 hikes. Futures were down about 1% pre-market and the selling accelerated all day; the close was at the lows with roughly 97% of S&P names down.",
+        "AI build-out financing: Nscale paused its Anthropic-linked West Virginia campus awaiting financing and an Nvidia credit backstop. Caterpillar (-7%), CoreWeave, Nebius, GE Vernova and the semis sold off; the semiconductor index fell about 4%.",
+        "Nvidia's delayed 10-Q disclosed a grand-jury subpoena tied to Megaspeed chip diversion, possible material fines, and a first warning that data-center partners are struggling to secure financing, land and power. NVDA -5.5%.",
+        "Jobless claims stayed firm (initial 193K vs 191K est, continuing claims lowest since 2023). President Trump publicly criticized Fed Chair Warsh after the drop."
+      ],
+      "sectors": {
+        "leaders": "All 11 S&P sectors fell; least bad were consumer staples, energy and utilities",
+        "laggards": "Technology, real estate, materials"
+      },
+      "afterHours": [
+        {
+          "ticker": "COST",
+          "move": "n/a",
+          "why": "Fiscal Q1: sales $74.4B (+12.7%), comps +11% (+7.7% ex-gas/FX), membership fees $1.41B (+6.2%), EPS $5.66 incl. $0.26 tariff refund vs ~$4.93 expected; initial after-hours print not yet available at send time (-1.4% in the regular session)"
+        },
+        {
+          "ticker": "RH",
+          "move": "-2.5% to -7%",
+          "why": "Q3 EPS $1.71 vs $2.16 est on in-line $884M revenue; tariffs hit margin; Q4 guide 7-8% growth; was already -7% in the session"
+        }
+      ],
+      "calendar": [
+        {
+          "time": "8:40 CT",
+          "item": "Fed's Barkin and Goolsbee speak (first post-meeting commentary)",
+          "consensus": ""
+        },
+        {
+          "time": "1:00 CT",
+          "item": "Fed's Waller speaks",
+          "consensus": ""
+        },
+        {
+          "time": "1:15 CT",
+          "item": "Fed's Cook speaks",
+          "consensus": ""
+        },
+        {
+          "time": "All day",
+          "item": "No US data prints or notable large-cap earnings on the calendar; no 7:30 CT release",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "NVDA",
+          "move": "-5.5%",
+          "why": "10-Q subpoena and fines disclosure plus partner-financing warning; CEO Huang testified on Capitol Hill"
+        },
+        {
+          "ticker": "CAT",
+          "move": "-7%",
+          "why": "Nscale data-center pause; biggest Dow decliner"
+        },
+        {
+          "ticker": "CIEN",
+          "move": "-13%",
+          "why": "Q4 profit miss ($1.89 vs $2.08)"
+        },
+        {
+          "ticker": "AVGO",
+          "move": "+3%",
+          "why": "Raised FY27 AI chip outlook; nearly the only large tech gainer"
+        },
+        {
+          "ticker": "BIRK",
+          "move": "-23%",
+          "why": "Earnings disappointment"
+        },
+        {
+          "ticker": "VNDA",
+          "move": "+27%",
+          "why": "Rejected Bausch Health's $7/share bid"
+        },
+        {
+          "ticker": "INTC",
+          "move": "-7.4%",
+          "why": "Caught in the semiconductor rout (SOXL -15%)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Live updates - CNBC (page failed to load)",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "Stock futures slide as traders assess Fed's hawkish rate outlook - CNBC",
+          "url": "https://www.cnbc.com/video/2026/12/10/stock-futures-slide-as-traders-assess-feds-hawkish-rate-outlook.html"
+        },
+        {
+          "title": "U.S. budget deficit jumped in November - CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+        },
+        {
+          "title": "Stock Market Midday, Dec. 10 - The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+        },
+        {
+          "title": "Wall Street Tumbles Almost 3% as AI Fears Jolt Tech - GV Wire/Reuters",
+          "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+        },
+        {
+          "title": "Dow falls 1,324 points as AI buildout fears and inflation hit stocks - Quartz",
+          "url": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026"
+        },
+        {
+          "title": "CPI Matched Forecasts. The Dow Still Lost 1,200 Points - FinanceFeeds",
+          "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+        },
+        {
+          "title": "Stock Market Today Live, December 10, 2026 - StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+        },
+        {
+          "title": "Costco Reports First Quarter Fiscal Year 2027 Results - GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419636/0/en/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-operating-results.html"
+        },
+        {
+          "title": "Costco Q1 2027 earnings live updates - TheStreet",
+          "url": "https://www.thestreet.com/latest-news/costco-wholesale-corp-cost-q1-2027-earnings-call-stock-updates"
+        },
+        {
+          "title": "RH misses Q3 2026 EPS, stock dips - Investing.com",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-rh-misses-q3-2026-eps-stock-dips-93CH-4404812"
+        },
+        {
+          "title": "Nvidia discloses subpoena over Megaspeed - Fortune",
+          "url": "https://fortune.com/2026/12/10/nvidia-subpoena-megaspeed-one-customer-taiwan/"
+        },
+        {
+          "title": "Nscale pauses West Virginia data center, awaiting Nvidia credit backstop - Yahoo Finance",
+          "url": "https://finance.yahoo.com/video/nscale-pauses-west-virginia-data-center-awaiting-nvidia-credit-backstop-142945933.html"
+        },
+        {
+          "title": "WTI Crude Oil Slips to $81.40 - FinScans",
+          "url": "https://finscans.com/news/2026/12/10/wti-crude-oil-slips-to-8140-as-us-inventory-build-exceeds"
+        },
+        {
+          "title": "Crude Oil Prices Today - 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/"
+        },
+        {
+          "title": "Newsquawk Weekly Economic Release 7th-11th December 2026",
+          "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+        },
+        {
+          "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook - Fox Business (via FMP)",
+          "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+        },
+        {
+          "title": "Trump chastises Fed chair after interest rate hike - Fox Business (via FMP)",
+          "url": "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board"
+        },
+        {
+          "title": "Fed rate hikes are flattening the yield curve again - MarketWatch (via FMP)",
+          "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034"
+        },
+        {
+          "title": "Wall Street Fears Markets' Rally Will Be Collateral Damage in Fed Inflation Fight - WSJ (via FMP)",
+          "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
+        },
+        {
+          "title": "Pre-Markets Fall Heavily After Key Economic Data - Zacks, 12/10/2026",
+          "url": "https://www.zacks.com/stock/news/3043977/pre-markets-fall-heavily-after-key-economic-data?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Stock Market News for Dec 10, 2026 - Zacks, 12/10/2026",
+          "url": "https://www.zacks.com/stock/news/3043798/stock-market-news-for-dec-10,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "CAT - Zacks",
+          "url": "https://www.zacks.com/stock/quote/CAT?utm_source=zacks_mcp"
+        },
+        {
+          "title": "COST - Zacks",
+          "url": "https://www.zacks.com/stock/quote/COST?utm_source=zacks_mcp"
+        },
+        {
+          "title": "ADBE - Zacks",
+          "url": "https://www.zacks.com/stock/quote/ADBE?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-10-afternoon"
+    },
+    {
+      "date": "2026-12-10",
       "session": "morning",
       "generatedAt": "2026-12-10T13:58:29Z",
       "headline": "Futures lower (S&P -0.6%, Nasdaq -0.8%) the morning after the Fed's hike to 4.00-4.25% and its signal of two more hikes in 2027; November CPI landed in line with a slightly softer core, which eased pressure a little but did not change the hawkish picture, while an AI-financing scare (Nscale pausing a data center) weighs on the AI complex.",
