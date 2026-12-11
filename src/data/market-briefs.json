@@ -3,6 +3,221 @@
   "briefs": [
     {
       "date": "2026-12-11",
+      "session": "afternoon",
+      "generatedAt": "2026-12-11T21:28:25Z",
+      "headline": "Stocks ended mixed after a midday rally faded: a 6% oil plunge and a chip rebound lifted the Nasdaq, but the S&P 500 and Dow still logged their worst week since Nov 20.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,065.91",
+          "change": "+0.27%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "23,587.96",
+          "change": "+1.09%"
+        },
+        {
+          "label": "Dow",
+          "value": "48,993.88",
+          "change": "-0.31%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,646.16",
+          "change": "-0.26%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "4.88%",
+          "change": "-5 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "23.53",
+          "change": "-10.3%"
+        },
+        {
+          "label": "WTI",
+          "value": "$77.20",
+          "change": "-5.8%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,748",
+          "change": "+0.1%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$46,650",
+          "change": "-0.5%"
+        }
+      ],
+      "drivers": [
+        "Oil cratered (WTI -5.8% to $77.20, lowest since August) on Netanyahu's ouster and a House vote to curb U.S. involvement in the Iran war. Airlines ripped (UAL +11%, ALK +12%, AAL +9%); energy (XLE -4.8%) and Chevron (-5%) sank.",
+        "Chip and AI stocks bounced after Thursday's rout: Broadcom +8.7% on a 97% revenue jump, a $38.7B guide and a raised $125B FY27 AI-chip forecast; Micron +7%. The bounce faded into the close as AI-financing worries lingered (Texas delayed 18 data-center projects; Nscale paused a West Virginia site).",
+        "Fed stayed hawkish after this week's quarter-point hike: Waller said he supported it and the projections point to 2-3 more hikes in 2027; Cook called the financial system resilient. After the bell the NY Fed said it will restart T-bill purchases to grow the balance sheet. Yields still eased, 10-yr down 5 bp to 4.88%.",
+        "The S&P was up 1.1% at midday (7,125 high) and gave most of it back. Weekly: S&P -3.2%, Dow -3.0%, Nasdaq -2.5%. Government funding deadline is midnight tonight; no major U.S. data today."
+      ],
+      "sectors": {
+        "leaders": "Communication services, tech/semis, industrials (airlines)",
+        "laggards": "Energy, utilities, consumer staples"
+      },
+      "afterHours": [
+        {
+          "ticker": "RH",
+          "move": "-22.6%",
+          "why": "Q3 revenue grew 2.9%, short of the 5.5% guidance midpoint; company corrected its EBITDA margin outlook. Reported Thursday after the close."
+        },
+        {
+          "ticker": "COST",
+          "move": "Beat",
+          "why": "Quarterly beat on gas sales and emergency-supply purchases (reported Thursday after the close); trending on Zacks."
+        },
+        {
+          "ticker": "JOUT",
+          "move": "-27.8%",
+          "why": "Q4 net sales fell 23.5% to $103.9M and the operating loss widened."
+        }
+      ],
+      "calendar": [
+        {
+          "time": "4:00 CT",
+          "item": "Mon 12/14: OPEC monthly oil market report",
+          "consensus": "n/a"
+        },
+        {
+          "time": "10:30 CT",
+          "item": "Mon 12/14: 3-month and 6-month Treasury bill auctions",
+          "consensus": "3-mo est 4.21% (prev 4.26%)"
+        },
+        {
+          "time": "After close",
+          "item": "Mon 12/14: Oracle (ORCL) earnings",
+          "consensus": "EPS $1.89, revenue ~$21.3B"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Tue 12/15: PPI (Nov) and Empire State manufacturing",
+          "consensus": "PPI -0.1% m/m (prev +0.3%); core +0.2%; Empire 9.0"
+        },
+        {
+          "time": "6:00 CT",
+          "item": "Tue 12/15: Fed Gov. Bowman speaks; NY Fed's Williams at 12:15 CT",
+          "consensus": "n/a"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Wed 12/16: Retail sales (Nov)",
+          "consensus": "0.0% m/m (prev +0.2%); ex-autos -0.1%; control group +0.3%"
+        },
+        {
+          "time": "8:15 CT",
+          "item": "Wed 12/16: Industrial production (Nov); flash PMIs 8:45 CT; NAHB 9:00 CT",
+          "consensus": "IP +0.1% m/m; NAHB 28"
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "AVGO",
+          "move": "+8.7%",
+          "why": "Blowout quarter (revenue +97% to $35.4B), guide of ~$38.7B beat, FY27 AI-chip revenue forecast raised to $125B."
+        },
+        {
+          "ticker": "MU",
+          "move": "+7%",
+          "why": "Shipped a new memory chip for AI-powered autos; $35B buyback window reopens."
+        },
+        {
+          "ticker": "UAL",
+          "move": "+11%",
+          "why": "Airlines surged as oil fell nearly 6%; Alaska +12%, American +9%, Delta +8%."
+        },
+        {
+          "ticker": "RH",
+          "move": "-22.6%",
+          "why": "Q3 revenue short of guidance; EBITDA margin outlook corrected after a miscalculation."
+        },
+        {
+          "ticker": "GME",
+          "move": "-17.6%",
+          "why": "Filed to sell up to 600M new Class A shares through an at-the-market offering."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+        },
+        {
+          "title": "Stock Market Today: December 11, 2026 - TheStreet Pro",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-11"
+        },
+        {
+          "title": "Stock Market Today Live, December 11, 2026: Oil Prices Tumble - StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
+        },
+        {
+          "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7% - Motley Fool via Yahoo",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html"
+        },
+        {
+          "title": "Why Broadcom Stock Is Jumping Again - Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
+        },
+        {
+          "title": "Micron Stock Jumps Again. A $35 Billion Buyback Is Back in Play - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-jumps-again-35-172433479.html"
+        },
+        {
+          "title": "Fed's Waller says he supported quarter-point hike - Reuters (via FMP)",
+          "url": "https://www.reuters.com/markets/us/feds-waller-says-he-supported-quarter-point-hike-with-projections-sending-right-2026-12-11/"
+        },
+        {
+          "title": "NY Fed to restart reserve management purchases - Reuters (via FMP)",
+          "url": "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/"
+        },
+        {
+          "title": "Fed's Cook says financial system resilient amid volatility - Reuters (via FMP)",
+          "url": "https://www.reuters.com/business/feds-cook-says-financial-system-resilient-amid-volatility-2026-12-11/"
+        },
+        {
+          "title": "Someone is buying 'Armageddon' calls on VIX - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html"
+        },
+        {
+          "title": "U.S. naval blockade against Iran could trigger escalation - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+        },
+        {
+          "title": "Inflation, AI Concerns Dominate Fed-Heavy Week - Schaeffer's (via FMP)",
+          "url": "https://www.schaeffersresearch.com/content/news/2026/12/11/inflation-ai-concerns-dominate-fed-heavy-week"
+        },
+        {
+          "title": "Remaining Bullish on AI Stocks: NVDA, VRT, AVGO - Zacks, 12/11/2026",
+          "url": "https://www.zacks.com/commentary/3044320/remaining-bullish-on-ai-stocks:-nvda,-vrt,-avgo?utm_source=zacks_mcp"
+        },
+        {
+          "title": "RH Q3 Earnings: Key Metrics Versus Estimates - Zacks, 12/10/2026",
+          "url": "https://www.zacks.com/stock/news/3044301/rh-(rh)-q3-earnings:-taking-a-look-at-key-metrics-versus-estimates?utm_source=zacks_mcp"
+        },
+        {
+          "title": "AVGO - Zacks",
+          "url": "https://www.zacks.com/stock/quote/AVGO?utm_source=zacks_mcp"
+        },
+        {
+          "title": "RH - Zacks",
+          "url": "https://www.zacks.com/stock/quote/RH?utm_source=zacks_mcp"
+        },
+        {
+          "title": "COST - Zacks",
+          "url": "https://www.zacks.com/stock/quote/COST?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-11-afternoon"
+    },
+    {
+      "date": "2026-12-11",
       "session": "morning",
       "generatedAt": "2026-12-11T14:20:00Z",
       "headline": "Futures are trying to bounce (S&P +0.3%, Nasdaq 100 +0.5%) after Thursday's roughly 3% wipeout, with a 5% drop in oil doing the heavy lifting; the AI-financing scare and a hawkish Fed are still the story.",
