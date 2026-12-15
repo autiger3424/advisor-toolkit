@@ -3,6 +3,213 @@
   "briefs": [
     {
       "date": "2026-12-15",
+      "session": "afternoon",
+      "generatedAt": "2026-12-15T21:45:00Z",
+      "headline": "Stocks opened green and sold off into the close, with the Dow losing 786 points and turning negative for 2026, after a hot core PPI print and NY Fed's Williams saying more tightening is likely next year; Nvidia's slide to a 19-month low did the heavy lifting.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "6,893",
+          "change": "-1.3%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "23,106",
+          "change": "-0.9%"
+        },
+        {
+          "label": "Dow",
+          "value": "47,714",
+          "change": "-1.6%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,586",
+          "change": "-1.3%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "4.84%",
+          "change": "-2 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "25.3",
+          "change": "+2.8%"
+        },
+        {
+          "label": "WTI",
+          "value": "$75.93",
+          "change": "-2.1%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,728",
+          "change": "+1.0%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$45,265",
+          "change": "-1.0%"
+        }
+      ],
+      "drivers": [
+        "PPI ran hot under the hood: headline Nov PPI -0.1% m/m (est -0.2%) but core +0.4% m/m vs +0.2% expected (4.9% y/y), keeping a January hike on the table. Empire State manufacturing also surprised up at 15.9 vs 9.5.",
+        "NY Fed's Williams said some further tightening is likely in 2027 and inflation trends are not yet heading the right way; the dot plot already pencils in two 2027 hikes.",
+        "Nvidia fell 3.6% to $119, its lowest close since May 2025 and about 50% off the October peak, on the Huang reinstatement drama and congressional scrutiny of China chip sales. The Nasdaq-100 printed a death cross.",
+        "Risk mood soured broadly: Goldman raised 12-month recession odds to 20%, BofA's fund-manager survey shows 56% expect an AI giant to cut capex within six months, and G20 trade deals with Vietnam and India landed with unclear terms. The session reversed from a +0.5% open to close on the lows."
+      ],
+      "sectors": {
+        "leaders": "Real Estate, Utilities, Industrials",
+        "laggards": "Materials, Consumer Cyclical, Communication Services, Energy"
+      },
+      "afterHours": [
+        {
+          "ticker": "HEI",
+          "move": "pending",
+          "why": "HEICO due to report after the bell; no reaction yet."
+        },
+        {
+          "ticker": "NDSN",
+          "move": "pending",
+          "why": "Nordson due to report after the bell; no reaction yet."
+        },
+        {
+          "ticker": "NVDA",
+          "move": "+0.3%",
+          "why": "Flat after hours following its 3.6% regular-session drop to a 19-month low."
+        }
+      ],
+      "calendar": [
+        {
+          "time": "7:30 CT",
+          "item": "Nov Retail Sales",
+          "consensus": "0.0% m/m; ex-autos -0.1%; control group +0.4%"
+        },
+        {
+          "time": "8:15 CT",
+          "item": "Nov Industrial Production",
+          "consensus": "+0.1% m/m (prior -0.4%)"
+        },
+        {
+          "time": "8:45 CT",
+          "item": "S&P Global flash PMIs (Dec)",
+          "consensus": "Manufacturing 54.0; Services 54.4"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "NAHB Housing Market Index (Dec); Business Inventories (Oct)",
+          "consensus": "NAHB 26; inventories +0.7%"
+        },
+        {
+          "time": "9:30 CT",
+          "item": "EIA crude inventories",
+          "consensus": "+0.5M bbl"
+        },
+        {
+          "time": "All day",
+          "item": "G20 summit continues in Miami; no Fed speakers scheduled",
+          "consensus": ""
+        },
+        {
+          "time": "Earnings",
+          "item": "Lennar (LEN), Jabil (JBL), Toro (TTC), ABM (ABM), MillerKnoll (MLKN)",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "ORCL",
+          "move": "+9.9%",
+          "why": "FQ2 beat: cloud revenue +80%, OCI +146%, ~40% growth guided next quarter, and a path to positive free cash flow by H2 2028 calmed debt and capex fears."
+        },
+        {
+          "ticker": "NVDA",
+          "move": "-3.6%",
+          "why": "Lowest close since May 2025; Huang reinstatement drama and China chip-sale scrutiny; dragged the Dow and Nasdaq."
+        },
+        {
+          "ticker": "NET",
+          "move": "+9.5%",
+          "why": "Cloudflare signed a seven-year deal worth more than $8.6B with an unnamed AI lab."
+        },
+        {
+          "ticker": "ANT",
+          "move": "+4.9%",
+          "why": "Anthropic absorbed a 303M-share lockup thanks to Nasdaq-100 inclusion demand plus four new Buy initiations."
+        },
+        {
+          "ticker": "BA",
+          "move": "-5%",
+          "why": "CEO said 737 production still is not stable; stock now down about 30% year to date."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+        },
+        {
+          "title": "How major US stock indexes fared Tuesday 12/15/2026 (AP via Yahoo)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+        },
+        {
+          "title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's Surge",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html"
+        },
+        {
+          "title": "New York Fed President Williams points to more rate hikes, cites AI's impact (CNBC via FMP)",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+        },
+        {
+          "title": "Fed's Williams says 'some further tightening' of US monetary policy likely (Reuters via FMP)",
+          "url": "https://www.reuters.com/business/feds-williams-says-some-further-tightening-us-monetary-policy-likely-2026-12-15/"
+        },
+        {
+          "title": "Dow and Nasdaq turn negative for 2026 as sellers seize control (MarketWatch via FMP)",
+          "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05"
+        },
+        {
+          "title": "Nasdaq-100 forms 'death cross' (MarketWatch via FMP)",
+          "url": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68"
+        },
+        {
+          "title": "Producer price data adds to Wall Street's rate worries (Proactive via FMP)",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103610"
+        },
+        {
+          "title": "BA Stock Drops Over 5% After Boeing CEO Says 737 Production Is Still Not Stable (Stocktwits)",
+          "url": "https://stocktwits.com/news-articles/markets/equity/boeing-stock-drops-over-5-percent-after-ceo-says-737-production-is-still-not-stable-777x-deliveries-still-on-track-for-2027/cZtYt70RBPY"
+        },
+        {
+          "title": "Stock Market News for Dec 15, 2026 (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3045479/stock-market-news-for-dec-15,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Oracle EPS: Soaring Cloud Revenue and a Path to Positive FCF (Zacks)",
+          "url": "https://www.zacks.com/commentary/3045797/oracle-eps:-soaring-cloud-revenue-&-a-path-to-positive-fcf?utm_source=zacks_mcp"
+        },
+        {
+          "title": "AI Fear Peaks as CAPEX Continues to Surge (Zacks)",
+          "url": "https://www.zacks.com/commentary/3045916/ai-fear-peaks-as-capex-continues-to-surge?utm_source=zacks_mcp"
+        },
+        {
+          "title": "ORCL - Zacks",
+          "url": "https://www.zacks.com/stock/quote/ORCL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "BA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/BA?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-15-afternoon"
+    },
+    {
+      "date": "2026-12-15",
       "session": "morning",
       "generatedAt": "2026-12-15T13:59:04Z",
       "headline": "Futures modestly green after Monday's 1.2% S&P drop, with Oracle's beat steadying the AI trade; PPI was mixed (soft headline, hot core) and the dollar barely moved on it.",
