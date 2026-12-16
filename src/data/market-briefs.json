@@ -3,6 +3,264 @@
   "briefs": [
     {
       "date": "2026-12-16",
+      "session": "afternoon",
+      "generatedAt": "2026-12-16T21:55:00Z",
+      "headline": "Stocks snapped their slide, with all three indexes closing higher for the first time in nearly two weeks as chips rebounded after Beijing said Trump told Xi the U.S. would export more chips to China; the Dow ended a 5-day losing streak but is still negative for 2026.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "6,973",
+          "change": "+1.1%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "23,448",
+          "change": "+1.5%"
+        },
+        {
+          "label": "Dow",
+          "value": "47,916",
+          "change": "+0.4%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,607",
+          "change": "+0.8%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "4.90%",
+          "change": "+6 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "23.7",
+          "change": "-6.8%"
+        },
+        {
+          "label": "WTI",
+          "value": "$78.9",
+          "change": "+3.7%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,675",
+          "change": "-1.7%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$43,900",
+          "change": "-0.7%"
+        }
+      ],
+      "data": [
+        {
+          "name": "Retail sales (Nov)",
+          "actual": "0.0%",
+          "consensus": "-0.1%",
+          "prior": "+0.3%",
+          "read": "in line; control group +0.7% vs +0.4% est",
+          "reaction": "consumer still fine"
+        },
+        {
+          "name": "S&P Global mfg PMI (Dec flash)",
+          "actual": "52.2",
+          "consensus": "54.0",
+          "prior": "53.8",
+          "read": "softer",
+          "reaction": "activity cooling"
+        },
+        {
+          "name": "S&P Global services PMI (Dec flash)",
+          "actual": "51.7",
+          "consensus": "54.5",
+          "prior": "53.8",
+          "read": "softer",
+          "reaction": "activity cooling"
+        },
+        {
+          "name": "Industrial production (Nov)",
+          "actual": "-0.1%",
+          "consensus": "+0.1%",
+          "prior": "-0.4%",
+          "read": "softer",
+          "reaction": "muted"
+        },
+        {
+          "name": "NAHB builder index (Dec)",
+          "actual": "24",
+          "consensus": "26",
+          "prior": "25",
+          "read": "lowest since 2011",
+          "reaction": "homebuilders weak into Lennar"
+        }
+      ],
+      "drivers": [
+        "Chip-export thaw: Chinese state media said both sides agreed to cooperate in the chip sector after the Trump-Xi dinner; no details from the White House yet, and Commerce Sec. Lutnick testifies on export controls tomorrow. AMD +9%, MU +8%, QCOM +8%, INTC +4.5%, NVDA +3.4% (still about 50% off its October peak).",
+        "Data was mixed: November retail sales flat (est. -0.1%) but the control group rose 0.7% vs 0.4% est., so the consumer is fine. Activity readings were soft: flash manufacturing PMI 52.2 (est. 54.0), services 51.7 (est. 54.5), industrial production -0.1%, NAHB builder index 24, the lowest since 2011.",
+        "Rates remain the headwind: the 10-yr pushed to 4.90% after last week's 25 bp hike and a dot plot pointing to two more hikes in 2027; Gov. Bowman argued the dovish side today. Credit spreads are widening and the bank ETF KBE fell for a record 12th straight session, now in a bear market. The dollar index hit 106.4, its highest since March 2025.",
+        "Pfizer fell 4% on a 2027 warning and weighed on pharma early; Jabil's blowout quarter reinforced the AI-hardware bid."
+      ],
+      "sectors": {
+        "leaders": "Chips and AI infrastructure by market cap; on the equal-weight snapshot Real Estate, Health Care, Utilities",
+        "laggards": "Industrials, Consumer Discretionary; Energy flat despite oil's jump"
+      },
+      "afterHours": [
+        {
+          "ticker": "LEN",
+          "move": "-0.7%",
+          "why": "Reports after the bell; release not yet in sources. Closed -2.2% and little changed in thin early after-hours trade; options priced about a 5% move."
+        }
+      ],
+      "calendar": [
+        {
+          "time": "6:00 CT",
+          "item": "Bank of England rate decision",
+          "consensus": ""
+        },
+        {
+          "time": "7:15 CT",
+          "item": "ECB rate decision",
+          "consensus": ""
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Initial jobless claims",
+          "consensus": "194K (prior 193K)"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Housing starts / building permits (Nov)",
+          "consensus": "1.255M / 1.315M"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Philly Fed index (Dec)",
+          "consensus": "12 (prior 6.3)"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Import prices (Nov)",
+          "consensus": "-0.4% m/m"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "Pending home sales (Nov)",
+          "consensus": "+0.3% m/m"
+        },
+        {
+          "time": "TBD",
+          "item": "Commerce Sec. Lutnick testifies on chip export controls",
+          "consensus": ""
+        },
+        {
+          "time": "Pre-mkt",
+          "item": "Earnings: Accenture, Cintas, General Mills, CarMax, FactSet",
+          "consensus": "ACN EPS $3.94"
+        },
+        {
+          "time": "After close",
+          "item": "Earnings: Micron (the week's main chip event), Nike",
+          "consensus": "MU EPS ~$38.50 on ~$62B revenue; NKE EPS $0.39"
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "AMD",
+          "move": "+9%",
+          "why": "Biggest beneficiary of the China chip-export headline."
+        },
+        {
+          "ticker": "MU",
+          "move": "+8%",
+          "why": "Apple announced an $8.5B U.S. memory-chip deal with Micron, plus export hopes, one day before it reports."
+        },
+        {
+          "ticker": "JBL",
+          "move": "+21%",
+          "why": "Fiscal Q1 EPS $4.96 vs $4.05 est., revenue $12.5B vs $11.0B on AI and data-center demand."
+        },
+        {
+          "ticker": "CRWV",
+          "move": "+14%",
+          "why": "AI-infrastructure names bounced with the chip complex; SanDisk +12%."
+        },
+        {
+          "ticker": "PFE",
+          "move": "-4%",
+          "why": "Warned on 2027, dragging health-care peers early."
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. Stock Market Closes Higher for the First Time in Nearly Two Weeks - TipRanks",
+          "url": "https://www.tipranks.com/news/u-s-stock-market-closes-higher-for-the-first-time-in-nearly-two-weeks"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+        },
+        {
+          "title": "Yahoo Finance premarket live blog, Dec 16",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+        },
+        {
+          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to cooperate in chip sector - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html"
+        },
+        {
+          "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "Tech Stocks Bounce Back - WSJ (via FMP)",
+          "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0"
+        },
+        {
+          "title": "The Fed's Biggest Dove Makes Her Case: This Is Not a Healthy Economy - Barron's (via FMP)",
+          "url": "https://www.barrons.com/articles/fed-interest-rates-inflation-economy-bowman-0e6a6fcd"
+        },
+        {
+          "title": "Bond-market warnings about an economic slowdown are growing louder by the day - MarketWatch (via FMP)",
+          "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959"
+        },
+        {
+          "title": "The Santa Claus rally looks in doubt. Here's how to hedge - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html"
+        },
+        {
+          "title": "No China Truce Extension at G20 Summit - Barron's (via FMP)",
+          "url": "https://www.barrons.com/articles/united-states-china-trade-india-vietnam-27018257"
+        },
+        {
+          "title": "Micron Stock at a Crossroads - Zacks, 12/16/2026",
+          "url": "https://www.zacks.com/stock/news/3046591/micron-stock-at-a-crossroads:-massive-rally-or-brutal-sell-off-ahead?-?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Stock Market News for Dec 15, 2026 - Zacks",
+          "url": "https://www.zacks.com/stock/news/3045479/stock-market-news-for-dec-15,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MU - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MU?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "JPM - Zacks",
+          "url": "https://www.zacks.com/stock/quote/JPM?utm_source=zacks_mcp"
+        },
+        {
+          "title": "RTX - Zacks",
+          "url": "https://www.zacks.com/stock/quote/RTX?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-16-afternoon"
+    },
+    {
+      "date": "2026-12-16",
       "session": "morning",
       "generatedAt": "2026-12-16T14:05:00Z",
       "headline": "Futures bounce after Tuesday's rout erased the Dow's and Nasdaq's 2026 gains, with chips leading the rebound and a flat November retail sales headline masking a strong +0.7% control group.",
