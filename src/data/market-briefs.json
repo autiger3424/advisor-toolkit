@@ -3,6 +3,264 @@
   "briefs": [
     {
       "date": "2026-12-17",
+      "session": "afternoon",
+      "generatedAt": "2026-12-17T21:45:00Z",
+      "headline": "Stocks ripped higher from the open and closed at the highs, Nasdaq +4.2% and S&P 500 +3.2%, as Nvidia jumped about 12% after Lutnick's Senate chip-export testimony and reports of a roughly $17B Anthropic chip order revived the AI trade.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,194",
+          "change": "+3.2%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,425",
+          "change": "+4.2%"
+        },
+        {
+          "label": "Dow",
+          "value": "48,974",
+          "change": "+2.2%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,668",
+          "change": "+2.3%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "4.99%",
+          "change": "+9 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "20.3",
+          "change": "-14.8%"
+        },
+        {
+          "label": "WTI",
+          "value": "$80.65",
+          "change": "+3.5%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,720",
+          "change": "+2.2%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$45,900",
+          "change": "+4.3%"
+        }
+      ],
+      "data": [
+        {
+          "name": "Initial jobless claims",
+          "actual": "181K",
+          "consensus": "194K",
+          "prior": "195K",
+          "read": "firmer",
+          "reaction": "little; rally was chip-led"
+        },
+        {
+          "name": "Housing starts (Nov)",
+          "actual": "1.191M",
+          "consensus": "1.255M",
+          "prior": "1.282M",
+          "read": "weaker",
+          "reaction": "ignored"
+        },
+        {
+          "name": "Building permits (Nov)",
+          "actual": "1.191M",
+          "consensus": "1.315M",
+          "prior": "1.297M",
+          "read": "weaker",
+          "reaction": "ignored"
+        },
+        {
+          "name": "Philly Fed (Dec)",
+          "actual": "2.3",
+          "consensus": "12.0",
+          "prior": "6.3",
+          "read": "weaker",
+          "reaction": "ignored"
+        },
+        {
+          "name": "Pending home sales MoM (Nov)",
+          "actual": "-0.6%",
+          "consensus": "+0.3%",
+          "prior": "-4.5%",
+          "read": "weaker",
+          "reaction": "ignored"
+        }
+      ],
+      "drivers": [
+        "Chips and AI rebound: NVDA +11.8% to $137.77 as investors read Commerce Secretary Lutnick's Senate testimony as easing pressure on Nvidia, with reports Anthropic is in talks to buy about $17B of Nvidia chips; AMD +11.6%, INTC +9.2%. The S&P had been close to erasing its 2026 gain after weeks of AI, Huang and Fed-hike selling, so positioning was light.",
+        "Data was mixed and not the driver: initial claims 181K vs about 194K expected (strong labor), while housing starts, permits, Philly Fed and pending home sales all missed.",
+        "Rates kept rising: the 10-year pushed to about 5% (+9 bp); the ECB hiked 25 bp to 2.75% and raised its 2027 inflation forecast; Trump said he is disappointed so far with Fed Chair Warsh. Yields up with stocks up reads as risk-on and short-covering, not a rates-relief rally.",
+        "Oil +3.5% on renewed Middle East tanker attacks, lifting energy. Friday's record roughly $9T triple witching expiry is being flagged as possible year-end fuel. No reversal today: the S&P's open was its low."
+      ],
+      "sectors": {
+        "leaders": "Technology, Utilities, Communication Services, Industrials (all 11 sectors up)",
+        "laggards": "Health Care, Materials, Real Estate (still positive)"
+      },
+      "afterHours": [
+        {
+          "ticker": "MU",
+          "move": "-4% to -5% AH",
+          "why": "Beat (EPS $39.93 vs ~$38.50, revenue $63.6B vs ~$62.3B), guided Q2 above consensus at $68B / $43.50 and added a $36B buyback, but shares slipped after a +7.6% session and a 70%+ run off the November low."
+        },
+        {
+          "ticker": "NKE",
+          "move": "pending",
+          "why": "Slight miss: EPS $0.37 vs ~$0.39, revenue $11.02B vs $11.11B; after-hours reaction not yet in the price feed."
+        },
+        {
+          "ticker": "ACN",
+          "move": "reported pre-open",
+          "why": "EPS $4.06 vs $3.94 expected; revenue $19.4B vs $19.3B."
+        },
+        {
+          "ticker": "KMX",
+          "move": "reported pre-open",
+          "why": "EPS $0.76 vs $0.42 expected on roughly in-line revenue."
+        },
+        {
+          "ticker": "GIS",
+          "move": "reported pre-open",
+          "why": "EPS $1.06 vs $0.94 expected; revenue $4.66B slightly light of $4.71B."
+        }
+      ],
+      "calendar": [
+        {
+          "time": "7:30 CT",
+          "item": "Q3 current account",
+          "consensus": "-$325B (low market impact)"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "Leading Index (Nov)",
+          "consensus": "-0.1% MoM"
+        },
+        {
+          "time": "overnight",
+          "item": "Bank of Japan rate decision",
+          "consensus": "hike to a 31-year high expected"
+        },
+        {
+          "time": "all day",
+          "item": "Triple witching options expiry",
+          "consensus": "record ~$9T notional"
+        },
+        {
+          "time": "pre-open",
+          "item": "Earnings: CCL, DRI, WGO",
+          "consensus": ""
+        },
+        {
+          "time": "--",
+          "item": "Fed speakers",
+          "consensus": "none found on the calendar"
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "NVDA",
+          "move": "+11.8%",
+          "why": "Lutnick testimony seen as easing chip-export pressure; reports of Anthropic chip-purchase talks."
+        },
+        {
+          "ticker": "WOLF",
+          "move": "+36.7%",
+          "why": "Micron partnership tied to Micron's $25B New York packaging plant."
+        },
+        {
+          "ticker": "MRNA",
+          "move": "surged",
+          "why": "Early bladder-cancer vaccine data; up as much as 40% premarket."
+        },
+        {
+          "ticker": "HOOD",
+          "move": "~+10%",
+          "why": "Applied for a national trust bank charter."
+        },
+        {
+          "ticker": "INTC",
+          "move": "+9.2%",
+          "why": "Rode the semiconductor rebound."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        },
+        {
+          "title": "Why Micron stock tumbled after hours despite strong earnings (TipRanks)",
+          "url": "https://www.tipranks.com/news/why-micron-stock-suddenly-tumbled-after-hours-and-what-wall-street-sees-next"
+        },
+        {
+          "title": "Micron revenue jumps to $63.6bn, shares dip after hours (AskTraders)",
+          "url": "https://www.asktraders.com/analysis/micron-revenue-jumps-to-63-6bn-shares-dip-after-hours/"
+        },
+        {
+          "title": "Tech Stocks Surge (WSJ via FMP)",
+          "url": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9"
+        },
+        {
+          "title": "Stocks Rally After Weeks of Steep Losses (NYT via FMP)",
+          "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html"
+        },
+        {
+          "title": "Bank of Japan to raise rates to 31-year high (Reuters via FMP)",
+          "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/"
+        },
+        {
+          "title": "Trump disappointed so far with Fed's Warsh (Reuters via FMP)",
+          "url": "https://www.reuters.com/markets/commodities/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-2026-12-17/"
+        },
+        {
+          "title": "How Friday's record $9 trillion triple witching could clear a path for a year-end rally (MarketWatch via FMP)",
+          "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae"
+        },
+        {
+          "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling (CNBC)",
+          "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html"
+        },
+        {
+          "title": "Stocks making the biggest moves Thursday (CNBC)",
+          "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "title": "Chip Policy Shifts & Huang Support Lift AI Trade (Zacks, 12/17/2026)",
+          "url": "https://www.zacks.com/commentary/3047320/chip-policy-shifts-&-huang-support-lift-ai-trade?utm_source=zacks_mcp"
+        },
+        {
+          "title": "6 S&P 500 Stocks That Helped SPY ETF Stay Afloat in 2026 (Zacks, 12/17/2026)",
+          "url": "https://www.zacks.com/stock/news/3046882/6-s&p-500-stocks-that-helped-spy-etf-stay-afloat-in-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Stock Market News for Dec 17, 2026 (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3046878/stock-market-news-for-dec-17,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MU - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MU?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NKE - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NKE?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-17-afternoon"
+    },
+    {
+      "date": "2026-12-17",
       "session": "morning",
       "generatedAt": "2026-12-17T13:54:00Z",
       "headline": "Futures solidly higher for a second day, led by chips (Nasdaq 100 fut ~+1.8%) on hopes of looser US chip exports to China, with Micron's report tonight the real test; 7:30 data was mixed as jobless claims hit a 57-year low while housing starts, permits and the Philly Fed were soft and import prices ran hot; the ECB hiked and the BoE surprised with a hold.",
