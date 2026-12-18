@@ -3,6 +3,268 @@
   "briefs": [
     {
       "date": "2026-12-18",
+      "session": "afternoon",
+      "generatedAt": "2026-12-18T21:45:00Z",
+      "headline": "Stocks closed higher for a third straight day in the broadest rally of the year, shrugging off Micron's soft outlook as dip-buyers kept lifting an oversold market; the Nasdaq led and the S&P 500 and Dow logged their first up week in three.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,301.33",
+          "change": "+1.46%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,888.18",
+          "change": "+1.92%"
+        },
+        {
+          "label": "Dow",
+          "value": "49,574.63",
+          "change": "+1.23%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "~2,700 (midday)",
+          "change": "+1.2%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "4.98%",
+          "change": "-1 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "~19",
+          "change": "-7%"
+        },
+        {
+          "label": "WTI",
+          "value": "$81.25",
+          "change": "-0.3%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,659",
+          "change": "-0.9%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$45,600",
+          "change": "-0.7%"
+        }
+      ],
+      "data": [
+        {
+          "name": "UMich sentiment (Dec final)",
+          "actual": "56.4",
+          "consensus": "55.8",
+          "prior": "51.5",
+          "read": "10-month high",
+          "reaction": "supported the bid"
+        },
+        {
+          "name": "UMich 1-yr inflation expectations",
+          "actual": "3.5%",
+          "consensus": "3.5%",
+          "prior": "3.7%",
+          "read": "easing",
+          "reaction": "yields -1bp"
+        },
+        {
+          "name": "Leading Index (Nov)",
+          "actual": "-0.5%",
+          "consensus": "-0.1%",
+          "prior": "-0.2%",
+          "read": "softer",
+          "reaction": "ignored"
+        },
+        {
+          "name": "Current account (Q3)",
+          "actual": "-$361B",
+          "consensus": "-$325B",
+          "prior": "-$260B",
+          "read": "wider",
+          "reaction": "ignored"
+        }
+      ],
+      "drivers": [
+        "Rebound momentum rather than news: 440-plus S&P names rose and all 11 sectors finished green. Strategists cited oversold conditions and fading tax-loss selling; record triple-witching expiration (roughly $7.6 to 8.3 trillion notional) added volume without derailing the move.",
+        "Micron fell 6.2% after record quarterly revenue of $63.6B but a roughly $68B guide that trailed hopes above $70B, plus warnings on export controls, China and data-center rules. The SOX slipped only 0.2% after a 15% two-day surge and Nvidia reversed an early loss to close up about 2.5%.",
+        "Consumer sentiment beat: UMich final December 56.4 vs 55.8 expected and 51.5 prior, a 10-month high, with 1-year inflation expectations easing to 3.5%. The Leading Index (-0.5%) and a wider Q3 current-account gap were softer but ignored.",
+        "Fed still hawkish: NY Fed's Williams said shifting inflation drivers justify tighter policy and futures still price further hikes in 2027; the 10-year held near 5% at 4.98%. Unchanged from the morning narrative."
+      ],
+      "sectors": {
+        "leaders": "Consumer discretionary, Technology, Utilities, Energy",
+        "laggards": "Health care (flat), Real estate, Materials"
+      },
+      "afterHours": [
+        {
+          "ticker": "NKE",
+          "move": "-6.6%",
+          "why": "Reported Thursday evening: revenue down 11%, Greater China sales down 29%; FY outlook reaffirmed for a high-single-digit decline"
+        },
+        {
+          "ticker": "CCL",
+          "move": "+6.5%",
+          "why": "Q4 beat, record 2027 and 2028 bookings, quarterly dividend raised 33%"
+        },
+        {
+          "ticker": "DRI",
+          "move": "modest gain",
+          "why": "Darden nudged up the low end of its full-year EPS guidance"
+        },
+        {
+          "ticker": "WGO",
+          "move": "lower",
+          "why": "Winnebago missed, EPS $0.22 vs $0.33 expected"
+        }
+      ],
+      "calendar": [
+        {
+          "time": "7:30 CT",
+          "item": "Mon: Chicago Fed National Activity Index (Nov)",
+          "consensus": "0.2 (prior -0.06)"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "Tue: Conference Board consumer confidence (Dec)",
+          "consensus": "prior 103.3"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Wed: Q3 GDP final, Nov PCE and core PCE, durable goods, personal income and spending",
+          "consensus": "GDP 4.3%; core PCE prior +0.3% m/m, 3.3% y/y"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "Wed: New home sales (Nov)",
+          "consensus": "prior 701K"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Thu: Initial jobless claims; early market close",
+          "consensus": "prior 181K"
+        },
+        {
+          "time": "All day",
+          "item": "Fri: Markets closed for Christmas",
+          "consensus": ""
+        },
+        {
+          "time": "Mon",
+          "item": "Earnings: no large caps (Driven Brands, Ennis)",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "ANT",
+          "move": "+12.8%",
+          "why": "Anthropic surged ahead of its Nasdaq-100 entry; leveraged ANT ETFs topped the gainer lists"
+        },
+        {
+          "ticker": "MU",
+          "move": "-6.2%",
+          "why": "Record revenue but guidance short of whisper numbers; flagged export-control and China headwinds"
+        },
+        {
+          "ticker": "NKE",
+          "move": "-6.6%",
+          "why": "Revenue miss, Greater China sales down 29%"
+        },
+        {
+          "ticker": "CCL",
+          "move": "+6.5%",
+          "why": "Earnings beat, record bookings, dividend raised 33%"
+        },
+        {
+          "ticker": "BB",
+          "move": "+8.6%",
+          "why": "BlackBerry jumped after results, up as much as 14% midday"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Equities climb in broad rally but Micron warning weighs on semis - Reuters via KFGO",
+          "url": "https://kfgo.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis"
+        },
+        {
+          "title": "Stocks Rise With S&P 500 on Broadest Rally of 2026: Markets Wrap - Bloomberg via Swissinfo",
+          "url": "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074"
+        },
+        {
+          "title": "Dow Gains 601 Points as Wall Street Erases Weekly Losses - JBizNews",
+          "url": "https://jbiznews.com/dow-gains-601-points-as-wall-street-erases-weekly-losses/"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+        },
+        {
+          "title": "Nasdaq gains 1.9% for a 5.5% week as Anthropic jumps 13% before index entry - MLQ.ai",
+          "url": "https://mlq.ai/news/nasdaq-gains-19-for-a-55-week-as-anthropic-jumps-13-before-index-entry/"
+        },
+        {
+          "title": "Russell 2000 Gains 1.23% at 2,700.80 as Rally Holds - ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-gains-1-23-prozent-at-2-700-80-as-rally-holds/70687225"
+        },
+        {
+          "title": "VIX Today: What Wall Street's Fear Gauge Is Telling Investors - 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/18/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell-2/"
+        },
+        {
+          "title": "Stock Market Midday, Dec. 18: BlackBerry Soars 14% - The Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14"
+        },
+        {
+          "title": "Economic Calendar, week of Dec 21 - Finviz",
+          "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-21"
+        },
+        {
+          "title": "RTX awards subcontract to GM for Tomahawk missile components - Reuters (via FMP)",
+          "url": "https://www.reuters.com/business/autos-transportation/rtx-awards-subcontract-gm-tomahawk-missile-components-2026-12-18/"
+        },
+        {
+          "title": "CBO raises 2027 US growth forecast to 2.2% - StockAnalysis (via FMP)",
+          "url": "https://stockanalysis.com/news/cbo-raises-us-growth-forecast-december-2026/"
+        },
+        {
+          "title": "Stock Market News for Dec 18, 2026 - Zacks",
+          "url": "https://www.zacks.com/stock/news/3047739/-stock-market-news-for-dec-18,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs - Zacks",
+          "url": "https://www.zacks.com/stock/news/3048074/nike-q2-earnings-beat-estimates,-sales-decline-11,-china-weighs?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Carnival Q4 Earnings Beat Estimates on Demand and Cost Control - Zacks",
+          "url": "https://www.zacks.com/stock/news/3047947/carnival-q4-earnings-beat-estimates-on-demand-and-cost-control?utm_source=zacks_mcp"
+        },
+        {
+          "title": "High-Growth AI Stock MU Poised for an Early Santa Claus Rally - Zacks",
+          "url": "https://www.zacks.com/stock/news/3048114/high-growth-ai-stock-mu-poised-for-an-early-santa-claus-rally-?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MU - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MU?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NKE - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NKE?utm_source=zacks_mcp"
+        },
+        {
+          "title": "CCL - Zacks",
+          "url": "https://www.zacks.com/stock/quote/CCL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "ANT - Zacks",
+          "url": "https://www.zacks.com/stock/quote/ANT?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-18-afternoon"
+    },
+    {
+      "date": "2026-12-18",
       "session": "morning",
       "generatedAt": "2026-12-18T13:59:38Z",
       "headline": "Futures give back a slice of Thursday's monster rally (S&P fut -0.4%, Nasdaq 100 fut -0.6%) as Micron's good-but-not-good-enough guide cools the chip trade, with triple-witching expiry adding noise into the close.",
