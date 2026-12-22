@@ -3,6 +3,207 @@
   "briefs": [
     {
       "date": "2026-12-22",
+      "session": "afternoon",
+      "generatedAt": "2026-12-22T21:35:00Z",
+      "headline": "Stocks snapped a four-day win streak as Congress's China chip-export bill hammered semiconductors; the Nasdaq fell 1.1% while the Dow finished flat, with losses pared into the close.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,316.91",
+          "change": "-0.44%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,745.98",
+          "change": "-1.08%"
+        },
+        {
+          "label": "Dow",
+          "value": "49,781.23",
+          "change": "-0.04%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,676.87",
+          "change": "-0.70%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.02%",
+          "change": "+0 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "17.34",
+          "change": "+2.0%"
+        },
+        {
+          "label": "WTI",
+          "value": "$84.3",
+          "change": "+3.3%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,616",
+          "change": "-0.6%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$47,700",
+          "change": "+6.0%"
+        }
+      ],
+      "drivers": [
+        "Chip export bill: the House passed the Export Controls Modernization Act 331-0 after the Senate cleared it over the weekend; it now awaits the President's signature. It would effectively bar the most advanced AI chips and add controls on chipmaking equipment going to China. SOXX fell 4.7%; China, Japan and the Netherlands objected and ASML warned it could worsen shortages.",
+        "Nvidia pile-on: S&P Global cut NVDA's credit rating one notch to AA- with a negative outlook amid export-violation probes, and the NYT reported Nvidia chips were found in Iranian drones used against US forces.",
+        "Consumer confidence plunged: the Conference Board's December index came in at 92.2 vs 101.6 expected, with November revised down to 102.4; the Board cited higher interest rates. Richmond Fed manufacturing was 4, in line.",
+        "Oil up on Hormuz: more ship attacks in the Strait pushed crude about 3% higher; energy was the day's best sector, and the Fed is still expected to hike at least twice in 2027."
+      ],
+      "sectors": {
+        "leaders": "Energy, Utilities, Consumer Discretionary",
+        "laggards": "Technology (semis and equipment), Industrials, Health Care"
+      },
+      "afterHours": [
+        {
+          "ticker": "KBH",
+          "move": "n/a (closed +2.6% ahead of report)",
+          "why": "Q4 EPS $1.07 vs $1.21 est., revenue $1.54B vs $1.56B est., both down year over year; after-hours print not yet available."
+        }
+      ],
+      "calendar": [
+        {
+          "time": "7:30 CT",
+          "item": "Nov PCE price index (headline and core), personal income and spending",
+          "consensus": "Headline 0.0-0.1% m/m, 3.7% y/y; core +0.2% m/m, 3.3% y/y; income +0.3%; spending +0.3%"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Nov durable goods orders",
+          "consensus": "-0.5% m/m; ex-transport +0.4%"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Q3 GDP, third estimate",
+          "consensus": "Real consumer spending 4.2%"
+        },
+        {
+          "time": "9:00 CT",
+          "item": "Nov new home sales",
+          "consensus": "660K vs 701K prior"
+        },
+        {
+          "time": "9:30 CT",
+          "item": "EIA crude inventories",
+          "consensus": "Prior -2.1M bbl"
+        },
+        {
+          "time": "All day",
+          "item": "No Fed speakers or notable large-cap earnings; Thursday is a half day (close 12:00 CT), Friday closed",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "NVDA",
+          "move": "-4.6%",
+          "why": "Chip-export bill plus S&P credit downgrade to AA-; most-active stock of the day."
+        },
+        {
+          "ticker": "MRVL",
+          "move": "about -8%",
+          "why": "Semis and chip-equipment names seen as most exposed to China revenue; CDNS about -13%, COHR about -14%, LRCX and AMAT about -6%."
+        },
+        {
+          "ticker": "MP",
+          "move": "+16%",
+          "why": "Rare-earth names rallied as a hedge against Chinese retaliation; USA Rare Earth +7%."
+        },
+        {
+          "ticker": "GILD",
+          "move": "about +4%",
+          "why": "FDA accelerated approval for its multiple-myeloma cell therapy."
+        },
+        {
+          "ticker": "FLO",
+          "move": "+17%",
+          "why": "Activist Hestia Capital pushed for new independent directors."
+        },
+        {
+          "ticker": "FMC",
+          "move": "-11%",
+          "why": "Suspended its dividend and withdrew free cash flow guidance."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock Market Today Live, Dec 22, 2026 - StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+        },
+        {
+          "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% - The Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street"
+        },
+        {
+          "title": "Drops for Nvidia, other chip stocks threaten Wall Street's 4-day winning streak - AP via Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261223/drops-for-nvidia-other-chip-stocks-threaten-wall-streets-4-day-winning-streak"
+        },
+        {
+          "title": "Wall Street falls as chip export curbs jolt AI trade - Reuters via Marianas Variety",
+          "url": "https://www.mvariety.com/business/business_news/wall-street-falls-as-chip-export-curbs-jolt-ai-trade/article_89b25e76-2575-467c-b311-54d761adf623.html"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+        },
+        {
+          "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation - NYT (via FMP)",
+          "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+        },
+        {
+          "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces - NYT (via FMP)",
+          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+        },
+        {
+          "title": "U.S. Friends and Foes Align in Opposing Chip-Export Laws - WSJ (via FMP)",
+          "url": "https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6"
+        },
+        {
+          "title": "U.S. Consumer Confidence Reverses from November Recovery - WSJ (via FMP)",
+          "url": "https://www.wsj.com/economy/central-banking/u-s-consumer-confidence-reverses-from-november-recovery-c83d2dff"
+        },
+        {
+          "title": "The PCE Report Could Give Markets A Big Surprise - Seeking Alpha (via FMP)",
+          "url": "https://seekingalpha.com/article/4979744-the-pce-report-could-give-markets-a-big-surprise"
+        },
+        {
+          "title": "Op-ed: The part of the chip export controls bill most likely to trigger Chinese retaliation - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
+        },
+        {
+          "title": "KB Home to Post Q4 Earnings - Zacks, 12/18/2026",
+          "url": "https://www.zacks.com/stock/news/3048067/kb-home-to-post-q4-earnings:-what's-in-the-cards-for-the-stock?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MP Materials' Magnet Push - Zacks, 12/22/2026",
+          "url": "https://www.zacks.com/stock/news/3049226/mp-materials'-magnet-push:-can-gm-qualification-drive-profits?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MP - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MP?utm_source=zacks_mcp"
+        },
+        {
+          "title": "KBH - Zacks",
+          "url": "https://www.zacks.com/stock/quote/KBH?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-22-afternoon"
+    },
+    {
+      "date": "2026-12-22",
       "session": "morning",
       "generatedAt": "2026-12-22T13:55:00Z",
       "headline": "Risk-off in tech, calm elsewhere: Congress passed AI-chip export curbs on China and semiconductors are selling off worldwide, snapping a four-day rally, while the 10-year yield sits back above 5% ahead of Wednesday's PCE report.",
