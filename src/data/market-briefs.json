@@ -3,6 +3,201 @@
   "briefs": [
     {
       "date": "2026-12-24",
+      "session": "afternoon",
+      "generatedAt": "2026-12-24T21:45:00Z",
+      "headline": "Stocks closed the Christmas Eve half-day higher across the board, with the Dow back above 50,500, as the six-month US-China trade-truce extension kept the Santa-rally bid going; chips lagged after Trump said he will sign the chip export-control bill.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,433",
+          "change": "+0.74%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "25,187",
+          "change": "+0.63%"
+        },
+        {
+          "label": "Dow",
+          "value": "50,539",
+          "change": "+0.86%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,701",
+          "change": "+0.47%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.04%",
+          "change": "+1 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "14.82",
+          "change": "-5.5%"
+        },
+        {
+          "label": "WTI",
+          "value": "$80.65",
+          "change": "-0.8%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,647",
+          "change": "+0.8%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$48,400",
+          "change": "+3.0%"
+        }
+      ],
+      "drivers": [
+        "Trade truce extended: Bessent and Greer extended the Busan agreement six months to July 10, 2027. Tariffs stay capped and China's rare-earth export waiver stays in place. Megacaps led (MSFT +1.4%, GOOGL +1.2%, AAPL +1%).",
+        "Chip bill, new today: Trump said he intends to sign the Export Control Modernization Act (tighter AI-chip export licensing to China, anti-transshipment rules) rather than veto it. SOX -0.9%; AMD -1.3%, MU -1.4%, INTC -1.6%. Rare-earth names (MP, USAR, CRML) fell early on the truce, then rebounded on the signing pledge as the market priced possible Chinese mineral retaliation.",
+        "Rates and oil: 10-yr held above 5% after Wednesday's hot core PCE (3.4% y/y vs 3.3% est, a three-year high); fed funds futures lean toward a hike at the Jan 26-27 FOMC. Oil extended its slide after Trump said there is no immediate plan to strike Iran.",
+        "Fed Gov. Cook spoke this morning; no market-moving headlines surfaced. Session was a steady grind higher from the open on thin holiday volume; S&P and Dow logged a second straight weekly gain."
+      ],
+      "sectors": {
+        "leaders": "Communication services, real estate, energy (all 11 S&P sectors up)",
+        "laggards": "Technology (semis), consumer discretionary"
+      },
+      "afterHours": [],
+      "calendar": [
+        {
+          "time": "All day",
+          "item": "Fri Dec 25: US markets closed for Christmas. Next session Mon Dec 28.",
+          "consensus": ""
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Mon Dec 28: Goods trade balance (Nov)",
+          "consensus": "-$145.8B (prior -$149.7B)"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Mon Dec 28: Wholesale inventories MoM (Nov)",
+          "consensus": "+0.5% (prior +1.0%)"
+        },
+        {
+          "time": "7:30 CT",
+          "item": "Mon Dec 28: Retail inventories ex-autos MoM (Nov)",
+          "consensus": "+0.4% (prior +0.6%)"
+        },
+        {
+          "time": "9:30 CT",
+          "item": "Mon Dec 28: Dallas Fed manufacturing index (Dec)",
+          "consensus": "6.5 (prior 6.8)"
+        },
+        {
+          "time": "12:00 CT",
+          "item": "Mon Dec 28: 2-yr and 5-yr Treasury note auctions",
+          "consensus": "Prior 2-yr 4.70%, 5-yr 4.72%"
+        },
+        {
+          "time": "TBD",
+          "item": "Watch: China's response to the chip export bill, especially rare earths. No notable earnings Monday.",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "MP",
+          "move": "whipsaw",
+          "why": "Fell early on the truce extension, rebounded on Trump's chip-bill signing pledge; rare-earth retaliation risk is the swing factor (Zacks Rank #3 Hold)."
+        },
+        {
+          "ticker": "AMD",
+          "move": "-1.3%",
+          "why": "Chips slipped 1-2% (MU -1.4%, INTC -1.6%, SOX -0.9%) after Trump said he will sign the export-control bill."
+        },
+        {
+          "ticker": "MSTR",
+          "move": "+7.3%",
+          "why": "Bitcoin bounced about 3-4% to roughly $48K; IBIT +5.4%. Bitcoin still down close to half on the year."
+        },
+        {
+          "ticker": "ANT",
+          "move": "+2.7%",
+          "why": "Anthropic steadied after its worst two-day drop since listing."
+        },
+        {
+          "ticker": "IREN",
+          "move": "+8.6%",
+          "why": "Crypto-miner and AI-compute names rode the bitcoin bounce."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dow Back Above 50,000 on Chip Rebound; US-China Truce Extended - Spec Markets",
+          "url": "https://blog.specmarkets.com/insights/daily-insights/daily-market-wrap-dow-back-above-50-000-on-chip-rebound-us-china-extend-trade-truce-as-oil-slides-24-dec-2026/"
+        },
+        {
+          "title": "US Stocks Close Christmas Eve Higher as S&P 500 Gains 0.7% - The Private Banker",
+          "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/"
+        },
+        {
+          "title": "Wall Street Rallies on Santa Hopes, but Chip Stocks Slip - Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/12/25/wall-street-rallies-on-santa-hopes-but-chip-stocks-slip"
+        },
+        {
+          "title": "US, China trade truce lends Christmas lift to stocks - Yahoo Finance/Reuters",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-033105868.html"
+        },
+        {
+          "title": "Stock Market News for Dec 24, 2026 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
+        },
+        {
+          "title": "Stocks close higher in shortened session - CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "Rare-Earth Stocks Rebound on Trump's Pledge to Sign Chip Export Bill - Barron's (via FMP)",
+          "url": "https://www.barrons.com/articles/rare-earth-stocks-trump-chip-export-bill-fcd6c8ae"
+        },
+        {
+          "title": "U.S. Stocks Climb as Santa Rally Window Opens - WSJ (via FMP)",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde"
+        },
+        {
+          "title": "Dow jumps 400 points as investors bet on Santa rally - NY Post (via FMP)",
+          "url": "https://nypost.com/2026/12/24/business/dow-jumps-400-points-wall-street-on-track-for-winning-week-as-investors-bet-on-santa-rally/"
+        },
+        {
+          "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - 24/7 Wall St (via FMP)",
+          "url": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/"
+        },
+        {
+          "title": "Diesel drops below $5 a gallon - MarketWatch (via FMP)",
+          "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20"
+        },
+        {
+          "title": "MP Materials: Buy, Hold, or Sell After the Rare Earth Rally? - Zacks, 12/24/2026",
+          "url": "https://www.zacks.com/commentary/3050044/mp-materials-(mp):-buy,-hold,-or-sell-after-the-recent-rally-in-rare-earth-stocks?&utm_source=zacks_mcp"
+        },
+        {
+          "title": "Will Santa Claus Bring Markets Double-Digit Gains for 2026? - Zacks, 12/24/2026",
+          "url": "https://www.zacks.com/stock/news/3050436/will-santa-claus-bring-markets-double-digit-gains-for-2026?&utm_source=zacks_mcp"
+        },
+        {
+          "title": "MP - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MP?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MSTR - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MSTR?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-24-afternoon"
+    },
+    {
+      "date": "2026-12-24",
       "session": "morning",
       "generatedAt": "2026-12-24T13:50:00Z",
       "headline": "Quietly firmer: futures nudge higher as the six-month US-China trade-truce extension and Wednesday's chip-led rally carry into a thin, holiday-shortened session (1pm ET early close).",
