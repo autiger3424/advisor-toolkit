@@ -3,6 +3,249 @@
   "briefs": [
     {
       "date": "2026-12-28",
+      "session": "afternoon",
+      "generatedAt": "2026-12-28T21:40:00Z",
+      "headline": "Stocks closed modestly lower after recovering most of an early drop; the overnight U.S. strike on Cuba plus Trump letting the chip export-control bill become law without his signature set the tone, and semiconductors did the damage.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,417.64",
+          "change": "-0.18%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "25,090.63",
+          "change": "-0.38%"
+        },
+        {
+          "label": "Dow",
+          "value": "50,481.92",
+          "change": "-0.11%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,692.19",
+          "change": "-0.34%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.04%",
+          "change": "+0bp"
+        },
+        {
+          "label": "VIX",
+          "value": "15.46",
+          "change": "+4.3%"
+        },
+        {
+          "label": "WTI",
+          "value": "$79.9",
+          "change": "-1.2%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,608",
+          "change": "-1.1%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$48,800",
+          "change": "-0.9%"
+        }
+      ],
+      "data": [
+        {
+          "name": "Goods trade balance (Nov)",
+          "actual": "-$162.7B",
+          "consensus": "-$146.0B",
+          "prior": "-$149.7B",
+          "read": "wider deficit",
+          "reaction": "little"
+        },
+        {
+          "name": "Dallas Fed manufacturing (Dec)",
+          "actual": "-1.9",
+          "consensus": "6.5",
+          "prior": "6.8",
+          "read": "soft",
+          "reaction": "little"
+        },
+        {
+          "name": "Wholesale inventories (Nov)",
+          "actual": "+0.2%",
+          "consensus": "+0.5%",
+          "prior": "+1.1%",
+          "read": "soft",
+          "reaction": "little"
+        },
+        {
+          "name": "2-yr note auction",
+          "actual": "4.864%",
+          "consensus": "",
+          "prior": "4.700%",
+          "read": "higher stop",
+          "reaction": "front end heavy"
+        },
+        {
+          "name": "5-yr note auction",
+          "actual": "4.888%",
+          "consensus": "",
+          "prior": "4.719%",
+          "read": "higher stop",
+          "reaction": "10-yr flat at 5.04%"
+        }
+      ],
+      "drivers": [
+        "Cuba strike: predawn U.S. F-35 strikes on a Havana military facility and shipyard; officials say no further strikes planned, and the market treated it as a one-off. The FAA briefly barred U.S. airlines from Cuban airspace; cruise lines and airlines sold off.",
+        "Chip export controls: Trump said he will not sign the Export Controls Modernization Act, but it becomes law anyway around Jan 1-2, restricting licensed Blackwell sales to China and adding chip-tracking rules. China's Commerce Ministry promised countermeasures, casting doubt on the trade truce extended to July 10. Semis fell, rare-earth names rallied. Change from the morning: NVDA fully recovered a 3% opening drop to close flat.",
+        "Soft data: the Nov goods trade deficit widened to -$162.7B vs -$146B expected, Dallas Fed manufacturing printed -1.9 vs +6.5 expected, and wholesale inventories rose 0.2% vs 0.5%. The 2-yr and 5-yr auctions stopped at 4.864% and 4.888%, well above last month.",
+        "Fed noise: Trump called the Fed America's biggest enemy; no Fed speakers today. FOMC minutes come Wednesday at 1:00 CT. VIX opened near 17.3 and closed 15.46, so the volatility gap mostly reversed."
+      ],
+      "sectors": {
+        "leaders": "Technology (breadth), Real Estate, Communication Services",
+        "laggards": "Utilities, Healthcare, Industrials, Consumer Staples; memory and semis dragged cap-weighted tech"
+      },
+      "afterHours": [],
+      "calendar": [
+        {
+          "time": "7:55 CT",
+          "item": "Redbook retail sales (wk Dec 26)",
+          "consensus": "prior +11.6% y/y"
+        },
+        {
+          "time": "8:00 CT",
+          "item": "S&P Case-Shiller home prices (Oct)",
+          "consensus": "+2.4% y/y"
+        },
+        {
+          "time": "8:00 CT",
+          "item": "FHFA house price index (Oct)",
+          "consensus": "-0.1% m/m"
+        },
+        {
+          "time": "9:30 CT",
+          "item": "Dallas Fed services index (Dec)",
+          "consensus": "-1.0"
+        },
+        {
+          "time": "12:00 CT",
+          "item": "7-yr note auction",
+          "consensus": "prior 4.708%"
+        },
+        {
+          "time": "3:30 CT",
+          "item": "API crude inventories",
+          "consensus": "prior +2.5M"
+        },
+        {
+          "time": "Wed 8:45 CT",
+          "item": "Chicago PMI (Dec)",
+          "consensus": "56.6"
+        },
+        {
+          "time": "Wed 1:00 CT",
+          "item": "FOMC minutes (Dec meeting)",
+          "consensus": ""
+        },
+        {
+          "time": "Fri",
+          "item": "U.S. markets closed for New Year's Day",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "MU",
+          "move": "-1.8%",
+          "why": "Chip export law plus Pentagon removing CXMT from its Chinese-military list; was down 3-4% early"
+        },
+        {
+          "ticker": "USAR",
+          "move": "+13.1%",
+          "why": "Rare-earth bid on bets China retaliates against the chip export law"
+        },
+        {
+          "ticker": "MP",
+          "move": "+1.3%",
+          "why": "Rare-earth rally faded from +4% intraday"
+        },
+        {
+          "ticker": "RCL",
+          "move": "-2.3%",
+          "why": "Cuba escalation hit cruise lines; was down about 4% intraday"
+        },
+        {
+          "ticker": "DAL",
+          "move": "-0.8%",
+          "why": "Airlines slipped on the FAA Cuban-airspace ban, recovered after it lifted at 1pm CT"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq slip on chip curb concerns and US attack on Cuba - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+        },
+        {
+          "title": "Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html"
+        },
+        {
+          "title": "Stock market sinks after U.S. airstrikes against Cuba - CBS News",
+          "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+        },
+        {
+          "title": "Chipmakers Drag Wall Street Lower After Cuba Strike, Export Law - HNGN",
+          "url": "https://www.hngn.com/articles/274259/20261228/chipmakers-drag-wall-street-lower-after-cuba-strike-export-law.htm"
+        },
+        {
+          "title": "Trump calls the Fed America's biggest enemy - MarketWatch (via FMP)",
+          "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598"
+        },
+        {
+          "title": "Cuba attack unlikely to roil markets - Kitco/Natixis (via FMP)",
+          "url": "https://www.kitco.com/news/article/2026-12-28/cuba-attack-unlikely-roil-markets-could-impact-trade-deals-and-spur-dem"
+        },
+        {
+          "title": "Missiles Hit Havana, and the Stock Market Barely Blinked - Barron's (via FMP)",
+          "url": "https://www.barrons.com/articles/stock-market-trump-cuba-strikes-china-2a1ddb3b"
+        },
+        {
+          "title": "How new controls on exports to China could hit the broader AI trade - MarketWatch (via FMP)",
+          "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943"
+        },
+        {
+          "title": "Market Midday: Stocks Lower, Defense Stocks Gain on Cuba Strike - CNBC Television (via FMP)",
+          "url": "https://www.youtube.com/watch?v=blIPchLPAmA"
+        },
+        {
+          "title": "Stock Market News for Dec 28, 2026 - Zacks",
+          "url": "https://www.zacks.com/stock/news/3050969/stock-market-news-for-dec-28,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Micron & 2 Momentum Stocks - Zacks",
+          "url": "https://www.zacks.com/stock/news/3051536/micron-&-2-momentum-stocks-with-explosive-upside-potential-?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MP Materials: Buy, Hold, or Sell After the Rare Earth Rally - Zacks",
+          "url": "https://www.zacks.com/commentary/3050044/mp-materials-(mp):-buy,-hold,-or-sell-after-the-recent-rally-in-rare-earth-stocks?&utm_source=zacks_mcp"
+        },
+        {
+          "title": "MU - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MU?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MP - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MP?utm_source=zacks_mcp"
+        },
+        {
+          "title": "NVDA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-28-afternoon"
+    },
+    {
+      "date": "2026-12-28",
       "session": "morning",
       "generatedAt": "2026-12-28T14:00:00Z",
       "headline": "Risk-off open: futures lower and VIX up 15% after an overnight U.S. military strike on Cuba, with chip stocks adding pressure after Trump said he will let the chip-export bill become law without his signature.",
