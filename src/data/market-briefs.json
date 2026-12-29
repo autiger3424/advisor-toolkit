@@ -2,6 +2,211 @@
   "keepDays": 15,
   "briefs": [
     {
+      "date": "2026-12-29",
+      "session": "morning",
+      "generatedAt": "2026-12-29T14:05:00Z",
+      "headline": "Futures modestly lower as a bond selloff (10-yr at a 4-week high near 5.05-5.10%) and chip-curb and Cuba jitters threaten the year-end rally; tech and travel lead the weakness.",
+      "levels": [
+        {
+          "label": "S&P 500 fut",
+          "value": "7,473",
+          "change": "-0.1%"
+        },
+        {
+          "label": "Nasdaq 100 fut",
+          "value": "28,108",
+          "change": "-0.3%"
+        },
+        {
+          "label": "Dow fut",
+          "value": "50,797",
+          "change": "-0.2%"
+        },
+        {
+          "label": "Russell fut",
+          "value": "2,704",
+          "change": "-0.3%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.04-5.10%",
+          "change": "+1 to +7bp"
+        },
+        {
+          "label": "VIX",
+          "value": "15.9",
+          "change": "+3.0%"
+        },
+        {
+          "label": "WTI",
+          "value": "$80.80",
+          "change": "+1.1%"
+        },
+        {
+          "label": "Brent",
+          "value": "$88.90",
+          "change": "+0.9%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,602",
+          "change": "-0.0%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$48,300",
+          "change": "+0.1%"
+        }
+      ],
+      "data": [],
+      "drivers": [
+        "Bond selloff: yields rising on geopolitics plus hawkish-Fed repricing. Markets put roughly 82% odds on a 25bp hike in January; the Fed cut zero times in 2026. Treasury and European yields climbed together overnight.",
+        "Chip curbs: Trump said he will let the Export Controls Modernization Act become law without his signature, reversing his Dec 24 pledge to sign it; the China AI-chip restrictions start Friday. Chipmakers under pressure for a second day, and Beijing is reportedly weighing rare-earth retaliation.",
+        "Cuba: Trump called Sunday's Havana strike phase one of a broader campaign; Cuba cut diplomatic ties. Cruise lines and airlines lower; oil firm as Hormuz shipping attacks continue.",
+        "Overseas: Asia mostly higher (Nikkei +1.4%, Kospi +1.9%, Hang Seng +0.5%); Europe flat at midday with the DAX, CAC and FTSE all little changed."
+      ],
+      "calendar": [
+        {
+          "time": "7:55 CT",
+          "item": "Redbook retail sales (wk of Dec 26)",
+          "consensus": "prior +11.6% y/y"
+        },
+        {
+          "time": "8:00 CT",
+          "item": "S&P Case-Shiller home prices, Oct y/y",
+          "consensus": "+2.4% (prior +2.6%)"
+        },
+        {
+          "time": "8:00 CT",
+          "item": "FHFA house price index, Oct m/m",
+          "consensus": "-0.1% (prior 0.0%)"
+        },
+        {
+          "time": "9:30 CT",
+          "item": "Dallas Fed services index, Dec",
+          "consensus": "-1.0 (prior -2.1)"
+        },
+        {
+          "time": "12:00 CT",
+          "item": "Treasury 7-year note auction",
+          "consensus": "prior stop 4.708%"
+        },
+        {
+          "time": "3:30 CT",
+          "item": "API crude inventories",
+          "consensus": "prior +2.5M bbl"
+        },
+        {
+          "time": "All day",
+          "item": "Fed: no speakers scheduled; not in blackout. FOMC minutes Wed 1:00 CT",
+          "consensus": ""
+        },
+        {
+          "time": "Pre/after bell",
+          "item": "Earnings: nothing notable scheduled",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "AVGO",
+          "move": "-3%",
+          "why": "Chip selloff continues ahead of Friday's export-curb start (prior close $404.12)"
+        },
+        {
+          "ticker": "NCLH",
+          "move": "-3.3%",
+          "why": "Cuba escalation hits cruise names for a second day; CCL and RCL each -2.2% (prior close $17.90)"
+        },
+        {
+          "ticker": "AAL",
+          "move": "-1.6%",
+          "why": "Airlines sold with travel on geopolitics; DAL -1%"
+        },
+        {
+          "ticker": "IONQ",
+          "move": "+7%",
+          "why": "Joining the S&P MidCap 400; RGTI +4% and QBTS +3% in sympathy"
+        },
+        {
+          "ticker": "MP",
+          "move": "trending",
+          "why": "Rare-earth names MP and USAR trending on Zacks on the China retaliation angle"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures little changed - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        },
+        {
+          "title": "Before the Bell: Futures point lower, travel and tech lead down - AP via WPTF",
+          "url": "https://www.wptf.com/2026/12/29/20266/"
+        },
+        {
+          "title": "What's Going On With AMD Stock Tuesday? - Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64473604/whats-going-on-with-amd-stock-tuesday-15"
+        },
+        {
+          "title": "US stock futures edge lower as quantum stocks rise pre-market - HK MoneyClub",
+          "url": "https://www.hkmoneyclub.com/en/2026/12/29/us-stock-futures-edge-lower-as-quantum-computing-stocks-buck-trend-to-rise-pre-market/"
+        },
+        {
+          "title": "Treasury and European bond yields climb on geopolitical concerns - WSJ (via FMP)",
+          "url": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9"
+        },
+        {
+          "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump - Reuters (via FMP)",
+          "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+        },
+        {
+          "title": "Dow futures fall 101 points: 5 things to know - Invezz (via FMP)",
+          "url": "https://invezz.com/news/2026/12/29/dow-futures-plunge-101-points-5-things-to-know-before-wall-street-opens/"
+        },
+        {
+          "title": "Treasury yields rise as investors await Fed minutes - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+        },
+        {
+          "title": "Tougher U.S. chip curbs test Washington-Beijing truce - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+        },
+        {
+          "title": "Trump says U.S. has total control of Hormuz - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+        },
+        {
+          "title": "How weak Treasury auctions are leading global bond markets lower - MarketWatch (via FMP)",
+          "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a"
+        },
+        {
+          "title": "Stock Market News for Dec 29, 2026 - Zacks",
+          "url": "https://www.zacks.com/stock/news/3051661/stock-market-news-for-dec-29,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "AVGO - Zacks",
+          "url": "https://www.zacks.com/stock/quote/AVGO?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MP - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MP?utm_source=zacks_mcp"
+        },
+        {
+          "title": "USAR - Zacks",
+          "url": "https://www.zacks.com/stock/quote/USAR?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MRVL - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MRVL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "LSCC - Zacks",
+          "url": "https://www.zacks.com/stock/quote/LSCC?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-29-morning"
+    },
+    {
       "date": "2026-12-28",
       "session": "afternoon",
       "generatedAt": "2026-12-28T21:40:00Z",
@@ -6424,558 +6629,6 @@
         }
       ],
       "id": "2026-12-09-morning"
-    },
-    {
-      "date": "2026-12-08",
-      "session": "afternoon",
-      "generatedAt": "2026-12-08T21:40:00Z",
-      "headline": "Stocks bounced after two ugly tech days, S&P +0.4% and Nasdaq +0.8%, as software and cyber names rallied ahead of Wednesday's Fed decision where a 25 bp hike is all but priced; chips sat out the rebound and small caps lagged.",
-      "levels": [
-        {
-          "label": "S&P 500",
-          "value": "7,253",
-          "change": "+0.4%"
-        },
-        {
-          "label": "Nasdaq",
-          "value": "24,026",
-          "change": "+0.8%"
-        },
-        {
-          "label": "Dow",
-          "value": "50,739",
-          "change": "+0.6%"
-        },
-        {
-          "label": "Russell 2000",
-          "value": "2,716",
-          "change": "-0.3%"
-        },
-        {
-          "label": "10-yr yield",
-          "value": "5.01-5.03%",
-          "change": "+0 to +3 bp"
-        },
-        {
-          "label": "VIX",
-          "value": "21.7",
-          "change": "-6.7%"
-        },
-        {
-          "label": "WTI",
-          "value": "$82.29",
-          "change": "+0.9%"
-        },
-        {
-          "label": "Gold",
-          "value": "$3,784",
-          "change": "-0.03%"
-        },
-        {
-          "label": "Bitcoin",
-          "value": "$47,470",
-          "change": "+0.1%"
-        }
-      ],
-      "data": [
-        {
-          "name": "Q3 productivity (rev.)",
-          "actual": "+4.9%",
-          "consensus": "+4.5%",
-          "prior": "+2.1%",
-          "read": "strong, disinflationary",
-          "reaction": "muted"
-        },
-        {
-          "name": "Q3 unit labor costs",
-          "actual": "-2.0%",
-          "consensus": "-1.5%",
-          "prior": "+0.9%",
-          "read": "softer costs",
-          "reaction": "muted"
-        },
-        {
-          "name": "Trade balance (Oct)",
-          "actual": "-$120.3B",
-          "consensus": "-$119.3B",
-          "prior": "-$104.5B",
-          "read": "wider on record imports",
-          "reaction": "none"
-        },
-        {
-          "name": "NFIB small-biz optimism (Nov)",
-          "actual": "95.2",
-          "consensus": "98.5",
-          "prior": "97.8",
-          "read": "lowest since Oct 2024",
-          "reaction": "none"
-        },
-        {
-          "name": "10-yr note auction",
-          "actual": "4.977%",
-          "consensus": "",
-          "prior": "5.02%",
-          "read": "slight tail",
-          "reaction": "10-yr held ~5.0%"
-        }
-      ],
-      "drivers": [
-        "Pre-Fed positioning: futures price a near-certain 25 bp hike to 4.00-4.25% at 1:00 CT Wednesday; the debate is how dovish Warsh sounds and whether 2027 hikes get walked back. Unchanged from the morning narrative.",
-        "Rotation into software and cyber, out of chips: Microsoft +4.0%, CrowdStrike +4.8%, SailPoint +11% on results; cable ripped with Charter +11.5% and Comcast +8.5%. Nvidia -0.7% for a fourth straight loss with its delayed 10-Q due Wednesday; Micron and Super Micro fell. New since the morning: the rebound held but never broadened to semis.",
-        "Data mixed but rate-friendly: Q3 productivity revised to +4.9% vs +4.5% est. and unit labor costs -2.0% vs -1.5% est. Trade deficit widened to $120.3B on record imports; NFIB small-business optimism 95.2 vs 98.5 est., lowest since Oct 2024.",
-        "Background: oil snapped a three-day slide on Gulf tensions; Tesla -1% and down about 13% on the week after SpaceX merger talks collapsed; odds of a government shutdown this weekend are rising."
-      ],
-      "sectors": {
-        "leaders": "Communication Services (+1.7%), Technology (+1.5%)",
-        "laggards": "Materials (-1.1%), Utilities (-1.0%), Consumer Staples (-0.5%)"
-      },
-      "afterHours": [
-        {
-          "ticker": "SNPS",
-          "move": "+6.5%",
-          "why": "EPS $4.42 vs $4.12 est.; revenue $2.61B vs $2.56B"
-        },
-        {
-          "ticker": "LULU",
-          "move": "-5 to -6%",
-          "why": "Adj. EPS $1.74 incl. ~$0.56 tariff refund vs $1.00; revenue $2.30B slightly light, Americas -16%; FY26 revenue guide cut to $10.26-10.36B; exiting footwear; $1B added to buyback"
-        },
-        {
-          "ticker": "AVAV",
-          "move": "+10%",
-          "why": "EPS $0.89 vs $0.42 est.; revenue $549M vs $510M"
-        },
-        {
-          "ticker": "GME",
-          "move": "pending",
-          "why": "Results not yet out at send time; stock +1% in early after-hours"
-        },
-        {
-          "ticker": "CASY",
-          "move": "pending",
-          "why": "Results not yet out at send time"
-        }
-      ],
-      "calendar": [
-        {
-          "time": "6:00 CT",
-          "item": "MBA mortgage applications",
-          "consensus": "prior 30-yr rate 7.28%"
-        },
-        {
-          "time": "8:45 CT",
-          "item": "Bank of Canada rate decision",
-          "consensus": "hike to 2.75% from 2.50%"
-        },
-        {
-          "time": "9:00 CT",
-          "item": "Existing home sales (Nov)",
-          "consensus": "3.65M vs 3.75M prior"
-        },
-        {
-          "time": "9:30 CT",
-          "item": "EIA crude inventories",
-          "consensus": "prior +3.3M bbl"
-        },
-        {
-          "time": "1:00 CT",
-          "item": "FOMC decision + dot plot",
-          "consensus": "+25 bp to 4.25%"
-        },
-        {
-          "time": "1:30 CT",
-          "item": "Fed Chair Warsh press conference",
-          "consensus": ""
-        },
-        {
-          "time": "Wed",
-          "item": "Nvidia delayed 10-Q filing deadline",
-          "consensus": ""
-        },
-        {
-          "time": "After close",
-          "item": "Broadcom (AVGO) earnings",
-          "consensus": "EPS $3.83, revenue $34.9B"
-        },
-        {
-          "time": "After close",
-          "item": "Adobe (ADBE) earnings",
-          "consensus": "EPS $6.33"
-        },
-        {
-          "time": "Before open",
-          "item": "Campbell's (CPB) earnings",
-          "consensus": "EPS $0.42"
-        },
-        {
-          "time": "Wed",
-          "item": "Chewy, Vail Resorts, Jack in the Box earnings",
-          "consensus": ""
-        },
-        {
-          "time": "Thu 7:30 CT",
-          "item": "CPI (Nov) - no 7:30 CT print Wednesday",
-          "consensus": ""
-        }
-      ],
-      "movers": [
-        {
-          "ticker": "CHTR",
-          "move": "+11.5%",
-          "why": "Cable squeeze alongside Comcast +8.5%; no company-specific headline in the wraps"
-        },
-        {
-          "ticker": "SAIL",
-          "move": "+11.1%",
-          "why": "In-line quarter; buyers keyed on AI-agent security demand"
-        },
-        {
-          "ticker": "CRWD",
-          "move": "+4.8%",
-          "why": "Cyber rebound continues after last week's NSA encryption warning"
-        },
-        {
-          "ticker": "AZO",
-          "move": "-6.7%",
-          "why": "Fell despite EPS $37.51 vs $35.14 beat; margin read-through not yet in the wires"
-        },
-        {
-          "ticker": "TSLA",
-          "move": "-1.0%",
-          "why": "Week-long slide, about -13% since SpaceX merger talks ended"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-        },
-        {
-          "title": "Stock Market News for Dec 8, 2026 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-8-132700991.html"
-        },
-        {
-          "title": "Stock Market Today, December 8, 2026: U.S. Stocks Edge Higher Before the Fed - Eurasia Business News",
-          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
-        },
-        {
-          "title": "Lululemon shares fall on Q3 results and outlook cut - Investing.com",
-          "url": "https://www.investing.com/news/earnings/lululemon-shares-fall-on-q3-results-and-outlook-cut-5074662"
-        },
-        {
-          "title": "Nasdaq Composite Forecast: Software Rebound Faces Fed Policy Test - FXEmpire (via FMP)",
-          "url": "https://www.fxempire.com/forecasts/article/nasdaq-composite-forecast-software-rebound-faces-fed-policy-test-1650757"
-        },
-        {
-          "title": "Take your 5%: Why the market may keep moving into bonds through the Fed's next rate hike - CNBC (via FMP)",
-          "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html"
-        },
-        {
-          "title": "U.S. third-quarter productivity revised up to 4.9% - StockAnalysis (via FMP)",
-          "url": "https://stockanalysis.com/news/us-productivity-revised-up-q3-2026/"
-        },
-        {
-          "title": "JPMorgan investigating alleged data breach, finds no evidence of leak - Reuters (via FMP)",
-          "url": "https://www.reuters.com/business/finance/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-2026-12-08/"
-        },
-        {
-          "title": "Why the risks for a government shutdown this week are rising - MarketWatch (via FMP)",
-          "url": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864"
-        },
-        {
-          "title": "A Busy Pre-Market: Productivity, Trade Deficit, Small-Biz & More - Zacks, 12/08/2026",
-          "url": "https://www.zacks.com/stock/news/3041717/a-busy-pre-market:-productivity,-trade-deficit,-small-biz-&-more?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Stock Market News for Dec 8, 2026 - Zacks, 12/08/2026",
-          "url": "https://www.zacks.com/stock/news/3041532/stock-market-news-for-dec-8,-2026?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin - Zacks, 12/08/2026",
-          "url": "https://www.zacks.com/commentary/3041350/top-analyst-reports-for-microsoft,-mcdonald's-&-parker-hannifin?utm_source=zacks_mcp"
-        },
-        {
-          "title": "SNPS to Report Q4 Earnings - Zacks, 12/04/2026",
-          "url": "https://www.zacks.com/stock/news/3039933/snps-to-report-q4-earnings:-should-you-buy,-sell-or-hold-the-stock?utm_source=zacks_mcp"
-        },
-        {
-          "title": "LULU - Zacks",
-          "url": "https://www.zacks.com/stock/quote/LULU?utm_source=zacks_mcp"
-        },
-        {
-          "title": "SNPS - Zacks",
-          "url": "https://www.zacks.com/stock/quote/SNPS?utm_source=zacks_mcp"
-        },
-        {
-          "title": "CRWD - Zacks",
-          "url": "https://www.zacks.com/stock/quote/CRWD?utm_source=zacks_mcp"
-        },
-        {
-          "title": "TSLA - Zacks",
-          "url": "https://www.zacks.com/stock/quote/TSLA?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Index, sector ETF, yield and price data - Financial Modeling Prep",
-          "url": "https://financialmodelingprep.com"
-        }
-      ],
-      "id": "2026-12-08-afternoon"
-    },
-    {
-      "date": "2026-12-08",
-      "session": "morning",
-      "generatedAt": "2026-12-08T14:03:42Z",
-      "headline": "Futures modestly higher as chips bounce off a two-day rout, with the Fed's two-day meeting starting today and a 25 bp hike to 4.00-4.25% priced at roughly 95% for Wednesday.",
-      "levels": [
-        {
-          "label": "S&P 500 fut",
-          "value": "7,254",
-          "change": "+0.3%"
-        },
-        {
-          "label": "Nasdaq 100 fut",
-          "value": "26,630",
-          "change": "+0.5%"
-        },
-        {
-          "label": "Dow fut",
-          "value": "50,534",
-          "change": "+0.1%"
-        },
-        {
-          "label": "Russell fut",
-          "value": "2,740",
-          "change": "+0.1%"
-        },
-        {
-          "label": "10-yr yield",
-          "value": "5.01%",
-          "change": "+0.00"
-        },
-        {
-          "label": "VIX",
-          "value": "22.49",
-          "change": "-3.3%"
-        },
-        {
-          "label": "WTI",
-          "value": "$82.29",
-          "change": "+0.9%"
-        },
-        {
-          "label": "Brent",
-          "value": "$90.44",
-          "change": "+0.6%"
-        },
-        {
-          "label": "Gold",
-          "value": "$3,811",
-          "change": "+0.7%"
-        },
-        {
-          "label": "Bitcoin",
-          "value": "$47,851",
-          "change": "+0.6%"
-        }
-      ],
-      "data": [
-        {
-          "name": "Trade balance (Oct)",
-          "actual": "-$120.3B",
-          "consensus": "-$119.3B",
-          "prior": "-$104.5B",
-          "read": "Deficit widened more than expected on a 5.9% import surge",
-          "reaction": "Futures reaction not captured; chip names faded from early highs into the print"
-        },
-        {
-          "name": "Nonfarm productivity (Q3 final)",
-          "actual": "+4.9%",
-          "consensus": "+4.5%",
-          "prior": "+1.4% (prior qtr)",
-          "read": "Strong upward revision",
-          "reaction": "10-yr steady near 5.01%"
-        },
-        {
-          "name": "Unit labor costs (Q3 final)",
-          "actual": "-2.0%",
-          "consensus": "-1.5%",
-          "prior": "+1.2% (prior qtr)",
-          "read": "Disinflationary read on wages",
-          "reaction": "10-yr steady near 5.01%"
-        },
-        {
-          "name": "NFIB small-business optimism (Nov, 5:00 CT)",
-          "actual": "95.2",
-          "consensus": "98.5",
-          "prior": "97.8",
-          "read": "Sizable miss",
-          "reaction": "Little market reaction"
-        }
-      ],
-      "drivers": [
-        "Fed day 1: a quarter-point hike Wednesday is near-certain; the question is the 2027 dot plot. CNBC's Fed survey sees one more hike by spring, and Friday's -6K payroll print took a 50 bp move off the table. Thursday's CPI (first full y/y read in two months, likely near 4%) lands a day after the decision.",
-        "AI trade trying to stabilize: Nvidia is down about 17% in five sessions on a delayed 10-Q, internal-control weaknesses and the Huang congressional saga (classified House Intel hearing Thursday; 10-Q due Wednesday). Semis bounced pre-market but the move faded through the morning.",
-        "Tesla/SpaceX merger talks collapsed over valuation; TSLA fell about 10% Monday and is lower again pre-market.",
-        "Shutdown clock: the federal funding deadline is Friday and the House and Senate are reportedly split.",
-        "Overseas: Europe higher. Asia green with Shanghai +1.1%, Hang Seng +0.9%, Nikkei +0.7%; China November exports +30.2% y/y (below the 30.5% estimate) with the trade surplus near a record."
-      ],
-      "calendar": [
-        {
-          "time": "7:55 CT",
-          "item": "Redbook retail sales (wk of Dec 5)",
-          "consensus": "prior +13.0% y/y"
-        },
-        {
-          "time": "12:00 CT",
-          "item": "10-year note auction",
-          "consensus": "last stop 5.02%"
-        },
-        {
-          "time": "3:30 CT",
-          "item": "API crude inventories",
-          "consensus": "+1.5M bbl"
-        },
-        {
-          "time": "All day",
-          "item": "FOMC meeting day 1; blackout in effect, no Fed speakers; decision Wed 1:00 CT",
-          "consensus": "25 bp hike to 4.00-4.25% (~95% priced)"
-        },
-        {
-          "time": "Pre-bell (reported)",
-          "item": "AutoZone beat (EPS $37.51 vs $35.14 est; rev $4.96B); Toll Brothers missed and cut 2027 deliveries; Thor missed ($0.03 vs $0.11); Academy Sports light EPS; Ollie's, Core & Main, UNFI, Korn Ferry, G-III, Brady beat",
-          "consensus": ""
-        },
-        {
-          "time": "After bell",
-          "item": "Lululemon (LULU)",
-          "consensus": "EPS $1.01 / rev $2.31B"
-        },
-        {
-          "time": "After bell",
-          "item": "Synopsys (SNPS)",
-          "consensus": "EPS $4.12 / rev $2.56B"
-        },
-        {
-          "time": "After bell",
-          "item": "Casey's (CASY)",
-          "consensus": "EPS $5.75 / rev $5.60B"
-        },
-        {
-          "time": "After bell (timing unconfirmed)",
-          "item": "GameStop (GME)",
-          "consensus": "EPS $0.30 / rev $772M"
-        }
-      ],
-      "movers": [
-        {
-          "ticker": "TOL",
-          "move": "-6.7%",
-          "why": "Q4 miss, orders down 15%, cut 2027 deliveries; even high-end buyers pulling back ($135.00 pre-mkt)"
-        },
-        {
-          "ticker": "AZO",
-          "move": "+1.3%",
-          "why": "Big EPS beat ($37.51 vs $35.14 consensus); revenue $4.96B ($3,278 pre-mkt)"
-        },
-        {
-          "ticker": "TSLA",
-          "move": "-1.5%",
-          "why": "SpaceX merger talks ended over valuation; Kalshi still prices about 90% odds they resume next year ($362.77 pre-mkt)"
-        },
-        {
-          "ticker": "BKV",
-          "move": "+19%",
-          "why": "Rebounding after a 36% drop Monday tied to a roughly $2B SM Energy asset deal (~$13.63 pre-mkt)"
-        },
-        {
-          "ticker": "THO",
-          "move": "lower",
-          "why": "Fiscal Q1 miss on EPS ($0.03 vs $0.11) and revenue; RV demand soft"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-        },
-        {
-          "title": "Before the bell: Nasdaq futures up 0.5% as chips bounce; Toll Brothers sinks 9% - The Company Chronicle",
-          "url": "https://thecompanychronicle.com/story/before-the-bell-december-8-2026"
-        },
-        {
-          "title": "Stock Market Today, Dec. 8: Markets Focus on Fed's Interest Rate Decision - TipRanks",
-          "url": "https://www.tipranks.com/news/stock-market-today-dec-8-markets-focus-on-feds-interest-rate-decision"
-        },
-        {
-          "title": "5 Things Investors Need to Know About Tuesday's Markets - Investopedia (via FMP)",
-          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-08-2026-12351715"
-        },
-        {
-          "title": "Wall St futures edge up as AI firms recover; Fed in focus - Reuters (via FMP)",
-          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
-        },
-        {
-          "title": "US stock market today: 5 things to know before the opening bell - Invezz (via FMP)",
-          "url": "https://invezz.com/news/2026/12/08/us-stock-futures-rebound-5-things-to-know-before-wall-street-opens-december-8-2026/"
-        },
-        {
-          "title": "Fed survey: After a December hike, inflation worries point to another one by spring - CNBC (via FMP)",
-          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
-        },
-        {
-          "title": "Toll Brothers' surprise earnings miss - MarketWatch (via FMP)",
-          "url": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908"
-        },
-        {
-          "title": "The Fed is poised to raise rates again - Fox Business (via FMP)",
-          "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key"
-        },
-        {
-          "title": "Congress Under Pressure To Avoid Shutdown - Seeking Alpha (via FMP)",
-          "url": "https://seekingalpha.com/article/4975703-congress-under-pressure-to-avoid-shutdown"
-        },
-        {
-          "title": "Stock Market News for Dec 8, 2026 - Zacks, 12/08/2026 08:27",
-          "url": "https://www.zacks.com/stock/news/3041532/stock-market-news-for-dec-8,-2026?utm_source=zacks_mcp"
-        },
-        {
-          "title": "NVIDIA vs. AMD ETFs: Management Over Fundamentals in 2027? - Zacks, 12/08/2026 08:00",
-          "url": "https://www.zacks.com/stock/news/3041471/nvidia-vs.-amd-etfs:-management-over-fundamentals-in-2027?utm_source=zacks_mcp"
-        },
-        {
-          "title": "RTX Outperforms Industry in the Past Month - Zacks, 12/08/2026 07:56",
-          "url": "https://www.zacks.com/stock/news/3041466/rtx-outperforms-industry-in-the-past-month:-should-you-buy?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Tesla/SpaceX Break Up, Fed to Raise Rates Wednesday? - Zacks, 12/07/2026 09:31",
-          "url": "https://www.zacks.com/stock/news/3041132/tesla/spacex-break-up,-fed-to-raise-rates-wednesday?utm_source=zacks_mcp"
-        },
-        {
-          "title": "BLS Jobs Numbers Surprise: -6K, +4.0% Unemployment - Zacks, 12/04/2026 09:22",
-          "url": "https://www.zacks.com/stock/news/3040211/bls-jobs-numbers-surprise:--6k,-+4.0-unemployment?utm_source=zacks_mcp"
-        },
-        {
-          "title": "TOL - Zacks",
-          "url": "https://www.zacks.com/stock/quote/TOL?utm_source=zacks_mcp"
-        },
-        {
-          "title": "AZO - Zacks",
-          "url": "https://www.zacks.com/stock/quote/AZO?utm_source=zacks_mcp"
-        },
-        {
-          "title": "TSLA - Zacks",
-          "url": "https://www.zacks.com/stock/quote/TSLA?utm_source=zacks_mcp"
-        },
-        {
-          "title": "LULU - Zacks",
-          "url": "https://www.zacks.com/stock/quote/LULU?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Economic calendar, Treasury rates, earnings calendar and prices - Financial Modeling Prep (FMP)",
-          "url": "https://financialmodelingprep.com"
-        }
-      ],
-      "id": "2026-12-08-morning"
     }
   ]
 }
