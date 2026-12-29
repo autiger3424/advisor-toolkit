@@ -3,6 +3,201 @@
   "briefs": [
     {
       "date": "2026-12-29",
+      "session": "afternoon",
+      "generatedAt": "2026-12-29T21:28:14Z",
+      "headline": "Stocks slipped for a third straight session, with the Nasdaq down 0.6%, as the 10-year yield pushed above 5.1% intraday after a weak 7-year auction and chip stocks sold off again ahead of the China export-controls law taking effect Friday. Stocks opened slightly lower and drifted down all day on light holiday volume; no reversal.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,393",
+          "change": "-0.35%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,936",
+          "change": "-0.61%"
+        },
+        {
+          "label": "Dow",
+          "value": "50,456",
+          "change": "-0.05%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,686",
+          "change": "-0.22%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.07%",
+          "change": "+3 bp"
+        },
+        {
+          "label": "VIX",
+          "value": "15.5",
+          "change": "+0.6%"
+        },
+        {
+          "label": "WTI",
+          "value": "$78.9",
+          "change": "-1.3%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,553",
+          "change": "-1.4%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$47,970",
+          "change": "-2.0%"
+        }
+      ],
+      "drivers": [
+        "Rates: the 10-year held above 5% all day and spiked past 5.10% (highest since mid-November) after the $44B 7-year note sold at 4.985% vs 4.708% in November. Futures price roughly 82% odds of a 25 bp Fed hike in January; Fed minutes tomorrow are the next read.",
+        "Chips: Trump said he will let the Export Controls Modernization Act become law Jan 1 without signing it. Micron -4.5%, Astera Labs -5%, Intel -1.6%, Nvidia -1.2%. Rare-earth names (CRML, USAR, MP) jumped on fears China retaliates with export curbs; nothing has been announced.",
+        "Cuba: muted follow-through from Monday's US strike on a Havana shipyard; Cuba cut diplomatic ties. Travel and cruise names soft again; two LNG tankers rerouted away from the Florida Straits.",
+        "Data changed little: Case-Shiller October home prices +2.4% y/y (in line, slowing from 2.6%); FHFA index -0.6% m/m vs -0.1% expected; Dallas Fed services -3.5 vs -1 expected."
+      ],
+      "sectors": {
+        "leaders": "Utilities (+1.5%), Energy, Health Care, Consumer Staples",
+        "laggards": "Communication Services (-0.9%), Technology (-0.7%), Real Estate"
+      },
+      "afterHours": [
+        {
+          "ticker": "None",
+          "move": "n/a",
+          "why": "No notable large-cap earnings reported after the bell today, and none scheduled tomorrow."
+        }
+      ],
+      "calendar": [
+        {
+          "time": "6:00 CT",
+          "item": "MBA mortgage applications (week of Dec 25)",
+          "consensus": "Prior -6.0%; 30-yr rate 7.30%"
+        },
+        {
+          "time": "8:45 CT",
+          "item": "Chicago PMI (Dec)",
+          "consensus": "56.6 (prior 57.4)"
+        },
+        {
+          "time": "9:30 CT",
+          "item": "EIA crude inventories (week of Dec 25)",
+          "consensus": "-2.1M bbl (prior +0.8M)"
+        },
+        {
+          "time": "1:00 CT",
+          "item": "FOMC minutes (Dec meeting, 25 bp hike was unanimous)",
+          "consensus": "Watch for January-hike signals"
+        },
+        {
+          "time": "Thu 7:30 CT",
+          "item": "Weekly jobless claims (moved to Thursday; full session New Year's Eve, markets closed Friday)",
+          "consensus": "n/a"
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "MU",
+          "move": "-4.5%",
+          "why": "Memory leads the chip retreat on export-law fallout."
+        },
+        {
+          "ticker": "IONQ",
+          "move": "+8.4%",
+          "why": "Joining the S&P MidCap 400 on Jan 4; Rigetti +3%."
+        },
+        {
+          "ticker": "CRML",
+          "move": "+19%",
+          "why": "Rare-earth bid on fears China restricts exports in response to the chip law; USAR +5%."
+        },
+        {
+          "ticker": "GOOGL",
+          "move": "-1.7% (midday)",
+          "why": "Disclosed an attacker copied code from two Gemini models in a test environment; says no user data touched."
+        },
+        {
+          "ticker": "NFE",
+          "move": "+21%",
+          "why": "New Fortress Energy pops on LNG shipping disruption headlines around Cuba."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        },
+        {
+          "title": "Stock Market Today Live, December 29, 2026 - StockTitan",
+          "url": "https://stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        },
+        {
+          "title": "U.S. Stocks Slip as Yields Rise and AI Shares Face Pressure - Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
+        },
+        {
+          "title": "Trump Signals He'll Allow China Chip Curbs to Become Law - Bloomberg (via FMP)",
+          "url": "https://www.youtube.com/watch?v=J1UZmB9w7uY"
+        },
+        {
+          "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's (via FMP)",
+          "url": "https://www.barrons.com/articles/federal-reserve-interest-rates-ai-0f48ac67"
+        },
+        {
+          "title": "Nasdaq 100: Tech Selling, Rising Treasury Yields Pressure Stocks - FXEmpire (via FMP)",
+          "url": "https://www.fxempire.com/forecasts/article/nasdaq-100-tech-selling-rising-treasury-yields-pressure-stocks-1656146"
+        },
+        {
+          "title": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba - Reuters (via FMP)",
+          "url": "https://www.reuters.com/business/energy/two-lng-tankers-change-course-away-florida-straits-after-us-strikes-cuba-data-2026-12-29/"
+        },
+        {
+          "title": "Stocks fall after U.S. strikes on Cuba and chipmakers pull back - Fast Company (via FMP)",
+          "url": "https://www.fastcompany.com/91664135/stocks-markets-ai-trump-oil"
+        },
+        {
+          "title": "Case-Shiller Moderates, and Notes on Export Controls Act - Zacks, Dec 29, 2026",
+          "url": "https://www.zacks.com/stock/news/3052153/case-shiller-moderates,-and-notes-on-export-controls-act?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Stock Market News for Dec 29, 2026 - Zacks",
+          "url": "https://www.zacks.com/stock/news/3051661/stock-market-news-for-dec-29,-2026?utm_source=zacks_mcp"
+        },
+        {
+          "title": "U.S. Attacks Cuba, Trade Deficit Reaches Record - Zacks, Dec 28, 2026",
+          "url": "https://www.zacks.com/stock/news/3051372/u.s.-attacks-cuba,-trade-deficit-reaches-record--$162.7b?utm_source=zacks_mcp"
+        },
+        {
+          "title": "Micron vs. SanDisk - Zacks, Dec 29, 2026",
+          "url": "https://www.zacks.com/stock/news/3052340/micron-vs.-sandisk:-one-ai-stock-could-soar-higher-in-2027-?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MU - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MU?utm_source=zacks_mcp"
+        },
+        {
+          "title": "IONQ - Zacks",
+          "url": "https://www.zacks.com/stock/quote/IONQ?utm_source=zacks_mcp"
+        },
+        {
+          "title": "GOOGL - Zacks",
+          "url": "https://www.zacks.com/stock/quote/GOOGL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MP - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MP?utm_source=zacks_mcp"
+        },
+        {
+          "title": "USAR - Zacks",
+          "url": "https://www.zacks.com/stock/quote/USAR?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-29-afternoon"
+    },
+    {
+      "date": "2026-12-29",
       "session": "morning",
       "generatedAt": "2026-12-29T14:05:00Z",
       "headline": "Futures modestly lower as a bond selloff (10-yr at a 4-week high near 5.05-5.10%) and chip-curb and Cuba jitters threaten the year-end rally; tech and travel lead the weakness.",
