@@ -2,6 +2,226 @@
   "keepDays": 15,
   "briefs": [
     {
+      "date": "2026-12-31",
+      "session": "morning",
+      "generatedAt": "2026-12-31T14:05:00Z",
+      "headline": "Futures modestly lower into the final session of 2026 as oil jumps 5-6% on a report that Trump is weighing new strikes on Iran, pushing the 10-year above 5.1% and keeping the Fed-hike narrative in charge; jobless claims were a non-event.",
+      "levels": [
+        {
+          "label": "S&P 500 fut",
+          "value": "SPY 727.03",
+          "change": "-0.4%"
+        },
+        {
+          "label": "Nasdaq 100 fut",
+          "value": "QQQ 666.17",
+          "change": "-0.5%"
+        },
+        {
+          "label": "Dow fut",
+          "value": "DIA 496.70",
+          "change": "-0.4%"
+        },
+        {
+          "label": "Russell fut",
+          "value": "IWM 261.55",
+          "change": "-0.3%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.10%",
+          "change": "+4bp"
+        },
+        {
+          "label": "VIX",
+          "value": "17.97",
+          "change": "+6.8%"
+        },
+        {
+          "label": "WTI",
+          "value": "$80.6",
+          "change": "+5.7%"
+        },
+        {
+          "label": "Brent",
+          "value": "$89.0",
+          "change": "+5.6%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,571",
+          "change": "+1.3%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$50,900",
+          "change": "+4.7%"
+        }
+      ],
+      "data": [
+        {
+          "name": "Initial jobless claims (wk Dec 26)",
+          "actual": "188K",
+          "consensus": "185-190K",
+          "prior": "182K (rev)",
+          "read": "in line, labor market still tight; continuing claims 1.637M vs 1.658M est",
+          "reaction": "post-print futures/yield reaction not yet captured; futures were -0.3% to -0.5% going in"
+        }
+      ],
+      "drivers": [
+        "NYT/WSJ report Trump is seriously weighing major new strikes on Iran as talks to end the 10-month war stall; Iranian media says seven tankers hit mines in Hormuz. Oil heads for its biggest annual gain in five years.",
+        "Fed minutes showed nearly all officials see upside inflation risk; CME puts roughly 85% odds on another 25 bp hike in January after two hikes in 2026. 10-yr set to end the year above 5% for the first time since 2001.",
+        "15% tariff on refined copper imports effective Jan 1 (30% by 2028): US copper up about 10%, miners surging, homebuilders soft. NSA quantum-encryption warning extends the cybersecurity bid.",
+        "S&P 500 up about 7% YTD after three straight down days, its weakest year since 2022. Europe mixed (FTSE +0.1%, CAC -0.5%; Frankfurt and Milan closed); Asia mixed (Hang Seng and Shanghai higher, ASX -0.9%; Tokyo closed)."
+      ],
+      "calendar": [
+        {
+          "time": "9:30 CT",
+          "item": "EIA natural gas storage",
+          "consensus": "-92 bcf (prior -101)"
+        },
+        {
+          "time": "10:30 CT",
+          "item": "4-week and 8-week bill auctions",
+          "consensus": ""
+        },
+        {
+          "time": "1:00 CT",
+          "item": "Bond market early close; stocks full session to 3:00 CT. All markets closed Fri Jan 1.",
+          "consensus": ""
+        },
+        {
+          "time": "All day",
+          "item": "No Fed speakers scheduled; next FOMC late January, blackout not yet in effect",
+          "consensus": ""
+        },
+        {
+          "time": "All day",
+          "item": "No notable earnings before or after the bell",
+          "consensus": ""
+        },
+        {
+          "time": "Thu Jan 8",
+          "item": "December jobs report",
+          "consensus": "+67K payrolls, 4.1% unemployment"
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "FCX",
+          "move": "+11-13% pre-mkt",
+          "why": "15% refined-copper import tariff effective Jan 1 sends US copper up about 10%; Wed close $50.03"
+        },
+        {
+          "ticker": "SCCO",
+          "move": "+7-9% pre-mkt",
+          "why": "Copper tariff rally alongside Hudbay, Teck, BHP; Wed close $139.60"
+        },
+        {
+          "ticker": "PANW",
+          "move": "+2.6% pre-mkt",
+          "why": "NSA quantum-encryption warning extends cybersecurity momentum; CRWD and OKTA +3%; Wed close $522.92"
+        },
+        {
+          "ticker": "XOM",
+          "move": "higher pre-mkt",
+          "why": "Crude up 5-6% on Iran strike report; Chevron also higher; Wed close $161.81"
+        },
+        {
+          "ticker": "MU",
+          "move": "-1.4% pre-mkt",
+          "why": "Chips soft as AI-trade jitters persist; Wed close $698.22"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock market today: futures fall ahead of final trading day, oil jumps - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+        },
+        {
+          "title": "Premarket movers: copper miners, cybersecurity rally - Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-copper-miners-cybersecurity-123023558.html"
+        },
+        {
+          "title": "Dow futures fall over 290 points: 5 things to know - Invezz",
+          "url": "https://invezz.com/news/2026/12/31/dow-futures-crash-over-290-points-5-things-to-know-before-wall-street-opens/"
+        },
+        {
+          "title": "Wall St set for weakest year since 2022 - Reuters (syndicated)",
+          "url": "https://d2233.cms.socastsrm.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+        },
+        {
+          "title": "Stocks slip before the final session; S&P fund down 0.4% - Unusual Whales",
+          "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-oil-final-trading-day-2026-12-31"
+        },
+        {
+          "title": "Premarket: WTI jumps 4.4% on Iran strike report - Premarket Daily",
+          "url": "https://premarketdaily.com/2026/12/31/wti-crude-jumps-4-4-on-report-trump-is-weighing-new-strikes-on-iran/"
+        },
+        {
+          "title": "Dec 31 Market LiveCast Brief - SquawkNews",
+          "url": "https://squawknews.com/brief/livecast/2026-12-31"
+        },
+        {
+          "title": "US initial claims rise to 188K - ActionForex",
+          "url": "https://www.actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline/"
+        },
+        {
+          "title": "Jobless claims 188K, continuing 1.637M - Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/jobless-claims-188000-continuing-1637000-december-31-2026"
+        },
+        {
+          "title": "European stocks wobble; Brent climbs - Archyde",
+          "url": "https://www.archyde.com/european-stocks-wobble-milan-frankfurt-close-brent-crude-climbs/"
+        },
+        {
+          "title": "10-year yield jumps above 5.1% as oil rallies - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+        },
+        {
+          "title": "Oil jumps on report Trump weighing new Iran strikes - CNBC (via FMP)",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "title": "Stock Market Today: Trump drives oil and copper - WSJ (via FMP)",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026"
+        },
+        {
+          "title": "Copper winners and losers from tariff - MarketWatch (via FMP)",
+          "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1"
+        },
+        {
+          "title": "Cybersecurity stocks after NSA warning - Barron's (via FMP)",
+          "url": "https://www.barrons.com/articles/palo-alto-stock-cybersecurity-ai-hack-warning-nsa-233e6153"
+        },
+        {
+          "title": "Wall Street Breakfast: oil jumps on Iran - Seeking Alpha (via FMP)",
+          "url": "https://seekingalpha.com/article/4981307-wall-street-breakfast-podcast-oil-jumps-on-reports-of-possible-iran-strikes"
+        },
+        {
+          "title": "FCX - Zacks",
+          "url": "https://www.zacks.com/stock/quote/FCX?utm_source=zacks_mcp"
+        },
+        {
+          "title": "LMT - Zacks",
+          "url": "https://www.zacks.com/stock/quote/LMT?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MRVL - Zacks",
+          "url": "https://www.zacks.com/stock/quote/MRVL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "OKTA - Zacks",
+          "url": "https://www.zacks.com/stock/quote/OKTA?utm_source=zacks_mcp"
+        },
+        {
+          "title": "IONQ - Zacks",
+          "url": "https://www.zacks.com/stock/quote/IONQ?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-31-morning"
+    },
+    {
       "date": "2026-12-30",
       "session": "afternoon",
       "generatedAt": "2026-12-30T21:40:00Z",
@@ -6117,603 +6337,6 @@
         }
       ],
       "id": "2026-12-11-morning"
-    },
-    {
-      "date": "2026-12-10",
-      "session": "afternoon",
-      "generatedAt": "2026-12-10T21:45:00Z",
-      "headline": "Stocks fell about 3% across the board, the worst day in months, as the Fed's hawkish quarter-point hike and two more penciled in for 2027 collided with fresh AI-financing worries after Nvidia-backed Nscale paused its $45B West Virginia data center; in-line CPI gave the Fed no reason to pause and January hike odds climbed.",
-      "levels": [
-        {
-          "label": "S&P 500",
-          "value": "7,048",
-          "change": "-2.9%"
-        },
-        {
-          "label": "Nasdaq",
-          "value": "23,334",
-          "change": "-3.0%"
-        },
-        {
-          "label": "Dow",
-          "value": "49,149",
-          "change": "-3.1%"
-        },
-        {
-          "label": "Russell 2000",
-          "value": "2,653",
-          "change": "-3.0%"
-        },
-        {
-          "label": "10-yr yield",
-          "value": "4.92%",
-          "change": "-0.00"
-        },
-        {
-          "label": "VIX",
-          "value": "26.4",
-          "change": "+27%"
-        },
-        {
-          "label": "WTI",
-          "value": "~$81.50",
-          "change": "-1%"
-        },
-        {
-          "label": "Gold",
-          "value": "$3,715",
-          "change": "-2.3%"
-        },
-        {
-          "label": "Bitcoin",
-          "value": "$47,300",
-          "change": "-6.3%"
-        }
-      ],
-      "data": [
-        {
-          "name": "CPI m/m (Nov)",
-          "actual": "-0.1%",
-          "consensus": "-0.1%",
-          "prior": "+0.4%",
-          "read": "in line; energy -4.6% did the work",
-          "reaction": "10-yr touched 4.99% then eased"
-        },
-        {
-          "name": "CPI y/y (Nov)",
-          "actual": "3.7%",
-          "consensus": "3.7%",
-          "prior": "3.7%",
-          "read": "sticky, well above 2% target",
-          "reaction": "Jan hike odds ~80%"
-        },
-        {
-          "name": "Core CPI m/m / y/y (Nov)",
-          "actual": "+0.2% / 2.9%",
-          "consensus": "+0.2% / 2.9%",
-          "prior": "+0.3% / 2.6%",
-          "read": "core y/y highest since May",
-          "reaction": "banks and rate-sensitives sold"
-        },
-        {
-          "name": "Initial claims (wk Dec 5)",
-          "actual": "193K",
-          "consensus": "191K",
-          "prior": "181K",
-          "read": "labor still firm",
-          "reaction": "no help for the pause case"
-        },
-        {
-          "name": "Continuing claims (wk Nov 28)",
-          "actual": "1.661M",
-          "consensus": "1.720M",
-          "prior": "1.712M",
-          "read": "lowest since 2023",
-          "reaction": ""
-        }
-      ],
-      "drivers": [
-        "Fed plus CPI: November CPI -0.1% m/m and 3.7% y/y, core +0.2% and 2.9%, all exactly in line, but read as sticky; CME pricing for a January hike moved to about 80% and Morgan Stanley and Barclays now see at least two 2027 hikes. Futures were down about 1% pre-market and the selling accelerated all day; the close was at the lows with roughly 97% of S&P names down.",
-        "AI build-out financing: Nscale paused its Anthropic-linked West Virginia campus awaiting financing and an Nvidia credit backstop. Caterpillar (-7%), CoreWeave, Nebius, GE Vernova and the semis sold off; the semiconductor index fell about 4%.",
-        "Nvidia's delayed 10-Q disclosed a grand-jury subpoena tied to Megaspeed chip diversion, possible material fines, and a first warning that data-center partners are struggling to secure financing, land and power. NVDA -5.5%.",
-        "Jobless claims stayed firm (initial 193K vs 191K est, continuing claims lowest since 2023). President Trump publicly criticized Fed Chair Warsh after the drop."
-      ],
-      "sectors": {
-        "leaders": "All 11 S&P sectors fell; least bad were consumer staples, energy and utilities",
-        "laggards": "Technology, real estate, materials"
-      },
-      "afterHours": [
-        {
-          "ticker": "COST",
-          "move": "n/a",
-          "why": "Fiscal Q1: sales $74.4B (+12.7%), comps +11% (+7.7% ex-gas/FX), membership fees $1.41B (+6.2%), EPS $5.66 incl. $0.26 tariff refund vs ~$4.93 expected; initial after-hours print not yet available at send time (-1.4% in the regular session)"
-        },
-        {
-          "ticker": "RH",
-          "move": "-2.5% to -7%",
-          "why": "Q3 EPS $1.71 vs $2.16 est on in-line $884M revenue; tariffs hit margin; Q4 guide 7-8% growth; was already -7% in the session"
-        }
-      ],
-      "calendar": [
-        {
-          "time": "8:40 CT",
-          "item": "Fed's Barkin and Goolsbee speak (first post-meeting commentary)",
-          "consensus": ""
-        },
-        {
-          "time": "1:00 CT",
-          "item": "Fed's Waller speaks",
-          "consensus": ""
-        },
-        {
-          "time": "1:15 CT",
-          "item": "Fed's Cook speaks",
-          "consensus": ""
-        },
-        {
-          "time": "All day",
-          "item": "No US data prints or notable large-cap earnings on the calendar; no 7:30 CT release",
-          "consensus": ""
-        }
-      ],
-      "movers": [
-        {
-          "ticker": "NVDA",
-          "move": "-5.5%",
-          "why": "10-Q subpoena and fines disclosure plus partner-financing warning; CEO Huang testified on Capitol Hill"
-        },
-        {
-          "ticker": "CAT",
-          "move": "-7%",
-          "why": "Nscale data-center pause; biggest Dow decliner"
-        },
-        {
-          "ticker": "CIEN",
-          "move": "-13%",
-          "why": "Q4 profit miss ($1.89 vs $2.08)"
-        },
-        {
-          "ticker": "AVGO",
-          "move": "+3%",
-          "why": "Raised FY27 AI chip outlook; nearly the only large tech gainer"
-        },
-        {
-          "ticker": "BIRK",
-          "move": "-23%",
-          "why": "Earnings disappointment"
-        },
-        {
-          "ticker": "VNDA",
-          "move": "+27%",
-          "why": "Rejected Bausch Health's $7/share bid"
-        },
-        {
-          "ticker": "INTC",
-          "move": "-7.4%",
-          "why": "Caught in the semiconductor rout (SOXL -15%)"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Stock market today: Live updates - CNBC (page failed to load)",
-          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
-        },
-        {
-          "title": "Stock futures slide as traders assess Fed's hawkish rate outlook - CNBC",
-          "url": "https://www.cnbc.com/video/2026/12/10/stock-futures-slide-as-traders-assess-feds-hawkish-rate-outlook.html"
-        },
-        {
-          "title": "U.S. budget deficit jumped in November - CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
-        },
-        {
-          "title": "Stock Market Midday, Dec. 10 - The Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
-        },
-        {
-          "title": "Wall Street Tumbles Almost 3% as AI Fears Jolt Tech - GV Wire/Reuters",
-          "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
-        },
-        {
-          "title": "Dow falls 1,324 points as AI buildout fears and inflation hit stocks - Quartz",
-          "url": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026"
-        },
-        {
-          "title": "CPI Matched Forecasts. The Dow Still Lost 1,200 Points - FinanceFeeds",
-          "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
-        },
-        {
-          "title": "Stock Market Today Live, December 10, 2026 - StockTitan",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
-        },
-        {
-          "title": "Costco Reports First Quarter Fiscal Year 2027 Results - GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419636/0/en/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-operating-results.html"
-        },
-        {
-          "title": "Costco Q1 2027 earnings live updates - TheStreet",
-          "url": "https://www.thestreet.com/latest-news/costco-wholesale-corp-cost-q1-2027-earnings-call-stock-updates"
-        },
-        {
-          "title": "RH misses Q3 2026 EPS, stock dips - Investing.com",
-          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-rh-misses-q3-2026-eps-stock-dips-93CH-4404812"
-        },
-        {
-          "title": "Nvidia discloses subpoena over Megaspeed - Fortune",
-          "url": "https://fortune.com/2026/12/10/nvidia-subpoena-megaspeed-one-customer-taiwan/"
-        },
-        {
-          "title": "Nscale pauses West Virginia data center, awaiting Nvidia credit backstop - Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/nscale-pauses-west-virginia-data-center-awaiting-nvidia-credit-backstop-142945933.html"
-        },
-        {
-          "title": "WTI Crude Oil Slips to $81.40 - FinScans",
-          "url": "https://finscans.com/news/2026/12/10/wti-crude-oil-slips-to-8140-as-us-inventory-build-exceeds"
-        },
-        {
-          "title": "Crude Oil Prices Today - 24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/"
-        },
-        {
-          "title": "Newsquawk Weekly Economic Release 7th-11th December 2026",
-          "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
-        },
-        {
-          "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook - Fox Business (via FMP)",
-          "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
-        },
-        {
-          "title": "Trump chastises Fed chair after interest rate hike - Fox Business (via FMP)",
-          "url": "https://www.foxbusiness.com/economy/trump-chastises-fed-chair-after-interest-rate-hike-he-doesnt-want-take-board"
-        },
-        {
-          "title": "Fed rate hikes are flattening the yield curve again - MarketWatch (via FMP)",
-          "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034"
-        },
-        {
-          "title": "Wall Street Fears Markets' Rally Will Be Collateral Damage in Fed Inflation Fight - WSJ (via FMP)",
-          "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
-        },
-        {
-          "title": "Pre-Markets Fall Heavily After Key Economic Data - Zacks, 12/10/2026",
-          "url": "https://www.zacks.com/stock/news/3043977/pre-markets-fall-heavily-after-key-economic-data?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Stock Market News for Dec 10, 2026 - Zacks, 12/10/2026",
-          "url": "https://www.zacks.com/stock/news/3043798/stock-market-news-for-dec-10,-2026?utm_source=zacks_mcp"
-        },
-        {
-          "title": "NVDA - Zacks",
-          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
-        },
-        {
-          "title": "CAT - Zacks",
-          "url": "https://www.zacks.com/stock/quote/CAT?utm_source=zacks_mcp"
-        },
-        {
-          "title": "COST - Zacks",
-          "url": "https://www.zacks.com/stock/quote/COST?utm_source=zacks_mcp"
-        },
-        {
-          "title": "ADBE - Zacks",
-          "url": "https://www.zacks.com/stock/quote/ADBE?utm_source=zacks_mcp"
-        }
-      ],
-      "id": "2026-12-10-afternoon"
-    },
-    {
-      "date": "2026-12-10",
-      "session": "morning",
-      "generatedAt": "2026-12-10T13:58:29Z",
-      "headline": "Futures lower (S&P -0.6%, Nasdaq -0.8%) the morning after the Fed's hike to 4.00-4.25% and its signal of two more hikes in 2027; November CPI landed in line with a slightly softer core, which eased pressure a little but did not change the hawkish picture, while an AI-financing scare (Nscale pausing a data center) weighs on the AI complex.",
-      "levels": [
-        {
-          "label": "S&P 500 fut",
-          "value": "7,220",
-          "change": "-0.6%"
-        },
-        {
-          "label": "Nasdaq 100 fut",
-          "value": "26,659",
-          "change": "-0.8%"
-        },
-        {
-          "label": "Dow fut",
-          "value": "50,342",
-          "change": "-0.9%"
-        },
-        {
-          "label": "Russell fut",
-          "value": "2,718",
-          "change": "-0.75%"
-        },
-        {
-          "label": "10-yr yield",
-          "value": "4.96%",
-          "change": "+2 bp"
-        },
-        {
-          "label": "VIX",
-          "value": "21.0",
-          "change": "+1.3%"
-        },
-        {
-          "label": "WTI",
-          "value": "$82.9",
-          "change": "+1.1%"
-        },
-        {
-          "label": "Brent",
-          "value": "$90.2",
-          "change": "+0.5%"
-        },
-        {
-          "label": "Gold",
-          "value": "$3,790",
-          "change": "-0.3%"
-        },
-        {
-          "label": "Bitcoin",
-          "value": "$48,000",
-          "change": "-3.2%"
-        }
-      ],
-      "data": [
-        {
-          "name": "CPI headline m/m (Nov)",
-          "actual": "-0.1%",
-          "consensus": "-0.1%",
-          "prior": "+0.4%",
-          "read": "In line; gasoline -8.6% did the work, shelter +0.4%, food +0.5%",
-          "reaction": "SPY pared part of its pre-market loss but futures stayed red; 10-yr up ~2 bp to ~4.97%; dollar back above 105; gold slipped ~$30"
-        },
-        {
-          "name": "CPI headline y/y (Nov)",
-          "actual": "3.7%",
-          "consensus": "3.7%",
-          "prior": "3.7%",
-          "read": "Unchanged at an elevated rate",
-          "reaction": "Little incremental move"
-        },
-        {
-          "name": "Core CPI m/m (Nov)",
-          "actual": "+0.2%",
-          "consensus": "+0.2% to +0.3%",
-          "prior": "+0.3%",
-          "read": "First sub-0.3% core print in four months; mildly friendly",
-          "reaction": "Took a little edge off the post-Fed selling"
-        },
-        {
-          "name": "Core CPI y/y (Nov)",
-          "actual": "2.9%",
-          "consensus": "2.9%",
-          "prior": "2.6%",
-          "read": "In line; higher on base effects",
-          "reaction": "No surprise"
-        },
-        {
-          "name": "Initial jobless claims (wk Dec 5)",
-          "actual": "193K",
-          "consensus": "191K",
-          "prior": "181K",
-          "read": "Labor market still tight; continuing claims 1.661M vs 1.720M est",
-          "reaction": "Not a market mover"
-        }
-      ],
-      "drivers": [
-        "Hawkish Fed hangover: unanimous 25 bp hike Wednesday to 4.00-4.25%; the dot plot pencils in 2-3 more hikes in 2027. Chair Warsh said inflation is still too high and a shaky stock market will not change course. Traders added to January-hike bets.",
-        "AI financing jitters: Nvidia-backed Nscale paused its West Virginia data center over funding trouble, dragging CoreWeave, Nebius and IREN (-1.5% to -2%) and the neocloud ETF (-4%). Oracle's debt is being priced near junk.",
-        "Nvidia overhang: the delayed 10-Q was filed Wednesday night and lists losing CEO Jensen Huang as a risk factor; Huang's salary was cut to $1 and he faces a closed-door House Intelligence hearing at 1:00 CT.",
-        "Overseas: Europe trading lower; Asia mixed with the Nikkei +0.8%, Shanghai +0.5% and the Hang Seng flat. The SNB held at 0%."
-      ],
-      "calendar": [
-        {
-          "time": "9:30 CT",
-          "item": "EIA natural gas storage",
-          "consensus": "-29 bcf"
-        },
-        {
-          "time": "11:00 CT",
-          "item": "Freddie Mac mortgage rates",
-          "consensus": "prior 30-yr 7.21%"
-        },
-        {
-          "time": "12:00 CT",
-          "item": "$22B 30-year Treasury auction",
-          "consensus": "prior yield 5.44%; watch for a weak tail with 10s near 5%"
-        },
-        {
-          "time": "1:00 CT",
-          "item": "Federal budget balance (Nov)",
-          "consensus": "-$257.5B"
-        },
-        {
-          "time": "1:00 CT",
-          "item": "Jensen Huang closed-door House Intelligence hearing",
-          "consensus": ""
-        },
-        {
-          "time": "All day",
-          "item": "Fed speakers: none listed in sources; blackout lifted after Wednesday's FOMC",
-          "consensus": ""
-        },
-        {
-          "time": "Reported pre-bell",
-          "item": "Ciena (CIEN): EPS $1.89 vs $2.08 est (miss), revenue $1.80B vs $1.76B est (beat); shares -5%",
-          "consensus": ""
-        },
-        {
-          "time": "Reported pre-bell",
-          "item": "Birkenstock (BIRK): EPS beat, revenue miss, weak FY27 growth outlook; shares -18%",
-          "consensus": ""
-        },
-        {
-          "time": "After the bell",
-          "item": "Costco (COST) Q1",
-          "consensus": "EPS $4.95, revenue ~$74.9B; sales pre-announced +12.7%"
-        },
-        {
-          "time": "After the bell",
-          "item": "RH (RH)",
-          "consensus": "EPS $0.65, revenue ~$933M"
-        },
-        {
-          "time": "After the bell",
-          "item": "Planet Labs (PL), Stitch Fix (SFIX)",
-          "consensus": "PL EPS -$0.03; SFIX EPS -$0.08"
-        }
-      ],
-      "movers": [
-        {
-          "ticker": "ADBE",
-          "move": "-5.6%",
-          "why": "Q4 beat but FY27 revenue guide below the Street; Creativity subscriptions seen flat; analysts cutting targets"
-        },
-        {
-          "ticker": "BIRK",
-          "move": "-18%",
-          "why": "Sharp FY27 growth slowdown forecast on weaker U.S. demand and excess inventory"
-        },
-        {
-          "ticker": "CIEN",
-          "move": "-5%",
-          "why": "Revenue beat (+33% y/y) but EPS miss on margins"
-        },
-        {
-          "ticker": "AVGO",
-          "move": "+1.7%",
-          "why": "Post-earnings rebound on AI chip sales strength"
-        },
-        {
-          "ticker": "CRWV",
-          "move": "-1.7%",
-          "why": "Neocloud selloff after Nscale paused a data center over financing trouble; NBIS and IREN down similar amounts"
-        },
-        {
-          "ticker": "TGT",
-          "move": "-2.5%",
-          "why": "Goldman Sachs downgrade to Sell on rising costs and higher capex; COTY also cut to Sell (-3.3%)"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Yahoo Finance - Stock market today: futures slide ahead of CPI, Huang hearing",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
-        },
-        {
-          "title": "Benzinga - Inflation holds at 3.7% in November",
-          "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
-        },
-        {
-          "title": "FXEmpire - November CPI falls 0.1% as core cools",
-          "url": "https://www.fxempire.com/forecasts/article/november-cpi-falls-0-1-as-core-inflation-cools-gold-drops-and-dollar-rises-1651252"
-        },
-        {
-          "title": "TipRanks - Stock Market Today, Dec. 10",
-          "url": "https://www.tipranks.com/news/stock-market-today-dec-10-futures-jittery-ahead-of-november-cpi-data"
-        },
-        {
-          "title": "Investing.com - Premarket movers: Birkenstock, Oxford sink; neoclouds slide",
-          "url": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152"
-        },
-        {
-          "title": "Unusual Whales - Premarket brief: Adobe falls 5.6%",
-          "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10"
-        },
-        {
-          "title": "CNBC - U.S. consumer prices dip in November, annual rate 3.7% (via FMP)",
-          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-        },
-        {
-          "title": "CNBC - The Fed hiked, now all eyes are on CPI (via FMP)",
-          "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
-        },
-        {
-          "title": "Invezz - Nasdaq futures slide ahead of CPI (via FMP)",
-          "url": "https://invezz.com/news/2026/12/10/nasdaq-futures-slide-ahead-of-cpi-5-things-to-know-before-wall-street-opens/"
-        },
-        {
-          "title": "WSJ - The Fed's new headache (via FMP)",
-          "url": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633"
-        },
-        {
-          "title": "Barron's - CoreWeave and Nebius drop on Nscale pause (via FMP)",
-          "url": "https://www.barrons.com/articles/coreweave-nebius-stocks-nscale-musk-a86907e0"
-        },
-        {
-          "title": "24/7 Wall St - Microsoft's spending warning worries Wall Street (via FMP)",
-          "url": "https://247wallst.com/investing/2026/12/10/microsofts-spending-warning-has-wall-street-worried-again-investors-have-seen-this-pivot-before/"
-        },
-        {
-          "title": "24/7 Wall St - AMD says AI chip demand is gated by supply (via FMP)",
-          "url": "https://247wallst.com/investing/2026/12/10/amd-says-ai-chip-demand-is-gated-by-supply-and-still-expects-80-growth-in-2027/"
-        },
-        {
-          "title": "24/7 Wall St - Huang's salary now $1 (via FMP)",
-          "url": "https://247wallst.com/investing/2026/12/10/nvidia-ceo-jensen-huangs-salary-is-now-1-a-year-while-interim-ceo-got-20m-for-11-days/"
-        },
-        {
-          "title": "Benzinga - Analysts slash Adobe forecasts after Q4 (via FMP)",
-          "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64027013/these-analysts-slash-their-forecasts-on-adobe-after-q4-results"
-        },
-        {
-          "title": "Benzinga - Costco earnings imminent (via FMP)",
-          "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64026064/costco-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-3"
-        },
-        {
-          "title": "ADBE Q4 earnings beat - Zacks, 12/10/2026",
-          "url": "https://www.zacks.com/stock/news/3043875/adbe-q4-earnings-beat-estimates-on-ai-and-enterprise-strength?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Ciena Q4 key metrics - Zacks, 12/10/2026",
-          "url": "https://www.zacks.com/stock/news/3043824/here's-what-key-metrics-tell-us-about-ciena-(cien)-q4-earnings?utm_source=zacks_mcp"
-        },
-        {
-          "title": "Is Costco a buy ahead of Q1 - Zacks, 12/09/2026",
-          "url": "https://www.zacks.com/commentary/3043394/is-costco-stock-a-buy-ahead-of-q1-earnings??utm_source=zacks_mcp"
-        },
-        {
-          "title": "ADBE - Zacks",
-          "url": "https://www.zacks.com/stock/quote/ADBE?utm_source=zacks_mcp"
-        },
-        {
-          "title": "CIEN - Zacks",
-          "url": "https://www.zacks.com/stock/quote/CIEN?utm_source=zacks_mcp"
-        },
-        {
-          "title": "COST - Zacks",
-          "url": "https://www.zacks.com/stock/quote/COST?utm_source=zacks_mcp"
-        },
-        {
-          "title": "CRWV - Zacks",
-          "url": "https://www.zacks.com/stock/quote/CRWV?utm_source=zacks_mcp"
-        },
-        {
-          "title": "NVDA - Zacks",
-          "url": "https://www.zacks.com/stock/quote/NVDA?utm_source=zacks_mcp"
-        },
-        {
-          "title": "MOD - Zacks",
-          "url": "https://www.zacks.com/stock/quote/MOD?utm_source=zacks_mcp"
-        },
-        {
-          "title": "UBER - Zacks",
-          "url": "https://www.zacks.com/stock/quote/UBER?utm_source=zacks_mcp"
-        },
-        {
-          "title": "LULU - Zacks",
-          "url": "https://www.zacks.com/stock/quote/LULU?utm_source=zacks_mcp"
-        },
-        {
-          "title": "VLO - Zacks",
-          "url": "https://www.zacks.com/stock/quote/VLO?utm_source=zacks_mcp"
-        },
-        {
-          "title": "STRL - Zacks",
-          "url": "https://www.zacks.com/stock/quote/STRL?utm_source=zacks_mcp"
-        }
-      ],
-      "id": "2026-12-10-morning"
     }
   ]
 }
