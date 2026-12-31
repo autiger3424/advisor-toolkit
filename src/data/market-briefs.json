@@ -3,6 +3,212 @@
   "briefs": [
     {
       "date": "2026-12-31",
+      "session": "afternoon",
+      "generatedAt": "2026-12-31T21:45:00Z",
+      "headline": "Stocks closed 2026 with a fourth straight loss (S&P 500 -0.9%) as a report that Trump is weighing new strikes on Iran sent oil up 6-7% and the 10-year yield up 15 bp to 5.21%, its first year-end above 5% since 2001; the selloff ran to -1.4% at midday before paring into the close.",
+      "levels": [
+        {
+          "label": "S&P 500",
+          "value": "7,267",
+          "change": "-0.9%"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,493",
+          "change": "-1.0%"
+        },
+        {
+          "label": "Dow",
+          "value": "49,521",
+          "change": "-0.9%"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,621",
+          "change": "-0.9%"
+        },
+        {
+          "label": "10-yr yield",
+          "value": "5.21%",
+          "change": "+15bp"
+        },
+        {
+          "label": "VIX",
+          "value": "17.57",
+          "change": "+4.5%"
+        },
+        {
+          "label": "WTI",
+          "value": "$80.9",
+          "change": "+5.9%"
+        },
+        {
+          "label": "Gold",
+          "value": "$3,588",
+          "change": "+1.5%"
+        },
+        {
+          "label": "Bitcoin",
+          "value": "$49,400",
+          "change": "-1.1%"
+        }
+      ],
+      "data": [
+        {
+          "name": "Initial jobless claims (wk Dec 26)",
+          "actual": "188K",
+          "consensus": "185-190K",
+          "prior": "182K",
+          "read": "in line",
+          "reaction": "none"
+        },
+        {
+          "name": "Continuing claims (wk Dec 19)",
+          "actual": "1.637M",
+          "consensus": "1.658M",
+          "prior": "1.638M",
+          "read": "firmer",
+          "reaction": "none"
+        }
+      ],
+      "drivers": [
+        "Geopolitics: NYT report that Trump is weighing a return to major strikes on Iran, plus unconfirmed Iranian claims that seven ships hit mines near Hormuz, pushed Brent up about 7% to roughly $90 and WTI up about 6% to $81. Oil finished 2026 up roughly 41% (WTI) to 48% (Brent), the best year since 2021.",
+        "Rates: the 10-year jumped 15 bp to 5.21%, the highest since mid-October and the first calendar-year close above 5% since 2001; the 2-year reached about 4.96%. After Wednesday's Fed minutes, futures price roughly three more hikes by June. Rate-sensitive AI, quantum and mortgage names were hit hardest.",
+        "Copper tariff: the 15% levy on refined copper imports (effective Jan 1, 30% in 2028) sent Comex copper up about 10% and Freeport-McMoRan up 12.8%, but it added to the inflation worry that drove yields.",
+        "Changed since the morning: the decline deepened from -0.4% in futures to -1.4% by 1pm ET before a late pare; bitcoin reversed from +4.7% pre-market to about -1%; jobless claims (188K vs about 185-190K expected) were a non-event. Full year: S&P 500 up roughly 6%, its smallest gain since 2022, with four straight down months."
+      ],
+      "sectors": {
+        "leaders": "All 11 S&P sectors fell; Energy (near flat) and Materials (copper miners) held up best",
+        "laggards": "Technology (-1.7%) and Industrials (-1.6%, airlines) worst; Consumer Discretionary, Utilities and Real Estate also down more than 1%"
+      },
+      "afterHours": [
+        {
+          "ticker": "None",
+          "move": "n/a",
+          "why": "No notable companies reported after the close; markets are closed Fri Jan 1 for New Year's Day"
+        }
+      ],
+      "calendar": [
+        {
+          "time": "Fri Jan 1",
+          "item": "US markets closed (New Year's Day); copper tariff takes effect",
+          "consensus": ""
+        },
+        {
+          "time": "Mon Jan 4, 9:00 CT",
+          "item": "Construction spending (Nov); December vehicle sales during the day. IonQ leaves the S&P 500 for the MidCap 400 before the open",
+          "consensus": "+0.5% m/m (prior +1.7%)"
+        },
+        {
+          "time": "Tue Jan 5, 9:00 CT",
+          "item": "ISM manufacturing PMI (Dec) and prices paid; JOLTS job openings (Nov)",
+          "consensus": "PMI 55.1 (prior 55.4); prices 69.5 (prior 70.2); JOLTS 7.75M (prior 7.74M)"
+        },
+        {
+          "time": "Tue Jan 5",
+          "item": "Earnings: RPM International (est. EPS $1.27), Penguin Solutions (est. $1.04)",
+          "consensus": ""
+        },
+        {
+          "time": "7:30 CT Fri Jan 8",
+          "item": "December jobs report, the first 7:30 CT print of the year; weekly claims Thu Jan 7 at 7:30 CT",
+          "consensus": "+67K payrolls, 4.1% unemployment"
+        },
+        {
+          "time": "All week",
+          "item": "No Fed speakers scheduled yet; next FOMC late January",
+          "consensus": ""
+        }
+      ],
+      "movers": [
+        {
+          "ticker": "FCX",
+          "move": "+12.8%",
+          "why": "Copper up about 10% on the 15% refined-copper import tariff; FCX produces about 70% of US refined copper. Southern Copper +5.5%"
+        },
+        {
+          "ticker": "JBLU",
+          "move": "-11%",
+          "why": "Airlines sold off on the jet-fuel spike: United -4.5%, Alaska -5.8%, American -4%; cruise lines Norwegian -5.6% and Carnival -4.7%"
+        },
+        {
+          "ticker": "ANT",
+          "move": "-5.7%",
+          "why": "Anthropic fell as rates rose; up to 303M shares become sellable Jan 5 under its lockup schedule"
+        },
+        {
+          "ticker": "IONQ",
+          "move": "-4.2%",
+          "why": "Zacks' top trending ticker; quantum names hit by yields and IonQ moves out of the S&P 500 on Jan 4"
+        },
+        {
+          "ticker": "TLT",
+          "move": "-1.7%",
+          "why": "Long Treasuries sold with stocks as the 10-year hit 5.21%; UWM Holdings -7.7% on expected higher mortgage rates (30-yr fixed 7.25%)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock Market Today Live, December 31, 2026 (StockTitan)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "CNBC: Stock futures fall as traders limp into final trading day of 2026 (via Digg)",
+          "url": "https://digg.com/world-business/jeooz8w1"
+        },
+        {
+          "title": "Dow closes 447 points lower as Wall Street ends volatile 2026 on a low note (Invezz)",
+          "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+        },
+        {
+          "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+          "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+        },
+        {
+          "title": "S&P 500 Slides 1% on Final Day of 2026 as Copper Soars, Oil Jumps (Longbridge)",
+          "url": "https://longbridge.com/en/news/310205161"
+        },
+        {
+          "title": "Crude jumps 5% as every sector falls on 2026's last trading day (QuantisNow)",
+          "url": "https://www.quantisnow.com/articles/long-treasuries-fell-with-stocks-and-rising-yields-are-what-hammered-every-sector"
+        },
+        {
+          "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note (WSJ via FMP)",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a"
+        },
+        {
+          "title": "Traders expect three Fed rate hikes by June as inflation risks rise (Reuters via FMP)",
+          "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/"
+        },
+        {
+          "title": "Where's Santa? Why Stocks Stumbled To End 2026 (Seeking Alpha via FMP)",
+          "url": "https://seekingalpha.com/article/4981369-wheres-santa-why-stocks-stumbled-to-end-2026-and-whats-next-in-2027"
+        },
+        {
+          "title": "Stocks Secure Annual Wins Despite Lackluster Final Week (Schaeffer's via FMP)",
+          "url": "https://www.schaeffersresearch.com/content/news/2026/12/31/stocks-secure-annual-wins-despite-lackluster-final-week"
+        },
+        {
+          "title": "IONQ — Zacks",
+          "url": "https://www.zacks.com/stock/quote/IONQ?utm_source=zacks_mcp"
+        },
+        {
+          "title": "LMT — Zacks",
+          "url": "https://www.zacks.com/stock/quote/LMT?utm_source=zacks_mcp"
+        },
+        {
+          "title": "MRVL — Zacks",
+          "url": "https://www.zacks.com/stock/quote/MRVL?utm_source=zacks_mcp"
+        },
+        {
+          "title": "USAR — Zacks",
+          "url": "https://www.zacks.com/stock/quote/USAR?utm_source=zacks_mcp"
+        }
+      ],
+      "id": "2026-12-31-afternoon"
+    },
+    {
+      "date": "2026-12-31",
       "session": "morning",
       "generatedAt": "2026-12-31T14:05:00Z",
       "headline": "Futures modestly lower into the final session of 2026 as oil jumps 5-6% on a report that Trump is weighing new strikes on Iran, pushing the 10-year above 5.1% and keeping the Fed-hike narrative in charge; jobless claims were a non-event.",
